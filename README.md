@@ -5,9 +5,9 @@ Bài tập lớn học phần **Học máy** — Khoa Công nghệ Thông tin, T
 - **Giảng viên hướng dẫn:** TS. Trần Quang Quý
 - **Lớp:** CNTT K22G+A
 - **Nhóm thực hiện:** Nhóm 22
-  - Vi Minh Thông (Nhóm trưởng — `DTC235200725`): Ứng dụng, Xu hướng & Demo
-  - Nguyễn Hoàng Nam (`DTC235200533`): Dữ liệu, Tiền xử lý & Thiết kế
-  - Nguyễn Văn Hiệp (`DTC235200260`): Mô hình Học máy & Đánh giá
+  - Vi Minh Thông (Nhóm trưởng — `DTC235200725`): Ứng dụng, Xu hướng & Demo *(Chương 4.4, Chương 5, Phụ lục A–B)*
+  - Nguyễn Hoàng Nam (`DTC235200533`): Dữ liệu, Tiền xử lý & Thiết kế *(Chương 1, Chương 3)*
+  - Nguyễn Văn Hiệp (`DTC235200260`): Mô hình Học máy & Đánh giá *(Chương 2, Chương 4.1–4.3, Phụ lục C)*
 
 ---
 
