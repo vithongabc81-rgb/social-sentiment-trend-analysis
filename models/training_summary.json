@@ -1,0 +1,722 @@
+{
+  "feature_matrix": {
+    "n_train": 4844,
+    "n_valid": 1038,
+    "n_test": 1039,
+    "n_features_total": 20275,
+    "n_word_features": 10348,
+    "n_char_features": 9927,
+    "tfidf_fit_sec": 0.944
+  },
+  "ablation_valid": {
+    "raw_unigram_mnb": {
+      "accuracy": 0.6088631984585742,
+      "macro_precision": 0.6495859213250518,
+      "macro_recall": 0.49609540244246997,
+      "macro_f1": 0.483350186462336,
+      "weighted_f1": 0.547237530179147,
+      "log_loss": 0.8496420639950388
+    },
+    "raw_unigram_logreg": {
+      "accuracy": 0.6647398843930635,
+      "macro_precision": 0.641235555226849,
+      "macro_recall": 0.602799212333997,
+      "macro_f1": 0.6126182706154099,
+      "weighted_f1": 0.651083081260609,
+      "log_loss": 0.7772173718529719
+    }
+  },
+  "models": {
+    "MultinomialNB": {
+      "name": "Multinomial Naive Bayes",
+      "short_name": "Naive Bayes",
+      "params": {
+        "alpha": 0.1
+      },
+      "train_time_sec": 0.005,
+      "train_metrics": {
+        "accuracy": 0.902559867877787,
+        "macro_precision": 0.8948998134813994,
+        "macro_recall": 0.8951185645744998,
+        "macro_f1": 0.8949385468997567,
+        "weighted_f1": 0.9025520880092556,
+        "log_loss": 0.26248973182828617
+      },
+      "valid_metrics": {
+        "accuracy": 0.6820809248554913,
+        "macro_precision": 0.6512288165619907,
+        "macro_recall": 0.6382123073563397,
+        "macro_f1": 0.6432428804335092,
+        "weighted_f1": 0.6773138228000073,
+        "log_loss": 0.9148809759710097
+      },
+      "test_metrics": {
+        "accuracy": 0.6804619826756496,
+        "macro_precision": 0.6561920931969863,
+        "macro_recall": 0.6330586942875078,
+        "macro_f1": 0.6404819897736845,
+        "weighted_f1": 0.672662060010148,
+        "log_loss": 0.937853238545367
+      }
+    },
+    "LogisticRegression": {
+      "name": "Logistic Regression",
+      "short_name": "Logistic Regression",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "train_time_sec": 0.472,
+      "train_metrics": {
+        "accuracy": 0.9196944673823286,
+        "macro_precision": 0.9089435376551108,
+        "macro_recall": 0.9268451072818195,
+        "macro_f1": 0.9166744435042662,
+        "weighted_f1": 0.920074452160246,
+        "log_loss": 0.42679065279875467
+      },
+      "valid_metrics": {
+        "accuracy": 0.6946050096339114,
+        "macro_precision": 0.6687256770681063,
+        "macro_recall": 0.6773870122161023,
+        "macro_f1": 0.671947673889683,
+        "weighted_f1": 0.6979171174998114,
+        "log_loss": 0.7056370440085282
+      },
+      "test_metrics": {
+        "accuracy": 0.6737247353224254,
+        "macro_precision": 0.6457386107939399,
+        "macro_recall": 0.650427091740651,
+        "macro_f1": 0.6477507648110165,
+        "weighted_f1": 0.6757194533437286,
+        "log_loss": 0.7282360734273653
+      }
+    },
+    "LinearSVM": {
+      "name": "Linear SVM (Calibrated)",
+      "short_name": "Linear SVM",
+      "params": {
+        "C": 0.5,
+        "class_weight": "None",
+        "calibration": "sigmoid (5-fold CV)"
+      },
+      "train_time_sec": 0.637,
+      "train_metrics": {
+        "accuracy": 0.967588769611891,
+        "macro_precision": 0.9716402432910424,
+        "macro_recall": 0.9593721920592037,
+        "macro_f1": 0.965034293741407,
+        "weighted_f1": 0.9674273394892384,
+        "log_loss": 0.36012403828884454
+      },
+      "valid_metrics": {
+        "accuracy": 0.7052023121387283,
+        "macro_precision": 0.6784414860818248,
+        "macro_recall": 0.6539844072749541,
+        "macro_f1": 0.6605865268562293,
+        "weighted_f1": 0.6952832205607634,
+        "log_loss": 0.6966409490239447
+      },
+      "test_metrics": {
+        "accuracy": 0.6814244465832531,
+        "macro_precision": 0.6542394048446271,
+        "macro_recall": 0.627234104564613,
+        "macro_f1": 0.6335947552434437,
+        "weighted_f1": 0.6695579719836859,
+        "log_loss": 0.7300130645092568
+      }
+    },
+    "RandomForest": {
+      "name": "Random Forest",
+      "short_name": "Random Forest",
+      "params": {
+        "n_estimators": 250,
+        "max_depth": "None",
+        "min_samples_leaf": 2,
+        "class_weight": "balanced"
+      },
+      "train_time_sec": 2.715,
+      "train_metrics": {
+        "accuracy": 0.9380677126341866,
+        "macro_precision": 0.9293076677083741,
+        "macro_recall": 0.9465784742640598,
+        "macro_f1": 0.9366302557710465,
+        "weighted_f1": 0.9383808037512776,
+        "log_loss": 0.4487055538384574
+      },
+      "valid_metrics": {
+        "accuracy": 0.6608863198458574,
+        "macro_precision": 0.6369326666577758,
+        "macro_recall": 0.6484941591068817,
+        "macro_f1": 0.6403068215859745,
+        "weighted_f1": 0.6651750609266275,
+        "log_loss": 0.7767333435437607
+      },
+      "test_metrics": {
+        "accuracy": 0.6400384985563041,
+        "macro_precision": 0.6089562092600341,
+        "macro_recall": 0.6178212716348309,
+        "macro_f1": 0.6115332674740008,
+        "weighted_f1": 0.6433754002585794,
+        "log_loss": 0.8278923838413533
+      }
+    }
+  },
+  "best_model_key": "LogisticRegression",
+  "best_model_name": "Logistic Regression",
+  "best_model_params": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "model_file_size_mb": 0.54,
+  "test_evaluation": {
+    "n_test": 1039,
+    "n_correct": 700,
+    "n_wrong": 339,
+    "overall": {
+      "accuracy": 0.6737247353224254,
+      "macro_precision": 0.6457386107939399,
+      "macro_recall": 0.650427091740651,
+      "macro_f1": 0.6477507648110165,
+      "weighted_f1": 0.6757194533437286,
+      "log_loss": 0.7282360734273653
+    },
+    "per_class": {
+      "Tiêu cực": {
+        "support": 504,
+        "precision": 0.7672,
+        "recall": 0.7321,
+        "f1": 0.7492
+      },
+      "Trung lập": {
+        "support": 240,
+        "precision": 0.4902,
+        "recall": 0.5208,
+        "f1": 0.5051
+      },
+      "Tích cực": {
+        "support": 295,
+        "precision": 0.6799,
+        "recall": 0.6983,
+        "f1": 0.689
+      }
+    },
+    "confusion_matrix": [
+      [
+        369,
+        91,
+        44
+      ],
+      [
+        62,
+        125,
+        53
+      ],
+      [
+        50,
+        39,
+        206
+      ]
+    ],
+    "inference_total_sec": 0.2157,
+    "avg_inference_ms": 0.2076,
+    "error_by_raw_emotion": {
+      "Anger": {
+        "total": 70,
+        "correct": 57,
+        "wrong": 13,
+        "accuracy": 0.8143
+      },
+      "Disgust": {
+        "total": 192,
+        "correct": 130,
+        "wrong": 62,
+        "accuracy": 0.6771
+      },
+      "Enjoyment": {
+        "total": 295,
+        "correct": 206,
+        "wrong": 89,
+        "accuracy": 0.6983
+      },
+      "Fear": {
+        "total": 69,
+        "correct": 53,
+        "wrong": 16,
+        "accuracy": 0.7681
+      },
+      "Other": {
+        "total": 192,
+        "correct": 95,
+        "wrong": 97,
+        "accuracy": 0.4948
+      },
+      "Sadness": {
+        "total": 173,
+        "correct": 129,
+        "wrong": 44,
+        "accuracy": 0.7457
+      },
+      "Surprise": {
+        "total": 48,
+        "correct": 30,
+        "wrong": 18,
+        "accuracy": 0.625
+      }
+    },
+    "sample_errors": [
+      {
+        "text": ":v crush có người yêu rồi",
+        "emotion_raw": "Sadness",
+        "true_label": "Tiêu cực",
+        "pred_label": "Tích cực",
+        "confidence": 0.9593
+      },
+      {
+        "text": "xem đi xem lại không chán , best của best 😭",
+        "emotion_raw": "Enjoyment",
+        "true_label": "Tích cực",
+        "pred_label": "Tiêu cực",
+        "confidence": 0.9145
+      },
+      {
+        "text": "buồn là cái gì mày",
+        "emotion_raw": "Other",
+        "true_label": "Trung lập",
+        "pred_label": "Tiêu cực",
+        "confidence": 0.9143
+      },
+      {
+        "text": "đẹp không",
+        "emotion_raw": "Other",
+        "true_label": "Trung lập",
+        "pred_label": "Tích cực",
+        "confidence": 0.894
+      },
+      {
+        "text": "em mong chỗ tiền anh kiếm được không bị vợ giữ nốt 🤣",
+        "emotion_raw": "Other",
+        "true_label": "Trung lập",
+        "pred_label": "Tích cực",
+        "confidence": 0.8812
+      },
+      {
+        "text": "cưng tởm",
+        "emotion_raw": "Disgust",
+        "true_label": "Tiêu cực",
+        "pred_label": "Tích cực",
+        "confidence": 0.8576
+      },
+      {
+        "text": "tìm đối tác 😔",
+        "emotion_raw": "Enjoyment",
+        "true_label": "Tích cực",
+        "pred_label": "Tiêu cực",
+        "confidence": 0.8551
+      },
+      {
+        "text": "còn tao thì 14 / 2 này trở đi tao không còn fa nữa mà chuyển sang những người già neo đơn .. kkk",
+        "emotion_raw": "Enjoyment",
+        "true_label": "Tích cực",
+        "pred_label": "Tiêu cực",
+        "confidence": 0.832
+      },
+      {
+        "text": "t thấy tội nghiệp thằng cải",
+        "emotion_raw": "Enjoyment",
+        "true_label": "Tích cực",
+        "pred_label": "Tiêu cực",
+        "confidence": 0.8306
+      },
+      {
+        "text": "per xong có cưới nhau không 😂😋",
+        "emotion_raw": "Other",
+        "true_label": "Trung lập",
+        "pred_label": "Tích cực",
+        "confidence": 0.8303
+      },
+      {
+        "text": "tao đang đọc cái lol gì đây :)) sao lại thành truyện giáo dục rồi dume",
+        "emotion_raw": "Surprise",
+        "true_label": "Trung lập",
+        "pred_label": "Tiêu cực",
+        "confidence": 0.8293
+      },
+      {
+        "text": "giáo viên tiếng anh ở cấp thcs cực kì chán , phát âm sai bét , giao tiếp tiếng anh thì cứ ừ à .",
+        "emotion_raw": "Other",
+        "true_label": "Trung lập",
+        "pred_label": "Tiêu cực",
+        "confidence": 0.813
+      }
+    ]
+  },
+  "learning_curve": [
+    {
+      "fraction": 0.1,
+      "n_samples": 484,
+      "train_acc": 0.9772727272727273,
+      "valid_acc": 0.6204238921001927,
+      "train_macro_f1": 0.9768872918146041,
+      "valid_macro_f1": 0.5820440698646202,
+      "train_loss": 0.46466439440016055,
+      "valid_loss": 0.8723869794252609
+    },
+    {
+      "fraction": 0.2,
+      "n_samples": 968,
+      "train_acc": 0.9679752066115702,
+      "valid_acc": 0.6445086705202312,
+      "train_macro_f1": 0.9671614598996848,
+      "valid_macro_f1": 0.6095645095645096,
+      "train_loss": 0.45367615079270324,
+      "valid_loss": 0.8145760983611638
+    },
+    {
+      "fraction": 0.35,
+      "n_samples": 1695,
+      "train_acc": 0.9474926253687316,
+      "valid_acc": 0.6570327552986512,
+      "train_macro_f1": 0.9461332343748823,
+      "valid_macro_f1": 0.6269488819638934,
+      "train_loss": 0.4451746230115251,
+      "valid_loss": 0.7782424571094999
+    },
+    {
+      "fraction": 0.5,
+      "n_samples": 2422,
+      "train_acc": 0.93476465730801,
+      "valid_acc": 0.6685934489402697,
+      "train_macro_f1": 0.9321826145878709,
+      "valid_macro_f1": 0.6409778630051076,
+      "train_loss": 0.4393369149256208,
+      "valid_loss": 0.7565193647055597
+    },
+    {
+      "fraction": 0.65,
+      "n_samples": 3148,
+      "train_acc": 0.9307496823379924,
+      "valid_acc": 0.6676300578034682,
+      "train_macro_f1": 0.9280016711574385,
+      "valid_macro_f1": 0.6423867564363178,
+      "train_loss": 0.4327978993384904,
+      "valid_loss": 0.7460161393135746
+    },
+    {
+      "fraction": 0.8,
+      "n_samples": 3875,
+      "train_acc": 0.9215483870967742,
+      "valid_acc": 0.6811175337186898,
+      "train_macro_f1": 0.9184217682901532,
+      "valid_macro_f1": 0.657463789771482,
+      "train_loss": 0.4311056989535362,
+      "valid_loss": 0.7207502516532437
+    },
+    {
+      "fraction": 1.0,
+      "n_samples": 4844,
+      "train_acc": 0.9196944673823286,
+      "valid_acc": 0.6946050096339114,
+      "train_macro_f1": 0.9166744435042662,
+      "valid_macro_f1": 0.671947673889683,
+      "train_loss": 0.4267906527988632,
+      "valid_loss": 0.7056370440085354
+    }
+  ],
+  "lr_c_curve": [
+    {
+      "C": 0.1,
+      "train_acc": 0.7661023947151114,
+      "valid_acc": 0.6734104046242775,
+      "train_loss": 0.7846190734453318,
+      "valid_loss": 0.8396089533226059,
+      "valid_macro_f1": 0.6539635648404228
+    },
+    {
+      "C": 0.25,
+      "train_acc": 0.8230800990916598,
+      "valid_acc": 0.684971098265896,
+      "train_loss": 0.6517323246818479,
+      "valid_loss": 0.7682221331956406,
+      "valid_macro_f1": 0.6658216258079459
+    },
+    {
+      "C": 0.5,
+      "train_acc": 0.8670520231213873,
+      "valid_acc": 0.6868978805394991,
+      "train_loss": 0.5423202172893606,
+      "valid_loss": 0.728608669180539,
+      "valid_macro_f1": 0.666192126598974
+    },
+    {
+      "C": 1.0,
+      "train_acc": 0.9196944673823286,
+      "valid_acc": 0.6946050096339114,
+      "train_loss": 0.42679065279875467,
+      "valid_loss": 0.7056370440085282,
+      "valid_macro_f1": 0.671947673889683
+    },
+    {
+      "C": 1.5,
+      "train_acc": 0.9457060280759703,
+      "valid_acc": 0.6955684007707129,
+      "train_loss": 0.360326933409122,
+      "valid_loss": 0.7015043954522946,
+      "valid_macro_f1": 0.6701500340649901
+    },
+    {
+      "C": 2.0,
+      "train_acc": 0.9607762180016516,
+      "valid_acc": 0.6946050096339114,
+      "train_loss": 0.3151612246382381,
+      "valid_loss": 0.7024881223125877,
+      "valid_macro_f1": 0.6689657617594619
+    },
+    {
+      "C": 3.0,
+      "train_acc": 0.9779108175061932,
+      "valid_acc": 0.6907514450867052,
+      "train_loss": 0.25923646839849357,
+      "valid_loss": 0.7111773654064839,
+      "valid_macro_f1": 0.6642083809312873
+    },
+    {
+      "C": 5.0,
+      "train_acc": 0.9900908340214699,
+      "valid_acc": 0.6859344894026975,
+      "train_loss": 0.19147889946870336,
+      "valid_loss": 0.7335968567684615,
+      "valid_macro_f1": 0.6581962031437287
+    }
+  ],
+  "svm_c_curve": [
+    {
+      "C": 0.1,
+      "train_acc": 0.8695293146160198,
+      "valid_acc": 0.6946050096339114,
+      "train_loss": 0.456134906359443,
+      "valid_loss": 0.6948066078144283,
+      "valid_macro_f1": 0.648750866578316
+    },
+    {
+      "C": 0.25,
+      "train_acc": 0.9287778695293146,
+      "valid_acc": 0.7003853564547207,
+      "train_loss": 0.3909810097284335,
+      "valid_loss": 0.6914281982052126,
+      "valid_macro_f1": 0.6553821402278863
+    },
+    {
+      "C": 0.5,
+      "train_acc": 0.967588769611891,
+      "valid_acc": 0.7052023121387283,
+      "train_loss": 0.36012403828884454,
+      "valid_loss": 0.6966409490239447,
+      "valid_macro_f1": 0.6605865268562293
+    },
+    {
+      "C": 1.0,
+      "train_acc": 0.9900908340214699,
+      "valid_acc": 0.6965317919075145,
+      "train_loss": 0.3458634810784003,
+      "valid_loss": 0.7058561390262486,
+      "valid_macro_f1": 0.6509004349475157
+    },
+    {
+      "C": 2.0,
+      "train_acc": 0.9975227085053675,
+      "valid_acc": 0.6926782273603083,
+      "train_loss": 0.34401508042336076,
+      "valid_loss": 0.715576373358249,
+      "valid_macro_f1": 0.6440329887239914
+    }
+  ],
+  "top_features_by_class": {
+    "Tiêu cực": [
+      {
+        "term": "ngu",
+        "weight": 1.407
+      },
+      {
+        "term": "sợ",
+        "weight": 1.3353
+      },
+      {
+        "term": "emo_buon",
+        "weight": 1.204
+      },
+      {
+        "term": "huhu",
+        "weight": 1.1174
+      },
+      {
+        "term": "đau",
+        "weight": 1.0588
+      },
+      {
+        "term": "tội",
+        "weight": 1.0236
+      },
+      {
+        "term": "mất",
+        "weight": 1.0064
+      },
+      {
+        "term": "lồn",
+        "weight": 0.9651
+      },
+      {
+        "term": "ghét",
+        "weight": 0.9434
+      },
+      {
+        "term": "gì",
+        "weight": 0.9319
+      },
+      {
+        "term": "buồn",
+        "weight": 0.8675
+      },
+      {
+        "term": "lũ",
+        "weight": 0.8571
+      },
+      {
+        "term": "ác",
+        "weight": 0.8514
+      },
+      {
+        "term": "bỏ",
+        "weight": 0.835
+      },
+      {
+        "term": "gớm",
+        "weight": 0.7777
+      }
+    ],
+    "Trung lập": [
+      {
+        "term": "à",
+        "weight": 1.0308
+      },
+      {
+        "term": "ngờ",
+        "weight": 0.9537
+      },
+      {
+        "term": "ủa",
+        "weight": 0.9154
+      },
+      {
+        "term": "wow",
+        "weight": 0.9094
+      },
+      {
+        "term": "sao",
+        "weight": 0.8914
+      },
+      {
+        "term": "của người",
+        "weight": 0.857
+      },
+      {
+        "term": "nên",
+        "weight": 0.8244
+      },
+      {
+        "term": "rồi có",
+        "weight": 0.7677
+      },
+      {
+        "term": "bất ngờ",
+        "weight": 0.7655
+      },
+      {
+        "term": "à emo_vui",
+        "weight": 0.7652
+      },
+      {
+        "term": "ngơ",
+        "weight": 0.7366
+      },
+      {
+        "term": "vậy emo_buon",
+        "weight": 0.7175
+      },
+      {
+        "term": "thay",
+        "weight": 0.7035
+      },
+      {
+        "term": "hả",
+        "weight": 0.6957
+      },
+      {
+        "term": "chờ",
+        "weight": 0.6909
+      }
+    ],
+    "Tích cực": [
+      {
+        "term": "cười",
+        "weight": 1.734
+      },
+      {
+        "term": "cưng",
+        "weight": 1.6328
+      },
+      {
+        "term": "emo_vui",
+        "weight": 1.4021
+      },
+      {
+        "term": "dễ",
+        "weight": 1.3926
+      },
+      {
+        "term": "vui",
+        "weight": 1.2863
+      },
+      {
+        "term": "đẹp",
+        "weight": 1.2618
+      },
+      {
+        "term": "kk",
+        "weight": 1.227
+      },
+      {
+        "term": "yêu",
+        "weight": 1.1583
+      },
+      {
+        "term": "dễ thương",
+        "weight": 1.1565
+      },
+      {
+        "term": "phê",
+        "weight": 1.1459
+      },
+      {
+        "term": "đáng yêu",
+        "weight": 1.0948
+      },
+      {
+        "term": "ơn",
+        "weight": 1.0914
+      },
+      {
+        "term": "chuẩn",
+        "weight": 1.0324
+      },
+      {
+        "term": "hay",
+        "weight": 0.9895
+      },
+      {
+        "term": "nè không",
+        "weight": 0.8777
+      }
+    ]
+  }
+}

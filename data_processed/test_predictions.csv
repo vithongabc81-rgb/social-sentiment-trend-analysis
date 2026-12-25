@@ -1,0 +1,1040 @@
+﻿text,emotion_raw,sentiment,label_id,pred_id,pred_sentiment,prob_tieu_cuc,prob_trung_lap,prob_tich_cuc,max_prob,is_correct
+làm chó khổ lắm chứ bộ :((,Sadness,Tiêu cực,0,0,Tiêu cực,0.985288,0.010405,0.004307,0.985288,True
+tử hình con mẹ nó lũ chó má không có tính người đi . khổ thân lũ trẻ,Anger,Tiêu cực,0,0,Tiêu cực,0.974352,0.02204,0.003607,0.974352,True
+nó ở cái tầm vũ trụ chuẩn mẹ rồi,Other,Trung lập,1,2,Tích cực,0.251201,0.344962,0.403836,0.403836,False
+nấu cơm như vậy xong đi lên nhà xem hoạt hình .. đến lúc hết phim xuống để xới cơm thì .... khét lẹt,Sadness,Tiêu cực,0,0,Tiêu cực,0.462444,0.155217,0.382339,0.462444,True
+ừ thì là chuyện cổ tích . cháu đang đi đường thẳng gặp mấy chú thì phải rẽ ngang . 😢😢,Sadness,Tiêu cực,0,0,Tiêu cực,0.96249,0.023042,0.014468,0.96249,True
+rụng cả răng khi xem không nhặt được mồm kkk,Enjoyment,Tích cực,2,0,Tiêu cực,0.342227,0.320467,0.337306,0.342227,False
+câu chyện cổ tích thật ý nghĩa 😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.024808,0.028309,0.946884,0.946884,True
+nó mà là đặc vụ thật thì lại ngớ người 😂,Other,Trung lập,1,2,Tích cực,0.262051,0.354534,0.383415,0.383415,False
+gãy tay,Sadness,Tiêu cực,0,1,Trung lập,0.262944,0.535015,0.202041,0.535015,False
+per năm nay 2 đứa quyết định ngồi hay đứng kkk,Enjoyment,Tích cực,2,2,Tích cực,0.155663,0.278533,0.565804,0.565804,True
+đó căn bản chỉ là phép lịch sự tối thiếu thôi,Other,Trung lập,1,1,Trung lập,0.415672,0.438647,0.145681,0.438647,True
+yêu hay không yêu không yêu hay yêu nói 1 lời 😂,Enjoyment,Tích cực,2,2,Tích cực,0.131357,0.06133,0.807313,0.807313,True
+khôn lõi đời à ? chừa này,Disgust,Tiêu cực,0,1,Trung lập,0.337263,0.533604,0.129133,0.533604,False
+thôi xong . chia buồn cùng quý quốc,Sadness,Tiêu cực,0,0,Tiêu cực,0.551447,0.272528,0.176025,0.551447,True
+nóng như này ăn vải là thích nhất còn gì ... auto mát,Enjoyment,Tích cực,2,1,Trung lập,0.339371,0.414139,0.246491,0.414139,False
+cũng tên quỳnh nhưng 2 số phận thật khác nhau 😢( chỉ mong được 1 góc nhỏ xiu xíu của b ),Sadness,Tiêu cực,0,0,Tiêu cực,0.608085,0.176977,0.214938,0.608085,True
+thứ mà dễ dàng qa cũng nguy hiểm,Fear,Tiêu cực,0,0,Tiêu cực,0.680069,0.128238,0.191693,0.680069,True
+per mày mà bị như thế này chắc mày phải nhảy ra ngoài vũ trụ luôn nhỉ,Other,Trung lập,1,1,Trung lập,0.217483,0.744069,0.038448,0.744069,True
+add xem ảnh ngoài đời chưa mà nói dume,Disgust,Tiêu cực,0,0,Tiêu cực,0.821284,0.118015,0.060701,0.821284,True
+"bây giờ con đã sai vì đã chưa làm gì được cho cha , con thật sự xin lỗi cha và mẹ ,",Sadness,Tiêu cực,0,0,Tiêu cực,0.679277,0.244332,0.076391,0.679277,True
+có lúc ngồi một mình mà cảm thấy lạc lõng lắm các cậu ak,Sadness,Tiêu cực,0,2,Tích cực,0.25608,0.316382,0.427538,0.427538,False
+thằng lái tàu mua bằng .. con ông cháu cha mới xin vào đây được .... bẻ lái lách ra 1 chút thì có sao đâu ... cục súc vãi ....,Disgust,Tiêu cực,0,1,Trung lập,0.322575,0.525411,0.152014,0.525411,False
+mỗi lần chào cờ :)) đậu má dth vãi :v,Enjoyment,Tích cực,2,2,Tích cực,0.065075,0.045145,0.88978,0.88978,True
+lại nhuộm vàng súng ống rồi,Other,Trung lập,1,1,Trung lập,0.219439,0.677936,0.102625,0.677936,True
+"dm tao thấy người ta không sợ vì rắn mà sợ vì thằng chả la làm hết hồn , toàn núp lén rồi la lên thằng đéo nào mà không sợ chứ",Anger,Tiêu cực,0,0,Tiêu cực,0.957578,0.012676,0.029746,0.957578,True
+cái này thì ai chả đau lòng trời,Sadness,Tiêu cực,0,0,Tiêu cực,0.859463,0.120413,0.020124,0.859463,True
+mình không hiểu tại sao nó không bị phóng điện chết nhỉ ?,Surprise,Trung lập,1,1,Trung lập,0.163609,0.786302,0.050089,0.786302,True
+"hahaa , đợi em ngủ chút tí ròii buôn :))",Enjoyment,Tích cực,2,2,Tích cực,0.035978,0.162799,0.801223,0.801223,True
+kinh quá . đau lắm đây . mà nhìn nổi hết da gà ra .,Disgust,Tiêu cực,0,0,Tiêu cực,0.91834,0.034177,0.047483,0.91834,True
+người anh em thiện lành nhận bao tiền để viết bài này ?,Other,Trung lập,1,1,Trung lập,0.290262,0.464667,0.245071,0.464667,True
+per thật sự là có cách nào dắt bé đi theo được không ? 😭,Other,Trung lập,1,0,Tiêu cực,0.497131,0.301561,0.201307,0.497131,False
+cai nay do co roi . ai con ban nua không,Other,Trung lập,1,1,Trung lập,0.372583,0.474523,0.152894,0.474523,True
+ra sông mò đồng xu cùng ông anh hàng xóm được khoản kếch xù :))),Enjoyment,Tích cực,2,2,Tích cực,0.097303,0.076773,0.825924,0.825924,True
+cười muốn tắt thở 😂😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.008144,0.012538,0.979318,0.979318,True
+"tát cho phát , đêm hôm mất con mẹ nó ngủ . ??",Anger,Tiêu cực,0,0,Tiêu cực,0.630722,0.310994,0.058285,0.630722,True
+cho bạn trai uống nước này nhé 😌,Other,Trung lập,1,2,Tích cực,0.125331,0.203908,0.670761,0.670761,False
+per wow,Surprise,Trung lập,1,1,Trung lập,0.030382,0.960383,0.009234,0.960383,True
+thực ra em mới đang phải là sự lựa chọn chứ không phải là người được lựa chọn đâu 😌.,Sadness,Tiêu cực,0,1,Trung lập,0.172919,0.625265,0.201816,0.625265,False
+ơ . t chỉ quan tâm sao mày lại mặc quần màu hường hình cô gái thôi ??,Other,Trung lập,1,1,Trung lập,0.068038,0.912371,0.019592,0.912371,True
+hic không phải tiền của mình nên có vẻ nhiều người xem nhẹ quá nhỉ . 580k to mà công sức các thứ các thứ của chủ thớt chứ có đi xin đâu ? :)),Disgust,Tiêu cực,0,1,Trung lập,0.297452,0.582441,0.120107,0.582441,False
+má chắc gặp tao chạy mất giày,Fear,Tiêu cực,0,0,Tiêu cực,0.809388,0.121135,0.069477,0.809388,True
+mình hiền mà lúc cáu là chỉ im lặng không nói gì thì là sao ta 🤔,Other,Trung lập,1,0,Tiêu cực,0.488479,0.486977,0.024544,0.488479,False
+1 từ ( nhạt )🙂,Disgust,Tiêu cực,0,2,Tích cực,0.210789,0.091255,0.697956,0.697956,False
+"per hồi nhỏ bị con đỉ này dí lòi lol 😂, bị cắn bầm đen muốn thúi thịt luôn cả tháng hơn mới hết . mà đươ ̣ c cái con này nuôi nó giữ nhà cửa hay , có nó không sợ ma quỷ gì hết",Fear,Tiêu cực,0,0,Tiêu cực,0.672801,0.087588,0.239611,0.672801,True
+"nhìn là biết cái quả này fa lâu lắm rồi này , cũng may chưa đóng 🕸🕸🕸😂",Disgust,Tiêu cực,0,2,Tích cực,0.153846,0.255081,0.591073,0.591073,False
+"những chuyện trọng đại trong đời ... ta cứ nghe lời vợ khuyên , và làm ngược lại ắt thành công ????",Enjoyment,Tích cực,2,1,Trung lập,0.265068,0.432934,0.301998,0.432934,False
+tao đang cố un crush nhưng khi xem xong video trên thì ..........( khóc không ra nước mắt ),Sadness,Tiêu cực,0,0,Tiêu cực,0.830874,0.069756,0.09937,0.830874,True
+per đồng nghiệp tốt giúp ta dễ vào nhà thương điên kkkk,Enjoyment,Tích cực,2,2,Tích cực,0.300354,0.0689,0.630745,0.630745,True
+per haha bữa 3 đứa mới phong trào xong,Other,Trung lập,1,2,Tích cực,0.115216,0.122642,0.762143,0.762143,False
+thật là một sự mỉa mai,Other,Trung lập,1,1,Trung lập,0.194745,0.509431,0.295824,0.509431,True
+anh cũng bướng làm !,Other,Trung lập,1,2,Tích cực,0.276414,0.239093,0.484493,0.484493,False
+"may công an đến bắt chứ không thì dân chỗ đó cho vào nồi cả rồi , đã có người cắt cử nhau đi mua giềng mẻ rồi đó chứ 😆",Enjoyment,Tích cực,2,0,Tiêu cực,0.402335,0.306925,0.29074,0.402335,False
+s tao lại muốn ăn cái này quá làm cho cay vào chua ngọt với sốt me thêm đậu phộng thề luôn 4kg tao ăn cũng hết,Enjoyment,Tích cực,2,0,Tiêu cực,0.691752,0.06419,0.244058,0.691752,False
+như con ma tơi có ngày ném cho cái cốc vào mặt thì đừng trách,Anger,Tiêu cực,0,0,Tiêu cực,0.875291,0.109151,0.015558,0.875291,True
+"lừa đảo có quy mô đủ để truy tố hình sự rồi nhé , 5 triệu liệu có đủ sức cho chúng sợ không ?! hay là chúng mày lại bị cái chùa ba vàng mua hết nhân tính rồi ?",Disgust,Tiêu cực,0,1,Trung lập,0.355785,0.532398,0.111817,0.532398,False
+mỗi lần bạn trai đi cắt tóc tao đều cảm thấy an tâm mấy phần,Enjoyment,Tích cực,2,2,Tích cực,0.192523,0.052789,0.754688,0.754688,True
+chả có gì vui 😏😏😏,Disgust,Tiêu cực,0,0,Tiêu cực,0.570229,0.298684,0.131087,0.570229,True
+bà tôi giờ mất mấy năm rồi giờ lớn lên rồi mà chả tặng được bà món quà nào cả 😭😭😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.958882,0.014699,0.026419,0.958882,True
+per xong có cưới nhau không 😂😋,Other,Trung lập,1,2,Tích cực,0.10312,0.066611,0.830269,0.830269,False
+"đó là kiểu người thích cuộc sống về đêm và ghét sự thay đổi , về mọi thứ !",Other,Trung lập,1,1,Trung lập,0.404973,0.482652,0.112375,0.482652,True
+ai như tao nghe tự nhiên thấy ấm lòng vãi không,Enjoyment,Tích cực,2,2,Tích cực,0.358659,0.134146,0.507196,0.507196,True
+mink chỉ lo là nhà nước không đủ gạo nuôi mấy anh,Sadness,Tiêu cực,0,0,Tiêu cực,0.720041,0.129537,0.150422,0.720041,True
+"vietcombank 1 tháng trừ hết 22k phí inter với mobile banking , dù tháng đó kau chả xài tới cái nào :((",Sadness,Tiêu cực,0,0,Tiêu cực,0.709386,0.146125,0.144489,0.709386,True
+"ngày hôm ấy , buổi học cuối ... tao bị 2 thg bạn rủ cúp học chơi net :))",Other,Trung lập,1,2,Tích cực,0.42968,0.075164,0.495156,0.495156,False
+đấm cho liên tục vào mồm đéo trượt phát lòn nào cả =)),Other,Trung lập,1,1,Trung lập,0.354471,0.43175,0.21378,0.43175,True
+"xem phim mà cứ nhìn cặp chân của ổng , chân gì mà dài thường thượt . chồi ôi 1m87",Enjoyment,Tích cực,2,0,Tiêu cực,0.581377,0.32227,0.096352,0.581377,False
+đag bị cuồng mấy video của chế này . ai có ngoài video này tag cho mình xem với nhé 😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.116741,0.200554,0.682705,0.682705,True
+loài dê phải gọi ông này bằng cụ,Other,Trung lập,1,1,Trung lập,0.281013,0.554527,0.16446,0.554527,True
+phải giết ngay không nó lại đẻ trứng,Other,Trung lập,1,1,Trung lập,0.27117,0.68277,0.046059,0.68277,True
+per nếu bạn chưa có việc làm :v,Other,Trung lập,1,1,Trung lập,0.282051,0.606212,0.111737,0.606212,True
+"có thể xương của mày nó bị giòn , xuất viện nhớ bổ sug thêm nhiều canxi nhé",Other,Trung lập,1,1,Trung lập,0.063866,0.848123,0.088011,0.848123,True
+oimeoi tao thấy được tao ngày xưa đây rồi =))))),Enjoyment,Tích cực,2,2,Tích cực,0.05613,0.040229,0.903641,0.903641,True
+tưởng thế mà ngầu,Disgust,Tiêu cực,0,1,Trung lập,0.31643,0.486923,0.196647,0.486923,False
+hút ít thôi và hãy chích nhiều hơn 😐,Disgust,Tiêu cực,0,1,Trung lập,0.12649,0.448001,0.425509,0.448001,False
+đẹp không,Other,Trung lập,1,2,Tích cực,0.014029,0.091991,0.893979,0.893979,False
+rớt vô đây chắc chắc khóc tiếng thái lan,Fear,Tiêu cực,0,0,Tiêu cực,0.484329,0.366277,0.149394,0.484329,True
+thông minh hơi muộn nhưng vẫn kịp thông minh !,Enjoyment,Tích cực,2,1,Trung lập,0.175209,0.428403,0.396388,0.428403,False
+xem lại quá nhiều lần đến nỗi không nhớ nổi . vì phim quá hay và ý nghĩa .,Enjoyment,Tích cực,2,2,Tích cực,0.15191,0.111563,0.736527,0.736527,True
+xấu mà đáng yêuc quá,Enjoyment,Tích cực,2,2,Tích cực,0.234069,0.091923,0.674007,0.674007,True
+cho mình hỏi ngu tí . pháp là ở đâu,Other,Trung lập,1,0,Tiêu cực,0.536856,0.386003,0.077142,0.536856,False
+còn chặt cả cây ổi của hàng xóm để lấy cái chạc làm súng đấy cứ,Enjoyment,Tích cực,2,0,Tiêu cực,0.595204,0.298337,0.106459,0.595204,False
+mang anh này về nhà luôn được không 😻,Enjoyment,Tích cực,2,2,Tích cực,0.240733,0.304807,0.45446,0.45446,True
+người ta nói ngu thì chết có gì sai ?,Disgust,Tiêu cực,0,0,Tiêu cực,0.960745,0.030991,0.008263,0.960745,True
+"đúng là không sợ địch mạnh , chỉ sợ chỉ huy ngu như bò",Disgust,Tiêu cực,0,0,Tiêu cực,0.727639,0.2074,0.06496,0.727639,True
+thiết kế đẹp quá,Surprise,Trung lập,1,2,Tích cực,0.064697,0.222169,0.713134,0.713134,False
+thật may em đã gặp được người tài xế tốt 🌸🌸,Enjoyment,Tích cực,2,2,Tích cực,0.173073,0.070484,0.756443,0.756443,True
+cái này thì hôm nào nói chuyện tao nói cho nghe ??,Other,Trung lập,1,1,Trung lập,0.263749,0.60604,0.130211,0.60604,True
+ai có link nhạc mấy bài trên không ạ hay vãi ra,Enjoyment,Tích cực,2,2,Tích cực,0.302089,0.269064,0.428847,0.428847,True
+gía rẻ quá,Surprise,Trung lập,1,1,Trung lập,0.367199,0.518278,0.114524,0.518278,True
+"nên chọn thằng không học bổng , vì thằng đó giàu hơn",Other,Trung lập,1,1,Trung lập,0.269788,0.576134,0.154078,0.576134,True
+nhìn đoạn ổng tránh nó cắn mà nhảy tưng tưng rất chi là điệu nghệ và mang trong đó cả sự tấu hài nữa 🤣🤣,Enjoyment,Tích cực,2,2,Tích cực,0.1488,0.328113,0.523087,0.523087,True
+riêng đéo gì tối nay mà khóc với lóc,Anger,Tiêu cực,0,0,Tiêu cực,0.686875,0.274687,0.038438,0.686875,True
+khi đã đổ vỡ hàn gắn lại chắc gì đã được như lúc đầu :'<,Fear,Tiêu cực,0,1,Trung lập,0.314897,0.444973,0.24013,0.444973,False
+chỉ vì tin “ nó không cắn đâu ” mà tao đã bị “ nó ” cắn 2 lần rồi . dume,Anger,Tiêu cực,0,0,Tiêu cực,0.472579,0.454328,0.073093,0.472579,True
+"per mày ơi trò này lợi hại nè áp dụng ngay :"")))",Enjoyment,Tích cực,2,1,Trung lập,0.282794,0.554481,0.162725,0.554481,False
+thực ra ngoài mày nó còn quan tâm nhiều đứa nữa,Other,Trung lập,1,1,Trung lập,0.228491,0.738692,0.032817,0.738692,True
+và thế đéo nào chúng nó toàn gọi mình là thằng 😏😏😏,Anger,Tiêu cực,0,0,Tiêu cực,0.594045,0.289815,0.11614,0.594045,True
+đứa nào tin là đơn giản thế ra đây tao tát cho vài cái cho tỉnh :),Anger,Tiêu cực,0,2,Tích cực,0.139106,0.117759,0.743135,0.743135,False
+mong bé sớm được mua lại,Sadness,Tiêu cực,0,1,Trung lập,0.053469,0.692343,0.254187,0.692343,False
+"hồi bé đi mua xôi bị một đàn ngỗng đuổi 🙂 may mình đi xe đạp không thì ăn lol ** với chúng nó , cái thứ mất dậy 🙎🏻‍♀️🙎🏻‍♀️🙎🏻‍♀️",Fear,Tiêu cực,0,0,Tiêu cực,0.688543,0.113267,0.198191,0.688543,True
+cười ỉa :)),Enjoyment,Tích cực,2,2,Tích cực,0.002093,0.002083,0.995824,0.995824,True
+quá nguy hiểm,Fear,Tiêu cực,0,0,Tiêu cực,0.903617,0.03542,0.060964,0.903617,True
+thằng ben thật tội nghiệp,Sadness,Tiêu cực,0,0,Tiêu cực,0.784975,0.054983,0.160042,0.784975,True
+tao đéo thấy nó hay trỗ lào mà bọn nó cuồng vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.806676,0.058363,0.134961,0.806676,True
+dkm bọn này thất đức thật,Anger,Tiêu cực,0,0,Tiêu cực,0.826658,0.11802,0.055322,0.826658,True
+nhìn mặt thấy hãm buồi rồi .,Disgust,Tiêu cực,0,0,Tiêu cực,0.894565,0.062922,0.042512,0.894565,True
+bà tao mất rồi :<,Sadness,Tiêu cực,0,0,Tiêu cực,0.879784,0.05273,0.067485,0.879784,True
+có tâm mới có tầm haha,Enjoyment,Tích cực,2,2,Tích cực,0.03615,0.076218,0.887632,0.887632,True
+nhìn thấy ghét ...,Disgust,Tiêu cực,0,0,Tiêu cực,0.934341,0.02136,0.044299,0.934341,True
+đầu độc trẻ em mà sử như vậy là nhẹ quá chuyển công tác ra khỏi nghành,Disgust,Tiêu cực,0,0,Tiêu cực,0.467283,0.254551,0.278166,0.467283,True
+lâu rất lâu mới gặp được lần rồi liết mắt nhìn cái :)))) chưa thấy nó cười,Sadness,Tiêu cực,0,2,Tích cực,0.335922,0.102488,0.56159,0.56159,False
+phòng gì vậy .,Other,Trung lập,1,0,Tiêu cực,0.471013,0.443574,0.085413,0.471013,False
+per nghe lại buồn vãi,Sadness,Tiêu cực,0,0,Tiêu cực,0.823088,0.062476,0.114436,0.823088,True
+khá quá nhể :))),Enjoyment,Tích cực,2,2,Tích cực,0.153119,0.111644,0.735237,0.735237,True
+"có gạt tàn , gạt tàn thuốc dô gạt tàn xong xuôi còn đầu lọc vứt xuống chân .... đéo hiểu",Disgust,Tiêu cực,0,0,Tiêu cực,0.709586,0.208895,0.081519,0.709586,True
+chủ kiểu lol gì đáng yêu vãi ?? :)))),Enjoyment,Tích cực,2,2,Tích cực,0.200131,0.069475,0.730393,0.730393,True
+đau lòng lắm khi tối nay chồng tương lai của tao lại cống hiến sức lực để chăm sóc vợ thằng khác ..,Sadness,Tiêu cực,0,0,Tiêu cực,0.790691,0.098618,0.110691,0.790691,True
+per ồ ồ chân chính chạnh lòng rồi 😂,Enjoyment,Tích cực,2,2,Tích cực,0.287389,0.116096,0.596515,0.596515,True
+"tuyệt với , ước mơ hồi nhỏ của tôi đã được cậu bé này thực hiện",Enjoyment,Tích cực,2,2,Tích cực,0.167309,0.25874,0.573951,0.573951,True
+đây còn hơn cả vua . giàu mà nghĩ lớn làm lớn .,Other,Trung lập,1,1,Trung lập,0.282218,0.430118,0.287664,0.430118,True
+nhìn quả pin ngứa mắt vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.706144,0.164736,0.12912,0.706144,True
+"giá trị lịch sử văn hoá gần nghìn năm đã mất đi rồi :((""",Sadness,Tiêu cực,0,0,Tiêu cực,0.93386,0.02017,0.045971,0.93386,True
+tao buồn mấy năm nay rồi,Sadness,Tiêu cực,0,0,Tiêu cực,0.873448,0.02074,0.105812,0.873448,True
+"ngu và ngang ngược quen rồi , chừa tật nhé",Disgust,Tiêu cực,0,0,Tiêu cực,0.787928,0.113045,0.099026,0.787928,True
+trên thì một kiểu dưới thì kiểu khác,Other,Trung lập,1,0,Tiêu cực,0.513296,0.376224,0.11048,0.513296,False
+chưa bao giờ bắn trúng thứ gì 😆.,Enjoyment,Tích cực,2,0,Tiêu cực,0.443385,0.340998,0.215618,0.443385,False
+bắn không trượt phát nào luôn à,Surprise,Trung lập,1,1,Trung lập,0.15824,0.714922,0.126838,0.714922,True
+hay cực,Enjoyment,Tích cực,2,2,Tích cực,0.151881,0.063298,0.784821,0.784821,True
+"cải tạo được , có tái tạo được 100 % nguyên trạng rồi sao ? giá trị lịch sử văn hoá gần nghìn năm đã mất đi rồi :((",Sadness,Tiêu cực,0,0,Tiêu cực,0.822803,0.038554,0.138643,0.822803,True
+"ngày ngày đều nhìn qua cửa sổ chờ nó đi học ngang qua , nhìn sau lưng thôi cũng đủ vui rồi hhhhhhhhhhhhhhhhhhhhhhh",Enjoyment,Tích cực,2,0,Tiêu cực,0.381319,0.250415,0.368265,0.381319,False
+clm đêm rồi tha cho tao 🙂 tao đéo muốn chạy xuống dưới nhà hoặc là nhịn đến sáng mai đâu 🙂 con gì thì con kệ mẹ 🙂 đừng nhắc đến nhện 🙂,Fear,Tiêu cực,0,0,Tiêu cực,0.684166,0.167851,0.147983,0.684166,True
+mấy thằng mặt địt . chim chưa mọc đủ lông mà lông đã ăn vào tận não chúng mày rồi . đm chúng mày,Anger,Tiêu cực,0,0,Tiêu cực,0.927763,0.066312,0.005925,0.927763,True
+"per vì ss thích coi nặn mụn , c cũng ráng coi hết và cái kết có hậu 😂😂",Enjoyment,Tích cực,2,2,Tích cực,0.074861,0.049861,0.875278,0.875278,True
+giọng không nhìn màn hình tao tưởng là ông bà già nào trên 60 tuổi đang nói á .,Other,Trung lập,1,2,Tích cực,0.266098,0.311156,0.422746,0.422746,False
+mới hôm qua cạo lông mà hôm nay lại dài thế cơ à,Surprise,Trung lập,1,1,Trung lập,0.121758,0.818367,0.059874,0.818367,True
+quan trọng mấy thằng đó có chọn mj không . ngồi đó mà ảo tưởng,Disgust,Tiêu cực,0,1,Trung lập,0.400148,0.43749,0.162362,0.43749,False
+buồn là cái gì mày,Other,Trung lập,1,0,Tiêu cực,0.914335,0.073063,0.012602,0.914335,False
+bắc sơn lạng sơn đang cháy khô rồi mưa cái gì chứ 😠,Other,Trung lập,1,0,Tiêu cực,0.481139,0.480244,0.038617,0.481139,False
+nhìn móng tay bác này mà tao thèm lòng chó quá per,Enjoyment,Tích cực,2,0,Tiêu cực,0.547361,0.148195,0.304444,0.547361,False
+tôi thấy tương lai của tôi trong bức ảnh này :d,Other,Trung lập,1,0,Tiêu cực,0.470222,0.342685,0.187093,0.470222,False
+:v crush có người yêu rồi,Sadness,Tiêu cực,0,2,Tích cực,0.025908,0.014799,0.959293,0.959293,False
+nó tăng động y như tao dị đó :)),Enjoyment,Tích cực,2,2,Tích cực,0.147286,0.285506,0.567207,0.567207,True
+sến đụ dễ sợ 😑,Disgust,Tiêu cực,0,0,Tiêu cực,0.665137,0.115384,0.21948,0.665137,True
+nhưng công nhận nhìn ngáo cỏ yêu thật =)),Enjoyment,Tích cực,2,2,Tích cực,0.091914,0.117036,0.79105,0.79105,True
+đúng là khổ trước sướng sau thế mới giàu =))),Enjoyment,Tích cực,2,2,Tích cực,0.123835,0.290085,0.586081,0.586081,True
+"nếu không xin lỗi em tao , tao hứa cắt tiết từng đứa ... nhưng tao kô giết 🙄. học hành cái lồn gì bọn này .",Anger,Tiêu cực,0,0,Tiêu cực,0.921307,0.052815,0.025878,0.921307,True
+per coi đoạn con chó chết cười luôn em :)),Enjoyment,Tích cực,2,2,Tích cực,0.129293,0.019892,0.850815,0.850815,True
+xem lâu rồi giờ xem lại vẫn buồn cười,Enjoyment,Tích cực,2,2,Tích cực,0.108778,0.039811,0.851411,0.851411,True
+"thích cái câu "" em không yêu anh nữa ""😊😊",Enjoyment,Tích cực,2,2,Tích cực,0.05478,0.030385,0.914836,0.914836,True
+lấy vợ xong bị tàn phá là có thật 😆 béo vãi_chưởng,Disgust,Tiêu cực,0,2,Tích cực,0.165747,0.23864,0.595612,0.595612,False
+loại không biết trân trọng những gì mik nhận được thì mãi mãi chỉ là những kẻ nghèo hèn bẩn thỉu 😒,Disgust,Tiêu cực,0,0,Tiêu cực,0.770753,0.163278,0.065969,0.770753,True
+nhìn kinh 😌,Disgust,Tiêu cực,0,0,Tiêu cực,0.806417,0.137466,0.056118,0.806417,True
+không biết thật mà hix .,Sadness,Tiêu cực,0,0,Tiêu cực,0.672334,0.265412,0.062254,0.672334,True
+per bếp thần thánh thời sanh viên 😂😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.008084,0.128683,0.863233,0.863233,True
+đã từng nên tao hiểu cảm giác ấy . vừa tiếc ly trà sữa vừa phải lết xác đi giặt cái balo,Sadness,Tiêu cực,0,0,Tiêu cực,0.498131,0.261296,0.240573,0.498131,True
+thiệt hả cái ???,Surprise,Trung lập,1,1,Trung lập,0.225512,0.622564,0.151924,0.622564,True
+ây da 1 thời,Other,Trung lập,1,1,Trung lập,0.090293,0.688848,0.220859,0.688848,True
+chuẩn khi người ta gặp nạn không lo cứu đứng lấy dt ra quay rùi đăng kẻ đó mới là người cần lên án,Disgust,Tiêu cực,0,0,Tiêu cực,0.517907,0.201748,0.280345,0.517907,True
+ai cho mình xin page của con này với thích xem nó live stream bán đồ gê,Enjoyment,Tích cực,2,1,Trung lập,0.249018,0.518249,0.232733,0.518249,False
+mày khá là may mắn khi không học tiếng huế đấy =)),Enjoyment,Tích cực,2,0,Tiêu cực,0.442562,0.183338,0.3741,0.442562,False
+"con sâu làm rầu nồi canh , tuyệt đối không có chuyện ....",Disgust,Tiêu cực,0,2,Tích cực,0.32744,0.326097,0.346463,0.346463,False
+ông nào viết vui tính thế =)) cưng thật,Enjoyment,Tích cực,2,2,Tích cực,0.006183,0.007645,0.986172,0.986172,True
+nhìn bọn có người yêu khổ chưa kìa .,Other,Trung lập,1,0,Tiêu cực,0.498787,0.284039,0.217174,0.498787,False
+dễ thương mà,Enjoyment,Tích cực,2,2,Tích cực,0.104929,0.018937,0.876134,0.876134,True
+hi vọng trưa nay lúc ăn cơm vtv24 sẽ không đưa tin về bạn này ạ,Fear,Tiêu cực,0,0,Tiêu cực,0.448188,0.290441,0.261371,0.448188,True
+thế nên bán hàng có tâm là đừng bao giờ nài nỉ khách mua thêm vì biết đâu bạn vô tình làm cho nỗi đau của họ trở nên tồi tệ hơn .,Sadness,Tiêu cực,0,0,Tiêu cực,0.475066,0.46229,0.062644,0.475066,True
+"cái ông này mới xem thì thấy bình thường , mà càng xem lại càng đẹp trai 😂",Enjoyment,Tích cực,2,2,Tích cực,0.138343,0.1636,0.698057,0.698057,True
+mua con lợn 50k được lì xì 40k . ok em ổn,Sadness,Tiêu cực,0,2,Tích cực,0.23109,0.32049,0.448421,0.448421,False
+per mi phải học con nay bán hàng lai chim mới chạy hàng này,Enjoyment,Tích cực,2,2,Tích cực,0.307902,0.219473,0.472625,0.472625,True
+tao cay mẹ khoé mắt,Sadness,Tiêu cực,0,0,Tiêu cực,0.928415,0.041964,0.029622,0.928415,True
+"đm tao quăng bể mẹ nó cái màn hình , chó admin - _ -",Anger,Tiêu cực,0,0,Tiêu cực,0.83285,0.123638,0.043512,0.83285,True
+nụ cười của tôi thiên thần vãi,Enjoyment,Tích cực,2,2,Tích cực,0.072192,0.051268,0.876539,0.876539,True
+"diễn còn cứng quá à , kiểu biết rồi mà còn giả bộ bất ngờ :))",Enjoyment,Tích cực,2,1,Trung lập,0.245505,0.593376,0.161118,0.593376,False
+nhớ lúc trước tao cũng có học quyền và múa tứ linh đao bay thẳng vào trán . :),Sadness,Tiêu cực,0,1,Trung lập,0.157802,0.472401,0.369798,0.472401,False
+một chuyến du lịch vui vẻ,Other,Trung lập,1,2,Tích cực,0.112696,0.144696,0.742607,0.742607,False
+"cảm ơn cha mẹ đã cho mình hình hài này , xin được khôn ngoan để đừng làm đau người khác",Enjoyment,Tích cực,2,0,Tiêu cực,0.541107,0.147312,0.311581,0.541107,False
+mấy thằng súc vật 😡,Disgust,Tiêu cực,0,0,Tiêu cực,0.944452,0.030996,0.024552,0.944452,True
+per nghe đi rồi khóc 1 trận cho thoải mái . đừng cố gồng mình lên nữa,Sadness,Tiêu cực,0,0,Tiêu cực,0.579308,0.294948,0.125744,0.579308,True
+"hai đứa chia tay , tao nhảy vào .",Enjoyment,Tích cực,2,1,Trung lập,0.325569,0.571646,0.102785,0.571646,False
+ăn cơm mốc có khả năng bị ung thư gan cao . hít,Sadness,Tiêu cực,0,0,Tiêu cực,0.426378,0.335308,0.238314,0.426378,True
+lần sau mua mấy con vít gỗ 2cm lém gần bánh :)) lần sau sợ ngay :)),Other,Trung lập,1,2,Tích cực,0.316833,0.226797,0.45637,0.45637,False
+"thì bác cứ tranh luận đi , bác nói đúng thì mình cũng chả nói gì , còn mình thấy cái kiểu cậy nhà mặt đường nhưng tư tưởng nhắn tin kia thì kiểu gì cũng có ngày sấp mặt .",Anger,Tiêu cực,0,0,Tiêu cực,0.74843,0.223701,0.027869,0.74843,True
+anh tây nói tiếng việt giỏi thiệt .,Surprise,Trung lập,1,2,Tích cực,0.215627,0.347238,0.437135,0.437135,False
+per kỉ niệm nhất là những ngày trốn học cùng nhau đi xem phim 😂😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.102204,0.031542,0.866254,0.866254,True
+trắc đấy là nyc của nó 🤣,Enjoyment,Tích cực,2,1,Trung lập,0.196262,0.402611,0.401127,0.402611,False
+quá nguy hiểm .,Fear,Tiêu cực,0,0,Tiêu cực,0.903617,0.03542,0.060964,0.903617,True
+tripod dựng cao lên để chụp thì thần kinh chỗ nào :) dume ghép video đếu xem mà chèn tiêu đề như con cặc ấy,Disgust,Tiêu cực,0,0,Tiêu cực,0.736586,0.148404,0.11501,0.736586,True
+tao chả bao giờ làm thế,Other,Trung lập,1,0,Tiêu cực,0.411936,0.323154,0.26491,0.411936,False
+biết chứ dã từng sài,Other,Trung lập,1,1,Trung lập,0.241297,0.640736,0.117967,0.640736,True
+thôi chết haha ...,Enjoyment,Tích cực,2,2,Tích cực,0.191434,0.310037,0.498529,0.498529,True
+dume mấy con nhãi danh . 😒,Anger,Tiêu cực,0,0,Tiêu cực,0.905299,0.055881,0.038819,0.905299,True
+những cử chỉ đẹp làm từ thiện cho người nghèo hay thiếu đến lấy thừa đi đến cho,Enjoyment,Tích cực,2,2,Tích cực,0.423621,0.074803,0.501576,0.501576,True
+hạnh phúc thật :)),Enjoyment,Tích cực,2,2,Tích cực,0.011993,0.012984,0.975023,0.975023,True
+tao coi xong tao khóc .,Sadness,Tiêu cực,0,0,Tiêu cực,0.732363,0.115173,0.152464,0.732363,True
+đơn giản 🙂,Enjoyment,Tích cực,2,2,Tích cực,0.056164,0.025975,0.917861,0.917861,True
+boss hổng có 6 múi hả :( buồn dị,Sadness,Tiêu cực,0,0,Tiêu cực,0.873836,0.062748,0.063415,0.873836,True
+căn bản là họ không đáng cho mình trân trọng thôi . per,Disgust,Tiêu cực,0,0,Tiêu cực,0.427217,0.215005,0.357778,0.427217,True
+nhìn nữa sao . hỏng yêu đi . cho doi . vui vẻ,Enjoyment,Tích cực,2,2,Tích cực,0.102285,0.146368,0.751347,0.751347,True
+vì ai cũng có mối quan tâm riêng,Other,Trung lập,1,1,Trung lập,0.194562,0.601348,0.204091,0.601348,True
+"hàng loạt các sai phạm , vi phạm diễn ra nhưng bộ giáo dục chưa đưa ra được biện pháp nào có hiệu quả chấm dứt các sự việc tiếp tục xảy ra",Anger,Tiêu cực,0,1,Trung lập,0.211299,0.695043,0.093658,0.695043,False
+per mốt đừg có thiết kế hay xây mấy cái kiểu như dị nhé hem ><,Other,Trung lập,1,0,Tiêu cực,0.393485,0.24387,0.362644,0.393485,False
+tuổi thơ thật đáng yêu . chỉ có người lớn dẫn sai đường các em thôi,Other,Trung lập,1,1,Trung lập,0.099384,0.544852,0.355764,0.544852,True
+"1 cái mồm phải nhét vào não 40 đứa gần như thiểu năng cũng đủ chết rồi . nếu tôi là cô ấy , tôi tát cho không trượt phát nào",Anger,Tiêu cực,0,0,Tiêu cực,0.674643,0.276261,0.049096,0.674643,True
+t chưa được rơi vào hoàn cảnh này nên cũng không biết nữa,Other,Trung lập,1,0,Tiêu cực,0.474106,0.471738,0.054156,0.474106,False
+per giờ thằng gù nhà thờ chạy đi đâu đây :(,Sadness,Tiêu cực,0,0,Tiêu cực,0.849532,0.106134,0.044334,0.849532,True
+má nó thú dị thôi rồi 😂😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.036435,0.126,0.837565,0.837565,True
+boss có bộ đồ ngủ đĩ thõa ghê gớm 😅,Enjoyment,Tích cực,2,0,Tiêu cực,0.480565,0.309217,0.210218,0.480565,False
+"nhìn là biết sapa rồi , thế cũng đố",Disgust,Tiêu cực,0,1,Trung lập,0.251581,0.602834,0.145585,0.602834,False
+nhìn ngon ngẻ v thôi chứ toàn gay qá :((,Disgust,Tiêu cực,0,0,Tiêu cực,0.831854,0.044701,0.123444,0.831854,True
+thực ra chủ nó cũng bẩn vãi :) vầy quá kinh dị rồi :),Fear,Tiêu cực,0,0,Tiêu cực,0.691207,0.06774,0.241053,0.691207,True
+chuẩn đét . t nghỉ công ty cũ cũng vì đồng nghiệp 😭😭😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.727883,0.043319,0.228798,0.727883,True
+chưa 1 lần vấn vương thời c3 =)),Other,Trung lập,1,1,Trung lập,0.076375,0.46889,0.454736,0.46889,True
+chia buồn cùng nước pháp,Sadness,Tiêu cực,0,0,Tiêu cực,0.804885,0.12488,0.070235,0.804885,True
+sau này có nhắn tin thì không phải là chào em mà là chào mọi người,Other,Trung lập,1,1,Trung lập,0.283118,0.495084,0.221798,0.495084,True
+"nhìn một cái rồi thôi , chuyện của những năm trước",Sadness,Tiêu cực,0,0,Tiêu cực,0.464684,0.398021,0.137295,0.464684,True
+nghe cái giọng thằng quay phim ăn nói đoạn cuối thực sự muốn làm 1 đấm nhẹ nhẹ vô cái mỏ nó . chả vui vẻ gì .,Anger,Tiêu cực,0,0,Tiêu cực,0.623176,0.103309,0.273515,0.623176,True
+t thấy dễ mà . không biết thì học khác biết . ez vãi,Enjoyment,Tích cực,2,0,Tiêu cực,0.7659,0.146119,0.08798,0.7659,False
+"câu chốt .... "" chuyện cổ tích per "".... thôi tao quỳ ...",Disgust,Tiêu cực,0,1,Trung lập,0.310809,0.352317,0.336874,0.352317,False
+đáng yêu quá ! tình yêu ông bà thật đẹp !,Enjoyment,Tích cực,2,2,Tích cực,0.006568,0.009799,0.983633,0.983633,True
+động đực à mấy thằng kia ? :(( thương lũ chó nhà tao mấy tuổi rồi vẫn không biết động đực hay đi tìm gái cơ !! =]],Disgust,Tiêu cực,0,0,Tiêu cực,0.837902,0.029806,0.132292,0.837902,True
+có đứa nào nấu cơm rồi nấu luôn cái bếp như tao không,Other,Trung lập,1,1,Trung lập,0.084447,0.537672,0.377881,0.537672,True
+kaka cái mặt bà kìa,Enjoyment,Tích cực,2,2,Tích cực,0.148904,0.201764,0.649333,0.649333,True
+"mới xem 1 đoạn xíu này mà cũng khóc hết hơi , nhìn em bé mất bố mà quay ra nhìn lại con mình đỏ hỏn nằm bên cạnh , thấy thương quá 😭",Sadness,Tiêu cực,0,0,Tiêu cực,0.911898,0.011711,0.076392,0.911898,True
+8h sáng sợ nó ngủ còn chưa dậy á,Other,Trung lập,1,1,Trung lập,0.290413,0.681207,0.02838,0.681207,True
+đã tìm ra cụ tổ của những chiếc sừng,Other,Trung lập,1,1,Trung lập,0.307167,0.553912,0.138921,0.553912,True
+"per bất hạnh vãi , mà tao với mày đéo tạo được niềm vui :v",Sadness,Tiêu cực,0,2,Tích cực,0.239444,0.053824,0.706732,0.706732,False
+má ơi đây chính là thứ ám ảnh nhất cuộc đời con . kẻ thù 😢😢😢,Fear,Tiêu cực,0,0,Tiêu cực,0.94023,0.039121,0.020649,0.94023,True
+bất hạnh qué gì . trung thu thì liên quan mẹ gì đến việc có gấu . tào lao,Disgust,Tiêu cực,0,0,Tiêu cực,0.752389,0.190619,0.056992,0.752389,True
+"ngày xưa đi học gần trường có bày ngỗng , hôm nào nó cũng cà khía rượt tụi học sinh chạy sấp mặt luôn",Fear,Tiêu cực,0,1,Trung lập,0.428784,0.436539,0.134678,0.436539,False
+con nhà người ta kbh làm bố mẹ mình thất vọng 😪,Other,Trung lập,1,0,Tiêu cực,0.678842,0.079281,0.241876,0.678842,False
+per sợ ghê bây .,Fear,Tiêu cực,0,0,Tiêu cực,0.876762,0.083945,0.039293,0.876762,True
+yêu nghề thực sự,Enjoyment,Tích cực,2,2,Tích cực,0.277176,0.318954,0.403869,0.403869,True
+trời ơi ai nuôi chó mà để nó tội thế kia . đéo có trách nhiệm,Disgust,Tiêu cực,0,0,Tiêu cực,0.75386,0.229874,0.016266,0.75386,True
+cuộc đời bà đã nấu hơn 50 nồi bánh chưng rồi nhưng bà chưa bao giờ thấy ai cắt tóc ngắn đi mà xinh như thế này các cháu ạ .,Enjoyment,Tích cực,2,0,Tiêu cực,0.39757,0.250962,0.351468,0.39757,False
+chỉ mong có người đến cuối đời vẫn yêu mình như ngày đầu tiên ❤,Enjoyment,Tích cực,2,2,Tích cực,0.039896,0.076586,0.883518,0.883518,True
+"mọe , chúng mày có thôi đi không ? :)",Anger,Tiêu cực,0,1,Trung lập,0.174271,0.560533,0.265196,0.560533,False
+chỉ còn lại tro tàn,Sadness,Tiêu cực,0,0,Tiêu cực,0.659332,0.235951,0.104717,0.659332,True
+rất vui mừng khi ông ấy rời việt nam an toàn tuyệt đối ....,Enjoyment,Tích cực,2,2,Tích cực,0.051176,0.053477,0.895347,0.895347,True
+ranh con mà láo toét . xem đến đoạn này mà phát bực,Anger,Tiêu cực,0,0,Tiêu cực,0.703708,0.205543,0.090749,0.703708,True
+quan trọng là ông bà nội ngoại bạn phải giàu cái đã,Other,Trung lập,1,1,Trung lập,0.140585,0.448001,0.411413,0.448001,True
+dân kinh doanh khoái đi chợ này lắm nè,Enjoyment,Tích cực,2,0,Tiêu cực,0.450349,0.279857,0.269794,0.450349,False
+nó quan tâm mày là lúc nó cô đơn quá và mày vô tình đi ngang đời nó thôi,Disgust,Tiêu cực,0,0,Tiêu cực,0.656514,0.291191,0.052295,0.656514,True
+đáng yêu =)),Enjoyment,Tích cực,2,2,Tích cực,0.001756,0.002043,0.996201,0.996201,True
+"cấp 1 hiền lành ít nói , ngồi gần 1 cô bé cái gì cũng nhường cô ấy , nhường đến mức nhường luôn tập sách , để bà già phải dẫn ra nhà nó lấy lại ! 😂😂😂",Enjoyment,Tích cực,2,2,Tích cực,0.325768,0.258197,0.416035,0.416035,True
+per hàng hiếm nhà mình,Enjoyment,Tích cực,2,2,Tích cực,0.167396,0.230316,0.602288,0.602288,True
+"cay mắt lắm , mà nhìn nó lại nhớ nhiều kỉ niệm",Sadness,Tiêu cực,0,0,Tiêu cực,0.749509,0.200649,0.049842,0.749509,True
+ác vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.798327,0.094208,0.107465,0.798327,True
+ý bảo mày treo cao vãi đấy . hạ tiêu chuẩn thấp chút bằng cách ngồi xa sóng ra đi tml .,Disgust,Tiêu cực,0,1,Trung lập,0.222519,0.466457,0.311024,0.466457,False
+tạm biệt tổng thống trump !! việt nam hẹn gặp lại ngài !,Other,Trung lập,1,0,Tiêu cực,0.420167,0.366182,0.213651,0.420167,False
+súc vật là có thật .😏,Disgust,Tiêu cực,0,1,Trung lập,0.338343,0.501671,0.159986,0.501671,False
+"đúng vại , với ai nó cũng tỏ ra như thế . hihi 😂",Enjoyment,Tích cực,2,2,Tích cực,0.122741,0.237808,0.639451,0.639451,True
+"con gái mình chỉ vì đến bữa không chịu xuống ăn cơm , cứ du rú trong phòng nên bị bố quát xuống ăn cơm thôi , thế mà nó còn lầm lì vì bị mắng oan đấy",Other,Trung lập,1,0,Tiêu cực,0.683427,0.261729,0.054844,0.683427,False
+"anh biết em có nhiều chuyện , nhưng việc trước mắt là em nộp phạt đã , nếu không xe em sẽ bị thu vào đồn",Other,Trung lập,1,1,Trung lập,0.426828,0.445546,0.127626,0.445546,True
+"tao cũng vậy , mấy cái thiệp chúc noel thời cấp 2 trẻ trâu của lũ bạn vẫn còn nguyên xi",Other,Trung lập,1,0,Tiêu cực,0.692081,0.036382,0.271537,0.692081,False
+ám ảnh đến bây giờ 24 tuổi vẫn sợ ngỗng :))),Fear,Tiêu cực,0,0,Tiêu cực,0.615932,0.046196,0.337872,0.615932,True
+nhận khách tàu nhanh ai muốn không nè,Other,Trung lập,1,1,Trung lập,0.168129,0.5709,0.260971,0.5709,True
+ngáo như con cáo rồi ????,Other,Trung lập,1,1,Trung lập,0.401749,0.500828,0.097423,0.500828,True
+"đm phạt 200 triệu đồng không có tiền đóng phạt 12 tháng tù cho biết , câu thích câu view dơ bẩn cho cá nhân mình",Disgust,Tiêu cực,0,0,Tiêu cực,0.85892,0.082454,0.058626,0.85892,True
+"con chó đăng video , mày bị ngu à mà mỗi mẩu lại hiện chữ ăn cặc à",Anger,Tiêu cực,0,0,Tiêu cực,0.859422,0.119918,0.02066,0.859422,True
+mày xuống thì xuống mẹ mày đi . ngứa cả mắt 😩😩😩😩😩,Anger,Tiêu cực,0,0,Tiêu cực,0.98925,0.008153,0.002598,0.98925,True
+per thuê kiểm kê tài sản do toà án làm bạn ơi . 😂 cả 1 nùi người làm cật lực đấy .,Other,Trung lập,1,1,Trung lập,0.185315,0.555531,0.259154,0.555531,True
+t gặp ngỗng chạy bỏ dép,Fear,Tiêu cực,0,0,Tiêu cực,0.740431,0.148595,0.110974,0.740431,True
+per mốt mua son anh sài luôn,Other,Trung lập,1,2,Tích cực,0.108526,0.428103,0.46337,0.46337,False
+per tao bị con mặt nồi này dí 2 lần táp vào chân bầm tím chạy muốn súc quần .. đang đi không làm gì nó nó cũng dí .. mẹ bà kkk,Anger,Tiêu cực,0,0,Tiêu cực,0.895716,0.084281,0.020004,0.895716,True
+"quần áo với xe thế kia là biết gia đình điều kiện tnao rồi 😂 anw , mong ông bà luôn khỏe mạnh , vui vẻ < 3",Enjoyment,Tích cực,2,2,Tích cực,0.055504,0.143729,0.800766,0.800766,True
+làm bạn với mấy thể loại này cũng nhục cả người,Disgust,Tiêu cực,0,0,Tiêu cực,0.784357,0.135586,0.080057,0.784357,True
+"cưỡng hôn thì phạt 200 . lừa đảo , chiếm đoạt phạt nhằng 5 cu ( củ ).",Disgust,Tiêu cực,0,0,Tiêu cực,0.664232,0.198508,0.137261,0.664232,True
+xem cả chục lần vẫn thấy hạnh phúc lây với cụ bà 😊 không biết mai sau mình có được vậy không,Enjoyment,Tích cực,2,2,Tích cực,0.123264,0.099378,0.777358,0.777358,True
+nếu để ý kĩ thì lái tàu có thể bước xuống và kéo đường ray qua một bên rồi cho tàu bẻ tay lái một chút là cứu được cái xe . tiếc cái xe quá,Sadness,Tiêu cực,0,0,Tiêu cực,0.522243,0.407911,0.069845,0.522243,True
+đau chán riết quen có cái lol gì phải than vãn :)),Disgust,Tiêu cực,0,0,Tiêu cực,0.892815,0.053923,0.053262,0.892815,True
+thanh xuân là để bỏ lỡ 😔,Sadness,Tiêu cực,0,0,Tiêu cực,0.887305,0.0642,0.048495,0.887305,True
+chỗ tao lắm đứa khó chịu vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.689419,0.116741,0.19384,0.689419,True
+chúng ta nên làm như vậy từ lâu mới phải,Enjoyment,Tích cực,2,1,Trung lập,0.345568,0.480762,0.17367,0.480762,False
+bọn công ty nào vậy mọi người cùng nhau lên xiên cho bọn nó mỗi đứa vài phát,Anger,Tiêu cực,0,0,Tiêu cực,0.41645,0.303954,0.279596,0.41645,True
+per chơi với con trai riết nên giờ đéo có người yêu nổi vì tính tình không khác gì con trai,Sadness,Tiêu cực,0,0,Tiêu cực,0.758379,0.164504,0.077116,0.758379,True
+ny tao đbh dỗi . chọc kiểu gì cũng không dỗi . đáng yêu vãi 😂,Enjoyment,Tích cực,2,2,Tích cực,0.087173,0.066884,0.845943,0.845943,True
+chưa cho ba mẹ được gì . vậy có quyền gì mà đòi phàn nàn về những thứ ba mẹ đã rành rụng bao nhiêu năm để lại cho mình,Sadness,Tiêu cực,0,0,Tiêu cực,0.788461,0.172268,0.039271,0.788461,True
+"học không phải vì bằng cấp , học để lấy kiến thức .",Other,Trung lập,1,0,Tiêu cực,0.582788,0.296309,0.120903,0.582788,False
+đụ thế kia thì có khác nào mua cái bánh mà bị đứa bán hàng nó tạt cho gáo nước lạnh đâu 🙄,Disgust,Tiêu cực,0,0,Tiêu cực,0.573013,0.374823,0.052163,0.573013,True
+thật vậy luôn sao per ?,Surprise,Trung lập,1,1,Trung lập,0.0552,0.892225,0.052575,0.892225,True
+không có đạo đức nghề nghiệp rồi :))),Disgust,Tiêu cực,0,2,Tích cực,0.410994,0.100412,0.488594,0.488594,False
+tiếc quá đẹp trai mờ không có chim,Sadness,Tiêu cực,0,2,Tích cực,0.400846,0.15312,0.446034,0.446034,False
+các mày trốn đi bọn chủ tịch đang đến kìa 😨😨😨,Fear,Tiêu cực,0,1,Trung lập,0.42483,0.517708,0.057462,0.517708,False
+có ai chỉ tự yêu bản thân như tôi không :(,Sadness,Tiêu cực,0,0,Tiêu cực,0.766686,0.064581,0.168734,0.766686,True
+😞 đó sẽ là những kỉ niệm thật đẹp,Sadness,Tiêu cực,0,0,Tiêu cực,0.670593,0.11901,0.210397,0.670593,True
+"cái này gọi là truyền thống , không thể nói là quên được",Other,Trung lập,1,1,Trung lập,0.236316,0.619744,0.14394,0.619744,True
+tui còn chưa biết sì phố là gì . ổng biết luôn á trời,Surprise,Trung lập,1,1,Trung lập,0.226945,0.741121,0.031935,0.741121,True
+"má , sờ mông có cái mà táng bố ..??",Anger,Tiêu cực,0,1,Trung lập,0.258247,0.549596,0.192157,0.549596,False
+"sai rõ rồi , bếp công cộng nào cũng phải có lưu mẫu chứ . nếu không lưu thì lại vi phạm thì xử cái đó",Disgust,Tiêu cực,0,1,Trung lập,0.41422,0.526484,0.059296,0.526484,False
+per đó đi chơi nhiều dô hỏi sao da đen -.-,Other,Trung lập,1,1,Trung lập,0.076963,0.904358,0.018679,0.904358,True
+"1 chút đắng , chút chua cay , với 1 chút ngọt ngào ở đâu đó 😞",Sadness,Tiêu cực,0,0,Tiêu cực,0.405135,0.357226,0.237639,0.405135,True
+per giống câu chuyện anh kể hôm bữa qua ha ... con chó này 3 lanh thiệt ak ...,Surprise,Trung lập,1,2,Tích cực,0.364767,0.238764,0.396469,0.396469,False
+tao thề tao rất sợ ma quỷ nên tao rất không dám xem phim,Fear,Tiêu cực,0,0,Tiêu cực,0.786323,0.062475,0.151203,0.786323,True
+phát hiện nghi vấn đổ vỏ :)),Other,Trung lập,1,2,Tích cực,0.132931,0.346782,0.520287,0.520287,False
+người đàn ông quái vật,Disgust,Tiêu cực,0,0,Tiêu cực,0.466498,0.259454,0.274047,0.466498,True
+thế cây này có được gọi là cây tình yêu không ??,Other,Trung lập,1,1,Trung lập,0.080391,0.767878,0.151731,0.767878,True
+cạn lời với bọn súc vật này làm xấu mặt người bắc giang 😑😑😑,Disgust,Tiêu cực,0,0,Tiêu cực,0.952646,0.030135,0.017219,0.952646,True
+cố gắng lên cụ nhé !!❤,Other,Trung lập,1,2,Tích cực,0.046231,0.269607,0.684162,0.684162,False
+"chỉ cần cho em nó 1 điểm tựa , em nó sẽ không ngán cả thế giới :))",Enjoyment,Tích cực,2,1,Trung lập,0.294904,0.418839,0.286257,0.418839,False
+galang thế không bjt . trẻ con còn như thế người lớn chắc không tôgn tại đâu . ước gì cũg được như vậy,Other,Trung lập,1,0,Tiêu cực,0.658095,0.322786,0.019119,0.658095,False
+chỉ là muốn thôi . chứ chờ đợi không biết thời điểm nào thì cái sự mong muốn đó mới tới,Other,Trung lập,1,1,Trung lập,0.156132,0.782199,0.06167,0.782199,True
+"đấy ... y đâu cần phải to tác , phải gào lên cho cả thế giới biết .",Other,Trung lập,1,1,Trung lập,0.159657,0.7554,0.084943,0.7554,True
+ngày xưa đi học văn và toán chắc noa dưới trung bình hết,Disgust,Tiêu cực,0,0,Tiêu cực,0.446601,0.299142,0.254257,0.446601,True
+"tao là trùm nấu cơm kiểu này rồi ,, còn bây giờ mất điện thi nấu bằng bếp ga :))",Enjoyment,Tích cực,2,1,Trung lập,0.164491,0.555496,0.280012,0.555496,False
+có rất rất nhìu thanh niên ở đây bị đứt dây thần kinh hài hước,Disgust,Tiêu cực,0,1,Trung lập,0.217487,0.396794,0.385719,0.396794,False
+"sao mày không như crush của tao , thuỷ triều lên cũng đéo sợ nhé 😆",Enjoyment,Tích cực,2,2,Tích cực,0.367512,0.240409,0.392079,0.392079,True
+ông lão cục súc,Disgust,Tiêu cực,0,0,Tiêu cực,0.626053,0.227811,0.146136,0.626053,True
+nước ngoài cái gì cũng to kể cả sinh vật,Surprise,Trung lập,1,1,Trung lập,0.28309,0.667627,0.049284,0.667627,True
+"nhẹ tay quá phải hơn nữa , may mắn là nó chưa cắn ai hay làm gì ai",Disgust,Tiêu cực,0,1,Trung lập,0.31312,0.486285,0.200595,0.486285,False
+tàn nhang là xác định nhá ??????,Other,Trung lập,1,1,Trung lập,0.147268,0.733396,0.119336,0.733396,True
+cứ thấy trai đẹp là tao hạnh phúc :),Enjoyment,Tích cực,2,2,Tích cực,0.005878,0.003703,0.99042,0.99042,True
+1 bạt tai 2 đạp chứ ở đó bướng,Anger,Tiêu cực,0,2,Tích cực,0.34337,0.286034,0.370597,0.370597,False
+còn tôi tự nhủ dù lớp học tự ý bỏ về hết tôi cũng phải ở lại học đến tiết cuối cùng . hết giờ tôi cứ ngồi đó rồi từ từ bước chậm ra cửa ngoái đầu nhìn lại .,Sadness,Tiêu cực,0,2,Tích cực,0.462697,0.073964,0.463339,0.463339,False
+má con đĩ mèo nó đanh đá thế,Disgust,Tiêu cực,0,1,Trung lập,0.434675,0.501151,0.064174,0.501151,False
+biết là đau lòng nhưng sao bản thân vẫn muốn biết nó,Sadness,Tiêu cực,0,0,Tiêu cực,0.745226,0.163603,0.09117,0.745226,True
+có khi nào kết hôn xong nó giết lấy tiền bảo hiểm không,Fear,Tiêu cực,0,1,Trung lập,0.277469,0.632125,0.090406,0.632125,False
+per chúc bạn may mắn,Other,Trung lập,1,2,Tích cực,0.129529,0.134031,0.736439,0.736439,False
+"lớp 1 tao đã bị nằm sấp lên bàn , bị đánh 20 - 30 cây vì tội viết chữ không có tiến bộ mà có dám hó hé gì đâu . còn học sinh giờ sắp thành hiệu trưởng hết rồi",Disgust,Tiêu cực,0,0,Tiêu cực,0.768032,0.111294,0.120673,0.768032,True
+giọng chú hơi bị dễ thương nhá :)),Enjoyment,Tích cực,2,2,Tích cực,0.018218,0.022472,0.95931,0.95931,True
+"con mong bác dù nghèo nhưng sống luôn luôn vv , chúc bác 1 đời bình an",Enjoyment,Tích cực,2,1,Trung lập,0.224286,0.416179,0.359535,0.416179,False
+"đặt mình vào vị trí của nhau , biết lo lắng suy nghĩ san sẻ cho nhau vậy là đủ rồi . có quá khó không ?",Sadness,Tiêu cực,0,1,Trung lập,0.325299,0.554005,0.120696,0.554005,False
+"tưởng chỉ có trong phim thôi chứ , nay chơi vậy luôn à",Surprise,Trung lập,1,1,Trung lập,0.071713,0.889845,0.038441,0.889845,True
+"đâu phải có tiền muốn làm cha ai thì làm , gì cũng vừa phải thôi . ý thức từ nhỏ không được dạy dỗ cẩn thận",Disgust,Tiêu cực,0,0,Tiêu cực,0.656064,0.314614,0.029322,0.656064,True
+"đã từng nhưng 10 năm về trước cơ , buồn ghê",Sadness,Tiêu cực,0,0,Tiêu cực,0.858441,0.030669,0.11089,0.858441,True
+"video mờ thế còn xác minh được , thế còn lão per đến giờ vẫn im lặng là sao ? 🙂",Surprise,Trung lập,1,1,Trung lập,0.172156,0.465488,0.362355,0.465488,True
+cả người nhà người yêu cũng không đồng ý :((,Sadness,Tiêu cực,0,0,Tiêu cực,0.795622,0.052819,0.151558,0.795622,True
+ăn chọp chẹp cái dume chú à . ghét nhất kiểu ăn vô duyên mất lịch sự này . ăn cà chọp cà chẹp miệng đéo kín được ấy . nghe ứa tai vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.826694,0.12669,0.046617,0.826694,True
+mày ăn cái gì mà khôn vaiz thế,Surprise,Trung lập,1,0,Tiêu cực,0.68176,0.301911,0.01633,0.68176,False
+per dăm ba cái con nhện :))))),Other,Trung lập,1,2,Tích cực,0.200547,0.092565,0.706888,0.706888,False
+😭😭😭😭😭😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.986191,0.006964,0.006845,0.986191,True
+tao đang đọc cái lol gì đây :)) sao lại thành truyện giáo dục rồi dume,Surprise,Trung lập,1,0,Tiêu cực,0.829254,0.078013,0.092732,0.829254,False
+nó lại hợp lí vãi :v,Enjoyment,Tích cực,2,2,Tích cực,0.056027,0.131369,0.812604,0.812604,True
+sao trận này ông này khóc nhỉ :)),Surprise,Trung lập,1,1,Trung lập,0.200761,0.663766,0.135473,0.663766,True
+lúc tối mày cũng nằm mơ nèo nhà mày về . ước gì nó là sự thật 😢,Sadness,Tiêu cực,0,0,Tiêu cực,0.847302,0.116725,0.035972,0.847302,True
+"tao cảnh cáo , page mà đăng mấy video kiểu ngôn lù thế này tao unlike , trả per trả cụ lầy , trả anh thai cho tao",Anger,Tiêu cực,0,1,Trung lập,0.233985,0.626645,0.139369,0.626645,False
+tao chưa nghe nói kính thuỷ lực bai giờ .,Other,Trung lập,1,1,Trung lập,0.232142,0.564666,0.203192,0.564666,True
+per không nhận dạng được mặt bả luôn,Surprise,Trung lập,1,0,Tiêu cực,0.548822,0.316004,0.135174,0.548822,False
+"trai xinh gái đẹp thời đó , nhìn cái xe là biết giáo dục có điều kiện rồi",Other,Trung lập,1,2,Tích cực,0.110049,0.345224,0.544727,0.544727,False
+giống y bố tao 🤣 ngoa khủng khiếp nhưng mà nhà tao vui vãi_chưởng 🤣🤣. điểm danh nhà bố học giỏi văn nào 🤦🏻‍♀️,Enjoyment,Tích cực,2,2,Tích cực,0.063956,0.075797,0.860246,0.860246,True
+"không phù hợp thổ nhưỡng , khí hậu . vậy mà vẫn tung hô , dải ngân để làm khổ dân . quả bóng trách nhiệm chẳng thuộc về ai cả . 😢😢",Sadness,Tiêu cực,0,0,Tiêu cực,0.807924,0.160745,0.03133,0.807924,True
+đ biết tình yêu là gì mà ăn rồi cứ đi thả thính đậu má,Disgust,Tiêu cực,0,0,Tiêu cực,0.622668,0.271232,0.1061,0.622668,True
+haha con mấy cái video toàn đóng vào mỏ nhau không . cười tụt quần 🤣,Enjoyment,Tích cực,2,2,Tích cực,0.185509,0.021034,0.793457,0.793457,True
+có ai không bị giật mình như tao không . nhạt vãi =))),Disgust,Tiêu cực,0,2,Tích cực,0.38151,0.084837,0.533653,0.533653,False
+ai đó hãy tát trà sữa vào mặt tao đi 😭😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.89811,0.06039,0.041499,0.89811,True
+"ngày trước đi mua cái này cho chó của đứa bạn thân . mà 2 thằng thử xong phê quá quyết định mua mỗi đứa 1 cái , và chó 1 cái :))",Enjoyment,Tích cực,2,2,Tích cực,0.225105,0.145457,0.629439,0.629439,True
+trước khi lấy vợ boss có một thân hình hoàn mĩ thế này đây,Sadness,Tiêu cực,0,1,Trung lập,0.132172,0.610338,0.25749,0.610338,False
+lại là bà hàng xóm 😒,Disgust,Tiêu cực,0,0,Tiêu cực,0.602895,0.126068,0.271037,0.602895,True
+vẻ đẹp phi giới tính luôn,Surprise,Trung lập,1,2,Tích cực,0.100941,0.27606,0.622999,0.622999,False
+đợi chờ là hạnh phúc mong rằng hai nhà lãnh đạo trong lần gặp nhau sau sẽ tiến triển hơn nữa,Other,Trung lập,1,2,Tích cực,0.179067,0.232742,0.588191,0.588191,False
+gặp được em nhưng sẽ chỉ quan tâm và bảo vệ em từ xa,Sadness,Tiêu cực,0,0,Tiêu cực,0.441253,0.200836,0.35791,0.441253,True
+hạnh phúc . mà hạnh phúc của đàn ông thì khó nói lắm . kaka,Enjoyment,Tích cực,2,2,Tích cực,0.190323,0.06249,0.747187,0.747187,True
+âu kề ... anh per đã béo từ khi lấy vợ và giống như tất cả các chàng troai khác :))),Other,Trung lập,1,2,Tích cực,0.153762,0.119407,0.726831,0.726831,False
+t mới tính tới bước thất bại chưa tính tới thành công :)),Sadness,Tiêu cực,0,0,Tiêu cực,0.446581,0.156911,0.396507,0.446581,True
+"không nghe lời cha mẹ , không ăn học , giờ đi hốt rác . không có giá trị trong xã hội , bày đặt chữi ai .",Disgust,Tiêu cực,0,0,Tiêu cực,0.495673,0.451692,0.052635,0.495673,True
+bật lửa thời chưa được thu nhỏ,Other,Trung lập,1,1,Trung lập,0.216933,0.600883,0.182184,0.600883,True
+không biết có ai ở trong ngôi nhà không,Fear,Tiêu cực,0,1,Trung lập,0.293216,0.63107,0.075714,0.63107,False
+nhốt hết mấy thành phần hát karaoke đấy vào sọt đi trời,Anger,Tiêu cực,0,0,Tiêu cực,0.516951,0.275672,0.207377,0.516951,True
+bài mà từng nghe khi tổn thương lần đầu,Sadness,Tiêu cực,0,0,Tiêu cực,0.665594,0.148404,0.186002,0.665594,True
+nó hiền thôi chứ nó hung lại đấm cho không trượt phát lào . 🤣,Other,Trung lập,1,1,Trung lập,0.291359,0.49553,0.213111,0.49553,True
+họp lớp cấp 2 đi được 2 lần . cấp 3 năm trước năm nay thôi nhưng đéo 🙂,Disgust,Tiêu cực,0,1,Trung lập,0.262844,0.386587,0.350569,0.386587,False
+một bài dịch hay,Enjoyment,Tích cực,2,2,Tích cực,0.183706,0.216964,0.599331,0.599331,True
+may quá tao đang nhà đắp chăn xem cảnh này chứ đông vậy đi chắc chớt,Other,Trung lập,1,1,Trung lập,0.18006,0.42582,0.39412,0.42582,True
+dm đạp xe đã mệt lòi cứt ra xong còn hỏi hỏi cái beep,Anger,Tiêu cực,0,0,Tiêu cực,0.860143,0.077413,0.062443,0.860143,True
+woa ... dài dữ ..😃😃,Surprise,Trung lập,1,2,Tích cực,0.015167,0.379445,0.605388,0.605388,False
+chọn cây đẹp đẹp rồi để các bạn trẻ đổ xô đến vì hiếu kỳ lại gây tắc đường à dume,Disgust,Tiêu cực,0,1,Trung lập,0.257943,0.457051,0.285006,0.457051,False
+coi xong đoan này . tao thấy nhớ nhà vô cùng 😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.8683,0.027574,0.104126,0.8683,True
+"má , mặt đúng ngáo luôn 😂",Enjoyment,Tích cực,2,2,Tích cực,0.120603,0.19696,0.682437,0.682437,True
+vậy mình xin chúc đk n năm tới không còn cô đơn nữa nha kkkkklk,Enjoyment,Tích cực,2,0,Tiêu cực,0.615149,0.072584,0.312267,0.615149,False
+đẹp trai mà bị đá à =)),Surprise,Trung lập,1,2,Tích cực,0.035862,0.224912,0.739226,0.739226,False
+"mình theo dõi mấy nick quân nhân , tập trận , pccc ... hay vãi luôn á .",Enjoyment,Tích cực,2,2,Tích cực,0.235922,0.221678,0.5424,0.5424,True
+mịa thằng ghép nhạc :)))),Disgust,Tiêu cực,0,2,Tích cực,0.360056,0.268298,0.371646,0.371646,False
+crush đéo bị thịt nhé :d nó cũng ế vãi vì tội chảnh chóa,Anger,Tiêu cực,0,0,Tiêu cực,0.638436,0.068499,0.293065,0.638436,True
+đây đây thiệt là hãm,Disgust,Tiêu cực,0,0,Tiêu cực,0.508703,0.184275,0.307022,0.508703,True
+nghiệt ngã hơn là phi hành gia đéo tuyển mấy đứa lùn :((,Sadness,Tiêu cực,0,0,Tiêu cực,0.660955,0.080914,0.25813,0.660955,True
+"thứ yêu nghiệt , nhỏ g vẫn sợ nó nhất sau mấy con lắm chân t . t",Fear,Tiêu cực,0,0,Tiêu cực,0.753345,0.108983,0.137672,0.753345,True
+đkm mấy thằng mặt cặc ! gặp bà thì bà lại đá cho thọt con mẹ nó dái lên cổ xem chúng mày có cười mà khoe chiến tích được không . đm lũ chó chết không riềng 😡😡,Anger,Tiêu cực,0,0,Tiêu cực,0.98075,0.004387,0.014862,0.98075,True
+"nhớ lại ngày đó , làm pg bán giấy , cười suốt ngày , khách chửi cũng cười , mà nhớ thời đó ghê , mới 1 , 2 năm chứ mấy",Enjoyment,Tích cực,2,2,Tích cực,0.211656,0.115811,0.672533,0.672533,True
+per coi phim này chắc chết luôn trong rạp 😂,Fear,Tiêu cực,0,2,Tích cực,0.242558,0.163145,0.594297,0.594297,False
+má tao xem mà lo thằng quay phim tét không à ? có ai như tao không ?,Fear,Tiêu cực,0,0,Tiêu cực,0.489276,0.171981,0.338743,0.489276,True
+mày độc ác vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.828776,0.114486,0.056738,0.828776,True
+"nhìn cảnh 2 bố con hôn từ biệt , em bé cũng rướn mặt theo hôn bố mà chảy nước mắt , em bé như thế chắc không biết diễn , đúng là cảnh đẹp quá",Sadness,Tiêu cực,0,0,Tiêu cực,0.513991,0.090548,0.395461,0.513991,True
+"thời thanh xuân tôi từng yêu quý nét hiền thục của chị hiền mai . và đúng như cái tên hiền mai của chị , tên và tâm tính đều đẹp , hiếu thảo khó ai bằng . em xin chúc bác có thêm nhiều sức khoẻ để chị có được nhg tháng ngày hạnh phúc , ấm áp bên mẹ ạ .",Enjoyment,Tích cực,2,2,Tích cực,0.066254,0.052423,0.881323,0.881323,True
+ko bằng con 🐕,Other,Trung lập,1,0,Tiêu cực,0.526437,0.263321,0.210242,0.526437,False
+dume đêm ròii =))) tao cười vãi tí hàng xóm qua đánh bỏ mẹ,Fear,Tiêu cực,0,2,Tích cực,0.204226,0.017202,0.778572,0.778572,False
+phải chi quán đầu tư cái máy hút bụi thì đỡ cho anh ấy quá =))),Other,Trung lập,1,1,Trung lập,0.108916,0.55038,0.340703,0.55038,True
+thương em :(,Sadness,Tiêu cực,0,0,Tiêu cực,0.941527,0.004068,0.054405,0.941527,True
+chúc mừng,Enjoyment,Tích cực,2,2,Tích cực,0.066112,0.124999,0.80889,0.80889,True
+rồi chưng ngắn như tao sao nhảy qua 😿,Sadness,Tiêu cực,0,1,Trung lập,0.335216,0.437593,0.227191,0.437593,False
+bề ngoài tỏ ra cứng cỏi nhưng bên trong con chó đó luôn khao khát tình thương từ con người,Other,Trung lập,1,0,Tiêu cực,0.669004,0.165904,0.165092,0.669004,False
+thô nhưg thật :)),Enjoyment,Tích cực,2,2,Tích cực,0.075689,0.131399,0.792913,0.792913,True
+"đúng rồi , kiên trì thêm một chút nữa đi ! :v",Enjoyment,Tích cực,2,2,Tích cực,0.184689,0.28748,0.527831,0.527831,True
+đằng này họ nghĩ tao muốn giết người rồi chửi tao bị thần kinh rồi cho trôi qua mọi chuyện,Sadness,Tiêu cực,0,0,Tiêu cực,0.7155,0.164086,0.120414,0.7155,True
+anh yêu đứa bướng lắm vì mỗi lần em bướng là anh treo em lên sàn nhà đập mát tay,Other,Trung lập,1,2,Tích cực,0.16218,0.134055,0.703765,0.703765,False
+giả sử mà bị thằng nào bỏ túi cả lọ nó có chửi không nhỉ,Other,Trung lập,1,1,Trung lập,0.381479,0.585476,0.033045,0.585476,True
+cái thứ gì đâu không 😈,Disgust,Tiêu cực,0,0,Tiêu cực,0.620804,0.353099,0.026097,0.620804,True
+cay đắng ngọt bùi . nhưng cay đắng thì thường nhiều hơn =)),Other,Trung lập,1,0,Tiêu cực,0.38959,0.29034,0.32007,0.38959,False
+học rmit thì chắc chắn là gia phả nhà nó giàu vcd rồi . thế thì chọn thằng có tiền học bổng chứ còn gì nữa -)),Other,Trung lập,1,1,Trung lập,0.254992,0.709835,0.035173,0.709835,True
+chân thành và giản dị . con yêu mến tình cảm của 2 cụ,Enjoyment,Tích cực,2,0,Tiêu cực,0.512389,0.197359,0.290252,0.512389,False
+"biết có người binh mà mới chửi lại đó , con hư tại mẹ thui",Disgust,Tiêu cực,0,0,Tiêu cực,0.673972,0.262601,0.063427,0.673972,True
+"nói dân trí thấp lại tự ái , hỏi nhiều hỏng nhiệm vụ nó lại quy tội chống người thi hành công vụ thì ăn lồn",Disgust,Tiêu cực,0,0,Tiêu cực,0.806153,0.149152,0.044694,0.806153,True
+cả đám súc vật này,Anger,Tiêu cực,0,0,Tiêu cực,0.694032,0.228826,0.077142,0.694032,True
+cay mắt,Sadness,Tiêu cực,0,0,Tiêu cực,0.867463,0.10434,0.028196,0.867463,True
+bán hàng online hồi năm cấp 3 :))) tháng hè ấy đi quanh hạnh phúc để giao hàng với bố . được lãi 4 tr :)))),Enjoyment,Tích cực,2,2,Tích cực,0.033095,0.044358,0.922547,0.922547,True
+tha cho cô chú đó đi,Disgust,Tiêu cực,0,1,Trung lập,0.21298,0.675654,0.111366,0.675654,False
+sao có dầu ăn ở đây nhỉ ?,Surprise,Trung lập,1,1,Trung lập,0.054028,0.909131,0.036841,0.909131,True
+nhà anh có cơ to nhưng óc anh bằng quả nho !!,Disgust,Tiêu cực,0,1,Trung lập,0.168574,0.489022,0.342405,0.489022,False
+ấy thế mà đã 6 năm rồi . bây giờ còn không nhớ được những đứa nào đã học cùng mình nữa rồi 😪,Sadness,Tiêu cực,0,0,Tiêu cực,0.593448,0.289618,0.116934,0.593448,True
+nếu người ta sai thì gọi công an xử lý còn không thì bạn không có quyền nhé,Disgust,Tiêu cực,0,0,Tiêu cực,0.675498,0.263355,0.061148,0.675498,True
+đẹp đôi vãi 🤩,Enjoyment,Tích cực,2,2,Tích cực,0.016388,0.166475,0.817137,0.817137,True
+cẩn thận quá cô ơi,Other,Trung lập,1,1,Trung lập,0.258611,0.640876,0.100514,0.640876,True
+mình rất rất muốn đi nhưng trong túi kô còn xu mẹ nào vân kiều ơi,Sadness,Tiêu cực,0,0,Tiêu cực,0.562705,0.233545,0.20375,0.562705,True
+xấu còn đóng vai mất dạy,Disgust,Tiêu cực,0,0,Tiêu cực,0.917316,0.050635,0.032049,0.917316,True
+"ngày xưa , ngoài thú vui chọc chó dí , còn chọc cho ngỗg rượt . cách giảm cân hịu quả nhất cho mấy đứa lười 😂. nhớ lại vui thật , đúg là thời sửu nhi .",Enjoyment,Tích cực,2,2,Tích cực,0.153159,0.114405,0.732436,0.732436,True
+per sao chủ đề gái mê tiền dạo này hot nhỉ :))),Surprise,Trung lập,1,1,Trung lập,0.130152,0.741337,0.128511,0.741337,True
+mới tết xong . tặng cặp bánh chưng là ưng nhất :)),Enjoyment,Tích cực,2,2,Tích cực,0.178065,0.056179,0.765756,0.765756,True
+"má , 1 ngày tao ho 3 4 lần . tao có nên dừng ho lại không mày",Other,Trung lập,1,1,Trung lập,0.438068,0.496696,0.065236,0.496696,True
+khi bạn thật lòng với ai đó . nhưng người ta coi bạn như 1 trò đùa,Other,Trung lập,1,0,Tiêu cực,0.656406,0.15288,0.190714,0.656406,False
+ngày xưa tao cũng viết nhưng bị chị gái đọc trộm từ đó dẹp mẹ nhật ký luôn,Other,Trung lập,1,2,Tích cực,0.366365,0.130201,0.503434,0.503434,False
+"má gần nhà có nuôi 1 cặp ngày nào đi ngang nó nhìn thấy nó quay đầu bỏ chạy , con gì mà dữ thấy mẹ hà",Fear,Tiêu cực,0,0,Tiêu cực,0.838219,0.12712,0.03466,0.838219,True
+nghe như hát trầu văn,Disgust,Tiêu cực,0,0,Tiêu cực,0.462114,0.306191,0.231695,0.462114,True
+per bất nghờ bốc cháy,Other,Trung lập,1,0,Tiêu cực,0.51163,0.428059,0.060311,0.51163,False
+rút kinh nghiệm lần sau cứ khách nào kêu tính tiền thì mình checkin phòng liền nếu tình trạng như vậy thì cho nó dọn phòng khi nào sạch thì cho nó về 😀,Disgust,Tiêu cực,0,0,Tiêu cực,0.630314,0.22965,0.140037,0.630314,True
+thì đúng là sẽ không buồn vì thất tình nữa :((,Sadness,Tiêu cực,0,0,Tiêu cực,0.969149,0.010856,0.019995,0.969149,True
+cố tỏ ra nguy hiểm vãi 😂,Disgust,Tiêu cực,0,0,Tiêu cực,0.617699,0.047332,0.33497,0.617699,True
+sau vụ này ý thức đậu đỗ xe của tài xế sẽ tốt hơn rất nhiều !,Other,Trung lập,1,2,Tích cực,0.262229,0.341032,0.396739,0.396739,False
+ngã xuống thì lại bảo là tự tử do mâu thẫn với chủ,Other,Trung lập,1,1,Trung lập,0.445336,0.486214,0.06845,0.486214,True
+và rồi cô ấy sẽ mãi mãi không có người yêu =((,Sadness,Tiêu cực,0,0,Tiêu cực,0.816103,0.056791,0.127107,0.816103,True
+chắc chưa :))) si nghĩ kĩ lại đi,Other,Trung lập,1,2,Tích cực,0.161542,0.26098,0.577478,0.577478,False
+hy vọng sẽ mau tìm được anh người yêu thật tốt để 5 năm sau có một gia đình như vậy ❤️❤️,Enjoyment,Tích cực,2,2,Tích cực,0.007466,0.018994,0.973541,0.973541,True
+crush ai thì cờ rớt chứ đừng cờ rớt mấy mẹ bán hàng online với làm bất động sản chúng mày nhé :3,Other,Trung lập,1,0,Tiêu cực,0.566733,0.31982,0.113447,0.566733,False
+"per haha nhiều tiền quá mang đây tao tiêu hộ cho , đóng thuế 10 củ phí quá =))",Other,Trung lập,1,2,Tích cực,0.223775,0.199097,0.577128,0.577128,False
+viết tay phải mẹ mày đi . đụ mẹ mày :)),Anger,Tiêu cực,0,0,Tiêu cực,0.667292,0.169208,0.1635,0.667292,True
+may nó không đâm cho lòi ruột,Enjoyment,Tích cực,2,0,Tiêu cực,0.526336,0.218399,0.255265,0.526336,False
+và cứ thế tôi khóa lại 3 năm thanh xuân tươi đẹp của mình :),Enjoyment,Tích cực,2,2,Tích cực,0.114086,0.196789,0.689126,0.689126,True
+"thôi , bớt bớt đi không có ngày lại thiệt thân , nguyên 1 cái vỉa hè rộng thênh thang còn lắm chuyện , lúc nó đánh cho lại bảo bạo lực với nữ",Disgust,Tiêu cực,0,0,Tiêu cực,0.629986,0.316759,0.053255,0.629986,True
+món này ngon vãi,Enjoyment,Tích cực,2,2,Tích cực,0.193111,0.196763,0.610127,0.610127,True
+"ghê tởm , ông thầy đó 🙄",Disgust,Tiêu cực,0,0,Tiêu cực,0.645651,0.176348,0.178001,0.645651,True
+không ngon như lần trước nữa,Disgust,Tiêu cực,0,0,Tiêu cực,0.470538,0.224777,0.304684,0.470538,True
+nằm võng đung đưa cho muỗi khỏi đốt,Other,Trung lập,1,1,Trung lập,0.219,0.595258,0.185742,0.595258,True
+per không cho anh đi tập đâu nha mất bồ như chơi,Fear,Tiêu cực,0,0,Tiêu cực,0.779335,0.103548,0.117117,0.779335,True
+tới luôn em ơi .,Other,Trung lập,1,1,Trung lập,0.168653,0.448193,0.383154,0.448193,True
+ăn ở cái gì huhu,Sadness,Tiêu cực,0,0,Tiêu cực,0.947555,0.046659,0.005786,0.947555,True
+"mình nghĩ sẽ không bao giờ là một thương hiệu quốc gia , là khát vọng về cà phê vn nữa ...",Sadness,Tiêu cực,0,2,Tích cực,0.215746,0.045741,0.738513,0.738513,False
+"người ta đi trước cả ý nghĩ của ông rồi đừng dậy người ta , phải tự hào chứ",Disgust,Tiêu cực,0,0,Tiêu cực,0.599706,0.306372,0.093922,0.599706,True
+"mong là bố mẹ mình không đọc được tin này , sợ vãi",Fear,Tiêu cực,0,0,Tiêu cực,0.576356,0.261765,0.161879,0.576356,True
+"má , chơi dị ai chơi lại , mấy ba",Disgust,Tiêu cực,0,0,Tiêu cực,0.722135,0.227177,0.050687,0.722135,True
+người tài như vậy lại không được sử dụng đúng mục đích … quá buồn,Sadness,Tiêu cực,0,0,Tiêu cực,0.866585,0.052507,0.080908,0.866585,True
+per 🤣🤣 còn có quán như này luôn ah,Surprise,Trung lập,1,2,Tích cực,0.097105,0.389265,0.51363,0.51363,False
+gv có tâm vãi 😂,Enjoyment,Tích cực,2,2,Tích cực,0.296972,0.060055,0.642973,0.642973,True
+sáng nay mình cũng gặp 1 anh công an dễ thương lắm,Enjoyment,Tích cực,2,2,Tích cực,0.067191,0.041702,0.891108,0.891108,True
+hahah thú vị ghê hen,Enjoyment,Tích cực,2,2,Tích cực,0.032744,0.108801,0.858455,0.858455,True
+cười đau ruột 🤣🤣🤣,Enjoyment,Tích cực,2,2,Tích cực,0.004291,0.004412,0.991297,0.991297,True
+đẹp trai ghê :)),Enjoyment,Tích cực,2,2,Tích cực,0.002618,0.019322,0.97806,0.97806,True
+cũng muốn vứt giày cũ nhưng lại không có tiền mua giày mới . đành chấp nhận đau chân vậy,Sadness,Tiêu cực,0,0,Tiêu cực,0.807699,0.145681,0.046619,0.807699,True
+per sau hôm sinh nhật là có cái này . ngon vãi,Enjoyment,Tích cực,2,2,Tích cực,0.15485,0.401523,0.443627,0.443627,True
+bướng tao đập chết cụ mày,Anger,Tiêu cực,0,0,Tiêu cực,0.790326,0.140918,0.068756,0.790326,True
+valentine là lễ tình yêu không phải ngày động dục . hãy vì một valentine lành mạnh đi các bạn trẻ 🙃🙃,Disgust,Tiêu cực,0,2,Tích cực,0.289364,0.249901,0.460736,0.460736,False
+cái quan trọng là ý nghĩ chứ đâu phải nó ngu . =))),Disgust,Tiêu cực,0,2,Tích cực,0.317832,0.307639,0.374529,0.374529,False
+giỡn ngu kiểu đó người ta bị tim giật mình chết rồi sao . giỡn với mình kiểu đó mình đánh cho vỡ mồm luôn,Anger,Tiêu cực,0,0,Tiêu cực,0.731202,0.131754,0.137044,0.731202,True
+quả này cũng chất lắm,Enjoyment,Tích cực,2,1,Trung lập,0.164265,0.584316,0.25142,0.584316,False
+:((( tôi vẫn chưa sẵn sàng để đi học mà,Sadness,Tiêu cực,0,0,Tiêu cực,0.907273,0.059177,0.033551,0.907273,True
+đảng ta bao dung thật < 3,Enjoyment,Tích cực,2,2,Tích cực,0.24874,0.354942,0.396318,0.396318,True
+mát lồng lộng mày ạ,Enjoyment,Tích cực,2,1,Trung lập,0.3043,0.629125,0.066575,0.629125,False
+"chưa nói chuyện thân thiết quan tâm , mới xã giao thôi đã lầm tưởng rồi ấy chứ , haizz khổ lắm",Sadness,Tiêu cực,0,0,Tiêu cực,0.712015,0.214252,0.073734,0.712015,True
+kinh khủng thật :((,Fear,Tiêu cực,0,0,Tiêu cực,0.903586,0.059768,0.036646,0.903586,True
+lâu quá rồi mới nghe lại bài này . từ lúc ctay mối tình đầu :((,Sadness,Tiêu cực,0,0,Tiêu cực,0.654384,0.212104,0.133512,0.654384,True
+"động lực là tình yêu . vì sau khi chia tay , tôi đã thấy mình vô dụng trong một thời gian dài .",Sadness,Tiêu cực,0,1,Trung lập,0.141593,0.702918,0.155489,0.702918,False
+"tao nghĩ chắc do kiếp trước mình tu chưa thành tâm nên kiếp này cuộc đời tao như 1 trò đùa , tạo hóa ghẻ lạnh . chán đời :)))))",Sadness,Tiêu cực,0,0,Tiêu cực,0.601654,0.248129,0.150217,0.601654,True
+lỡ bị tào tháo rượt mà cái wc bên kia thì nhảy thế nào nhỉ,Other,Trung lập,1,1,Trung lập,0.201169,0.77141,0.027421,0.77141,True
+không thấy hay ho gì cả,Disgust,Tiêu cực,0,0,Tiêu cực,0.822874,0.134354,0.042772,0.822874,True
+per mã mẹ biết hôm qua quay video sớm hơn ự,Sadness,Tiêu cực,0,1,Trung lập,0.296687,0.458211,0.245102,0.458211,False
+đọc nhiều chuyện cổ tích vầy thấy yêu cuộc sống hẳn :)),Enjoyment,Tích cực,2,2,Tích cực,0.061281,0.193993,0.744726,0.744726,True
+các bạn trẻ ! người lớn có thể nghe thấy tiếng chó kêu mà không hành động gì để cứu vớt . các em thật đáng khen . cần những bạn trẻ nhân ái như các bạn .,Enjoyment,Tích cực,2,0,Tiêu cực,0.597174,0.127972,0.274854,0.597174,False
+"ay , đau thế , thằng chó !",Anger,Tiêu cực,0,0,Tiêu cực,0.933959,0.05348,0.012561,0.933959,True
+yêu làm mẹ gì rồi phải chia tay người ơi,Sadness,Tiêu cực,0,0,Tiêu cực,0.491956,0.434013,0.074031,0.491956,True
+đỗ ngay góc cua thế có ngày sứt mõm ??,Other,Trung lập,1,1,Trung lập,0.272938,0.60623,0.120832,0.60623,True
+"t nghe nói : đi tập gym sẽ có người yêu ...! awwww . điều đó không sai , điều đó là có thật 😂😂😂",Enjoyment,Tích cực,2,2,Tích cực,0.077112,0.336514,0.586374,0.586374,True
+"chúng ta hầu như ai cũng dùng đôi mắt bao dung để nhìn một người xa lạ , mà đối với người thân bên cạnh lại chỉ nhìn thấy khuyết điểm mà thôi ..",Sadness,Tiêu cực,0,0,Tiêu cực,0.670235,0.196388,0.133377,0.670235,True
+tao ngồi tao khóc 1 buổi ☹️,Sadness,Tiêu cực,0,0,Tiêu cực,0.938151,0.017006,0.044844,0.938151,True
+đm phí hết sức :((,Disgust,Tiêu cực,0,0,Tiêu cực,0.973091,0.006828,0.020081,0.973091,True
+bài này quen quen,Other,Trung lập,1,1,Trung lập,0.109855,0.802039,0.088107,0.802039,True
+mày nghĩ mày cản được tao à ? :)),Other,Trung lập,1,1,Trung lập,0.253785,0.590515,0.1557,0.590515,True
+nhưng sạn quá . ma mà sao lúc đầu có bóng của cánh tay vậy .???,Other,Trung lập,1,1,Trung lập,0.249954,0.68296,0.067087,0.68296,True
+giống tao . nhưng cô ấy có hiểu đâu,Sadness,Tiêu cực,0,1,Trung lập,0.240531,0.555907,0.203562,0.555907,False
+em thấy nó đúng đấy chứ,Enjoyment,Tích cực,2,0,Tiêu cực,0.43288,0.368866,0.198254,0.43288,False
+"trong tất cả các con , con mèo là mất dạy nhất …",Disgust,Tiêu cực,0,0,Tiêu cực,0.772789,0.140697,0.086514,0.772789,True
+ngồi nhìn nó ngủ cũng thấy dth vler đừng nói cười 😌,Enjoyment,Tích cực,2,2,Tích cực,0.283099,0.193324,0.523577,0.523577,True
+sao nỡ lòng nào khiển trách bác ấy . còn họp kiểm điểm nữa . tội quá .,Sadness,Tiêu cực,0,0,Tiêu cực,0.617172,0.335981,0.046846,0.617172,True
+ngày xưa mẹ tao dạy ở miền núi . năm tao học lớp 3 lần đầu tiên lên trường với mẹ . đaumoa mấy con ngỗng mất dạy rượt tao leo lên cây phượng cao chót vót cả tiếng không dám xuống .,Fear,Tiêu cực,0,0,Tiêu cực,0.895432,0.064556,0.040012,0.895432,True
+thực ra chỉ cần nhập đúng input là được thôi mà :d,Enjoyment,Tích cực,2,1,Trung lập,0.104056,0.787288,0.108655,0.787288,False
+per hình như nhà bác có 01 chiếc thì phải ?,Other,Trung lập,1,1,Trung lập,0.206006,0.737307,0.056687,0.737307,True
+tìm mọi lí do để có thể chạy xe ngang nhà nhìn nhà nó phát xong cười mãn nguyện đi về :)),Enjoyment,Tích cực,2,2,Tích cực,0.13067,0.207116,0.662214,0.662214,True
+":)) đang ăn mỳ , không có trứng nhạt lắm , có rụnng thì xin vài quả !",Enjoyment,Tích cực,2,1,Trung lập,0.398576,0.44696,0.154464,0.44696,False
+ma thì làm sao đáng sợ bằng vợ hả người anh em thiện lành ??????,Disgust,Tiêu cực,0,1,Trung lập,0.292775,0.603997,0.103228,0.603997,False
+thứ ba mẹ cho con và con nhận thấy đó là sự đức hạnh tấm lòng cao cả cam on ba mẹ rất nhìu,Enjoyment,Tích cực,2,0,Tiêu cực,0.805658,0.129701,0.064641,0.805658,False
+"dume lương cao nhất vẫn là các lãnh đạo nhé , trăm đến nghìn tỷ :))) mà toàn chạy thêm xe ôm với bán rau :))))",Disgust,Tiêu cực,0,2,Tích cực,0.307797,0.078641,0.613562,0.613562,False
+"cái lò huyền thoại nè per , lúc mình ở chung đó",Enjoyment,Tích cực,2,2,Tích cực,0.114999,0.209234,0.675767,0.675767,True
+"mưa rồi , chỗ tao đang mưa",Other,Trung lập,1,1,Trung lập,0.149694,0.741974,0.108332,0.741974,True
+mình thiì chưa năm nào được trọn vẹn,Sadness,Tiêu cực,0,1,Trung lập,0.268381,0.499581,0.232039,0.499581,False
+câu nói quá chuẩn và ý nghĩa 👍,Enjoyment,Tích cực,2,2,Tích cực,0.070559,0.038376,0.891066,0.891066,True
+t thua cả đứa con nít nữa ám ảnh vãi,Sadness,Tiêu cực,0,0,Tiêu cực,0.837686,0.101246,0.061068,0.837686,True
+khó tính chảnh chó như mèo 🙄,Disgust,Tiêu cực,0,0,Tiêu cực,0.787182,0.12973,0.083088,0.787182,True
+chúc đại kỷ nguyên có một buổi tối ấm áp nha ❤️,Enjoyment,Tích cực,2,2,Tích cực,0.01788,0.031306,0.950814,0.950814,True
+khi bạn muốn lầy và cũng có người lầy cùng bạn =)),Enjoyment,Tích cực,2,2,Tích cực,0.096709,0.410651,0.49264,0.49264,True
+đôi khi hạnh phúc chỉ là những điều giản dị nhất mà chả ai nghĩ tới 😊,Enjoyment,Tích cực,2,2,Tích cực,0.26091,0.232075,0.507015,0.507015,True
+đi hành xác chẳng có cái vẹo gì :))) tao đi 1 lần tao cạch,Disgust,Tiêu cực,0,1,Trung lập,0.351724,0.381513,0.266762,0.381513,False
+nóng cỡ nào nhĩ,Other,Trung lập,1,1,Trung lập,0.092045,0.667157,0.240798,0.667157,True
+"thôi bảo em gái xuống ngủ với mẹ đi , còn em percó sợ ma không ? thì ngủ với anh . hehe",Enjoyment,Tích cực,2,2,Tích cực,0.334991,0.26427,0.400739,0.400739,True
+"còn tôi thì lại khác , thanh xuân của tôi chả có bây giờ gặp được aiii và hạnh phúc bền lâu cả :(",Sadness,Tiêu cực,0,0,Tiêu cực,0.918421,0.033189,0.048391,0.918421,True
+e thắc mắc là cố gắng 1 năm mà rủi ro khách hàng hay bên nhà sx dây không cảm động là ăn cám ạ 😌,Sadness,Tiêu cực,0,1,Trung lập,0.239405,0.383113,0.377483,0.383113,False
+em đi bộ chết mẹ đây này,Sadness,Tiêu cực,0,0,Tiêu cực,0.638378,0.138764,0.222858,0.638378,True
+thề chứ .. phim nay xem đi xem lại không thấy chán ... vẫn như mớinxem vậy,Enjoyment,Tích cực,2,0,Tiêu cực,0.621215,0.096709,0.282075,0.621215,False
+"quán này chắc không đông , đang ăn mà thấy có mà ói",Disgust,Tiêu cực,0,1,Trung lập,0.385916,0.585783,0.028301,0.585783,False
+bất nhân,Disgust,Tiêu cực,0,1,Trung lập,0.459578,0.469621,0.070801,0.469621,False
+thằng khốn nạn,Anger,Tiêu cực,0,0,Tiêu cực,0.899228,0.04846,0.052312,0.899228,True
+"cổ nhân có câu : thương cho roi , cho vọt - ghét cho ngọt cho bùi . muốn con trở thành người tốt , nhưng gv nghiêm khắc thì lại phản đối . thật không thể hiểu nổi .",Anger,Tiêu cực,0,0,Tiêu cực,0.791582,0.06897,0.139448,0.791582,True
+nhìn mặt ông thầy cay lắm :)),Enjoyment,Tích cực,2,2,Tích cực,0.339305,0.106245,0.55445,0.55445,True
+thật hay đùa ác vậy . không thể tin được,Surprise,Trung lập,1,1,Trung lập,0.348598,0.524643,0.126759,0.524643,True
+nicholas liang nhà xài cái này phải không ?,Surprise,Trung lập,1,1,Trung lập,0.24664,0.616187,0.137173,0.616187,True
+bởi vì gặp nhau sai thời điểm nên tôi mất người mãi mãi ...,Sadness,Tiêu cực,0,0,Tiêu cực,0.588517,0.225402,0.186082,0.588517,True
+mấy vụ giết người chặt xác gần đây ở việt nam toàn là người hiền lành 🤔🤔🤔,Other,Trung lập,1,1,Trung lập,0.364351,0.497616,0.138033,0.497616,True
+cảm động vleu haha,Enjoyment,Tích cực,2,2,Tích cực,0.01948,0.021038,0.959482,0.959482,True
+có lẽ vậy là tốt nhất,Sadness,Tiêu cực,0,1,Trung lập,0.089558,0.651665,0.258777,0.651665,False
+bé gái đáng yêuc quá :))). dth nữa,Enjoyment,Tích cực,2,2,Tích cực,0.020738,0.040732,0.93853,0.93853,True
+"học chán phèo , chả có gì đáng nhớ",Sadness,Tiêu cực,0,0,Tiêu cực,0.826702,0.129406,0.043892,0.826702,True
+per nói bao nhiêu lần cũng không thấy đủ ... em yêu anh,Enjoyment,Tích cực,2,0,Tiêu cực,0.460242,0.274124,0.265635,0.460242,False
+lớp 5 mà viết kiểu này cô đánh gãy tay .,Fear,Tiêu cực,0,0,Tiêu cực,0.441755,0.378566,0.179679,0.441755,True
+maii ban thanh nhung nhớ cái này không hic 😭😭😭😭😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.934977,0.020559,0.044465,0.934977,True
+haha giờ thấy thằng nào là cho ăn cây baton,Enjoyment,Tích cực,2,0,Tiêu cực,0.445632,0.267043,0.287325,0.445632,False
+:)) bật nhạc lên và quẩy thôi,Enjoyment,Tích cực,2,1,Trung lập,0.185002,0.44732,0.367679,0.44732,False
+"mất dạy từ nhỏ , đẹp mặt khi bố mẹ nó đang ngồi xem tivi , cứ tưởng hay",Disgust,Tiêu cực,0,2,Tích cực,0.347486,0.145154,0.50736,0.50736,False
+thương nhau còn chả hết dỗi nhau làm chi 😂,Enjoyment,Tích cực,2,0,Tiêu cực,0.50393,0.096699,0.399371,0.50393,False
+khóc vãi 😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.984621,0.007592,0.007786,0.984621,True
+"toàn xử ép , đi tù gần được 7 năm rồi đền người ta 200 triệu . thời gian tuổi trẻ của con người rẻ mạt quâ",Disgust,Tiêu cực,0,0,Tiêu cực,0.532228,0.373592,0.094181,0.532228,True
+mai đấu giá thử cai lap cua mình chứa toàn tài liệu tiếng nhật 😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.040311,0.231912,0.727777,0.727777,True
+chỉ thấy phối nhạc hay thôi chứ lời tao cảm thấy nghe không có nghĩa lí gì luôn 😐,Other,Trung lập,1,0,Tiêu cực,0.526545,0.236287,0.237168,0.526545,False
+xem xong hết cái video mà cảm thấy buồn cho cái xã hội bây giờ,Sadness,Tiêu cực,0,0,Tiêu cực,0.851949,0.024688,0.123363,0.851949,True
+kệ cha nó,Disgust,Tiêu cực,0,1,Trung lập,0.176739,0.725052,0.098209,0.725052,False
+mình cũng một thời gắn bó với nó,Enjoyment,Tích cực,2,2,Tích cực,0.113538,0.369616,0.516846,0.516846,True
+per được đi thi chưa babe 😂,Enjoyment,Tích cực,2,2,Tích cực,0.133794,0.215859,0.650346,0.650346,True
+ai biết bài nhạc đoạn này không ?,Other,Trung lập,1,1,Trung lập,0.185118,0.731592,0.083291,0.731592,True
+ơ ̉ viê ̣ tao nam sao được như vâ ̣ y,Other,Trung lập,1,1,Trung lập,0.219242,0.580913,0.199845,0.580913,True
+"năm nay mua cân na về nhà ăn dần , tối ra đường xem chúng nó dẫn vợ thằng khác đi chơi ... kaka",Enjoyment,Tích cực,2,0,Tiêu cực,0.634401,0.12529,0.240309,0.634401,False
+đẹp trai thật .,Enjoyment,Tích cực,2,2,Tích cực,0.008901,0.08337,0.907729,0.907729,True
+ủa má . 2 đứa yêu nhau vô duyên và sân si giống nhau vậy ?,Disgust,Tiêu cực,0,1,Trung lập,0.230224,0.472061,0.297715,0.472061,False
+có con cục gạch kia xong chả biết từ đâu đâu lôi ra con ai phôn chơi :))) vô lí vãi :)) hư cấu 🙃,Anger,Tiêu cực,0,1,Trung lập,0.315606,0.451283,0.233111,0.451283,False
+không biết s chứ ngày lúc 17t tao đi phục vụ phòng karaoke ... mình tao 2 phòng chạy qua chạy lại mệt quá vì xỉn ... kkk . thế là tao nghỉ trong ngày đầu vào phục vụ karaoke .🤣🤣🤣,Enjoyment,Tích cực,2,0,Tiêu cực,0.531195,0.117431,0.351374,0.531195,False
+tao tưởng nó té cái đùng chứ . làm ngồi chờ mãi mỏi cả mắt,Sadness,Tiêu cực,0,1,Trung lập,0.416495,0.50987,0.073635,0.50987,False
+"tao buồn quá , tao đang khóc !!!",Sadness,Tiêu cực,0,0,Tiêu cực,0.80862,0.056894,0.134486,0.80862,True
+trò cười . :v,Enjoyment,Tích cực,2,2,Tích cực,0.011746,0.013732,0.974522,0.974522,True
+t nói té 1 cái không dập mề thua gì cũg thua ..,Fear,Tiêu cực,0,0,Tiêu cực,0.643415,0.30277,0.053814,0.643415,True
+"võ nghệ cao siêu đến mấy cũng phụ thuộc vào hung khí , em biết được điều này lên không bao giờ em học võ mà tự xắm cho mình khẩu hoa cải !",Enjoyment,Tích cực,2,0,Tiêu cực,0.385736,0.286046,0.328218,0.385736,False
+"thế mày lại ghép nhạc vào làm gì cho con bé bị tán mấy chục cái , mày ác lắm",Disgust,Tiêu cực,0,0,Tiêu cực,0.796757,0.169816,0.033428,0.796757,True
+loại này đốt có chết không nhỉ,Other,Trung lập,1,1,Trung lập,0.343544,0.598592,0.057864,0.598592,True
+chuyện buồn quá chúng mày à . tao không dám đọc sợ làm quyết tâm có người yêu của tao lung lay 🙄,Fear,Tiêu cực,0,0,Tiêu cực,0.932564,0.035399,0.032037,0.932564,True
+cái kết xàm lông thiệt :)),Disgust,Tiêu cực,0,0,Tiêu cực,0.34464,0.323961,0.331399,0.34464,True
+bụng công nhân thành hố chôn lợn dịch,Disgust,Tiêu cực,0,2,Tích cực,0.346527,0.273821,0.379652,0.379652,False
+nên là có sắp chết tao cũng đéo kể cho ai nghe :))),Other,Trung lập,1,1,Trung lập,0.120842,0.620896,0.258263,0.620896,True
+5tr phạt làm cái lồng gì . phạt 500tr tội sỉ nhục lăng mạ người khác,Disgust,Tiêu cực,0,0,Tiêu cực,0.930087,0.059027,0.010886,0.930087,True
+thật ý nghĩa và hạnh phục cho 2 người họ . nhưng đâu đó trong tao vẫn thấy cái gì đó nó tởm lợn vê lờ 🤔🤔🤔,Disgust,Tiêu cực,0,0,Tiêu cực,0.518918,0.229077,0.252005,0.518918,True
+per không lấy được vợ thì có thể đi tâp gym đêt lấy chồng 😁😁,Enjoyment,Tích cực,2,2,Tích cực,0.282681,0.210449,0.50687,0.50687,True
+tao bẻ cổ mày luôn ấy,Anger,Tiêu cực,0,1,Trung lập,0.402981,0.454314,0.142704,0.454314,False
+"xem tới xem lui không biết bao nhiêu lần , nhưng đều có cùng cảm xúc mỗi lần xem lại . một bộ phim tuyệt vời 👍",Enjoyment,Tích cực,2,2,Tích cực,0.083698,0.075851,0.840451,0.840451,True
+cúi xuống húp liền còn chờ gì nữa thằng chụp ảnh 😃,Other,Trung lập,1,0,Tiêu cực,0.46386,0.288607,0.247533,0.46386,False
+đầu óc đến giờ vẫn còn nặng và đang né tránh mọi người .,Fear,Tiêu cực,0,0,Tiêu cực,0.472607,0.348436,0.178957,0.472607,True
+tuổi thơ của tôi cũng từng có 1 người c . trai bỏ mặc tất cả để bảo vệ tôi 😘😘😘😘,Enjoyment,Tích cực,2,2,Tích cực,0.072056,0.085117,0.842827,0.842827,True
+chộm chó đâu làm ăn như céc lúc cần thì chả thấy đâu,Disgust,Tiêu cực,0,0,Tiêu cực,0.835139,0.154433,0.010428,0.835139,True
+"per nhớ ngày xưa gần nhà mày có đàn ngỗng , tụi khốn nạn đó toàn đi dàn hàng ngang chắn hết đường hết lối , mỗi lần tao đạp xe qua là rượt tao gần chết :v ám ảnh vãi",Fear,Tiêu cực,0,0,Tiêu cực,0.579739,0.061283,0.358978,0.579739,True
+tao đéo ghê con rắn tao ghê mấy cái trồi lên kìa :))),Fear,Tiêu cực,0,2,Tích cực,0.254097,0.100271,0.645632,0.645632,False
+"hà nội làm con người ta trở nên nhỏ nhen và bon chen , luật thi áp dụng như cứt nó chỉ giành cho người có tiền và có quyền",Disgust,Tiêu cực,0,0,Tiêu cực,0.752323,0.125259,0.122418,0.752323,True
+tao bướng nhưng mặt đéo đến nỗi như con bé kia 🤣,Enjoyment,Tích cực,2,0,Tiêu cực,0.765431,0.059789,0.17478,0.765431,False
+vì tao hay bị chúng nó chọc nên thấy buồn,Sadness,Tiêu cực,0,0,Tiêu cực,0.781424,0.069747,0.148829,0.781424,True
+ấm áp vãi .,Enjoyment,Tích cực,2,2,Tích cực,0.131498,0.094379,0.774123,0.774123,True
+cái gì nó cũng có hạn sử dụng cả 🙂,Other,Trung lập,1,0,Tiêu cực,0.414438,0.294852,0.29071,0.414438,False
+thằng đoạn cuối mặc áo hồng đang định gải đít nhưng vì thấy rắn nên anh ấy đã hết ngứa,Enjoyment,Tích cực,2,0,Tiêu cực,0.532224,0.260217,0.207559,0.532224,False
+ngu thì chết ...,Anger,Tiêu cực,0,0,Tiêu cực,0.976774,0.014473,0.008753,0.976774,True
+khúc mắc cười đoạn nào vậy 😑,Disgust,Tiêu cực,0,1,Trung lập,0.047859,0.647059,0.305082,0.647059,False
+"má ơi , coi đến fire tưởng quảng cáo rạp chiếu phim , đến cuối té ra là mái nhà =))",Surprise,Trung lập,1,1,Trung lập,0.106102,0.502552,0.391347,0.502552,True
+ngon xuống đây nói chuyện tử tế với bố như 2 con chó xem,Anger,Tiêu cực,0,0,Tiêu cực,0.626232,0.127522,0.246245,0.626232,True
+nhìn muốn tè ra quần rồi,Fear,Tiêu cực,0,0,Tiêu cực,0.677652,0.154686,0.167662,0.677652,True
+"giáo viên tiếng anh ở cấp thcs cực kì chán , phát âm sai bét , giao tiếp tiếng anh thì cứ ừ à .",Other,Trung lập,1,0,Tiêu cực,0.813009,0.124503,0.062488,0.813009,False
+nguyễn thị hồng phấn cũng may tao không thấy cặp nao hêtd,Sadness,Tiêu cực,0,0,Tiêu cực,0.54189,0.119394,0.338716,0.54189,True
+tạm biệt ánh sáng của đời tao,Sadness,Tiêu cực,0,1,Trung lập,0.128706,0.726917,0.144377,0.726917,False
+"thời gian thấm nhuần yêu thương , nếu đủ kiên nhẫn thì hạnh phúc sẽ đến bên , không sợ sệt 😁",Other,Trung lập,1,2,Tích cực,0.224869,0.057304,0.717827,0.717827,False
+đéo được tích sự gì 😂,Anger,Tiêu cực,0,0,Tiêu cực,0.487921,0.377395,0.134684,0.487921,True
+ê tao đi nhật chưa được 1 năm mà xem video này làm tao loạn ngôn ngữ ghê . thỉnh thoảng phải dừng video ngẫm câu nó nói nghĩa gì,Fear,Tiêu cực,0,0,Tiêu cực,0.562036,0.190675,0.247289,0.562036,True
+nếu chịu khó đặt vào hoàn cảnh của nhau mà sống thì mọi chuyện đã đơn giản hơn rồi .,Sadness,Tiêu cực,0,0,Tiêu cực,0.619731,0.226788,0.153481,0.619731,True
+per sợ nhện đúng không :)),Fear,Tiêu cực,0,2,Tích cực,0.246211,0.159579,0.59421,0.59421,False
+anh tao làm trò đùa cho chúng mày à :'(,Anger,Tiêu cực,0,0,Tiêu cực,0.941171,0.039916,0.018913,0.941171,True
+đẹp khó tin quá,Surprise,Trung lập,1,2,Tích cực,0.181817,0.239407,0.578777,0.578777,False
+rất thuyết phục,Enjoyment,Tích cực,2,2,Tích cực,0.149056,0.41387,0.437074,0.437074,True
+tuyển ngay về làm nghiên cứu viên cao cấp cho các hãng khóa :d,Enjoyment,Tích cực,2,2,Tích cực,0.383754,0.19907,0.417176,0.417176,True
+nhìn thế thôi nhưng làm được video như này cũng khó lắm hay phết 🙂,Other,Trung lập,1,2,Tích cực,0.215519,0.259732,0.524749,0.524749,False
+đẹp trai quá ak,Enjoyment,Tích cực,2,2,Tích cực,0.021811,0.143624,0.834564,0.834564,True
+còn mình nhìn như thằng ngu,Sadness,Tiêu cực,0,0,Tiêu cực,0.948035,0.018795,0.03317,0.948035,True
+đm thằng mập mặt thoả mãn vãi . lần đầu tiên thấy con gái ah,Disgust,Tiêu cực,0,0,Tiêu cực,0.776939,0.113126,0.109935,0.776939,True
+cái mặt thấy ghét,Disgust,Tiêu cực,0,0,Tiêu cực,0.941288,0.027229,0.031483,0.941288,True
+đã bảo cho tôi đi trước rồi mà không chịu . :v,Other,Trung lập,1,0,Tiêu cực,0.595187,0.091948,0.312866,0.595187,False
+dume mệt mỏi thật sự,Anger,Tiêu cực,0,0,Tiêu cực,0.592142,0.355758,0.0521,0.592142,True
+bình tĩnh vô cùng,Other,Trung lập,1,0,Tiêu cực,0.462973,0.321695,0.215333,0.462973,False
+đag đi học mà gặp cảnh này :)) chắc chạy về cúp học luôn,Fear,Tiêu cực,0,0,Tiêu cực,0.578972,0.108706,0.312322,0.578972,True
+chia buồn cùng người dân và đất nước pháp,Sadness,Tiêu cực,0,0,Tiêu cực,0.836568,0.062136,0.101296,0.836568,True
+trốn cũng đéo tha,Anger,Tiêu cực,0,1,Trung lập,0.282758,0.649354,0.067888,0.649354,False
+"sao nghiệt ngã vậy :'( đề nghị bắt luôn con mụ tri hô vớ vẩn , phá vỡ hạnh phúc 1 gia đình",Disgust,Tiêu cực,0,0,Tiêu cực,0.791602,0.099272,0.109126,0.791602,True
+ác quá,Disgust,Tiêu cực,0,0,Tiêu cực,0.823405,0.100985,0.07561,0.823405,True
+"đó tao đi học tới 12 , mà dô lớp lì vẫn bị thầy cho nằm úp trên bàn trước lớp , kéo tà áo dài lên rồi đập cho mấy cây . giờ quánh thì không cho ( trừ mấy thầy cô yêuc quái cho mấy trăm cái bạt tai thì không tính ), phạt quỳ thì cũng lên báo . thua luôn .",Disgust,Tiêu cực,0,0,Tiêu cực,0.687619,0.155948,0.156433,0.687619,True
+vl mồm thì chửi người ta nhem nhẻm ra xong cứ bảo người ta mất dậy :)) chị kia đã chửi được câu đéo nào đâu mà nó cứ bảo mất dậy . đâm hỏng xe người ta xong còn đòi đọ lồn :))))) bố mày lậy . phải tao là tao sút cho tung con mẹ mày cái lồn già lên rồi cho mất dậy cả thể . cứ cậy đẻ 5 lứa rồi lồn rộng mép dài ra đường bắt nạt đứa lồn bé hơn,Anger,Tiêu cực,0,0,Tiêu cực,0.973423,0.01714,0.009437,0.973423,True
+"chả lẽ không không cô bắt học sinh quỳ như thế à ... bây giờ vài bọn “ học giả ” cứ rả rích là thầy cô không giáo dục học trò chỉ đăm đăm vào dạy , lúc thầy cô “ dạy ” thì lại rôm rả về đạo đức nghề giáo ... ôi thôi ... đủ các thể loại",Disgust,Tiêu cực,0,0,Tiêu cực,0.927987,0.058612,0.013401,0.927987,True
+uiiiii hay vì n đổ ra sàn mà n đổ đầy mồm thì pheee,Enjoyment,Tích cực,2,0,Tiêu cực,0.422496,0.220017,0.357488,0.422496,False
+tao còn không dám ăn nói chi ruồi .,Fear,Tiêu cực,0,0,Tiêu cực,0.883756,0.080333,0.035911,0.883756,True
+thằng nào chưa bước vào quán bar hay karaoke giống tao không 😂 trai ngoan điểm danh 😄,Enjoyment,Tích cực,2,2,Tích cực,0.204743,0.173348,0.621909,0.621909,True
+đau đớn quá sao phải tham mấy đồng tiền đó nhỉ,Sadness,Tiêu cực,0,0,Tiêu cực,0.542774,0.420874,0.036352,0.542774,True
+một phút huy hoàng rồi chợt tắt còn hơn le lói giữa ngàn thu,Enjoyment,Tích cực,2,0,Tiêu cực,0.467642,0.354262,0.178096,0.467642,False
+mình nghĩ bà thảo chiếm được công tình yêu là sẽ bán ngay cổ phần cho đại gia bên thái lan nào đó .. mong là chuyện này không bao giờ xảy ra,Other,Trung lập,1,2,Tích cực,0.126963,0.3323,0.540738,0.540738,False
+khổ thân các cháu,Sadness,Tiêu cực,0,0,Tiêu cực,0.817099,0.104133,0.078769,0.817099,True
+nghe thôi đã thấy chảy hết nước miếng rồi =))),Enjoyment,Tích cực,2,2,Tích cực,0.296493,0.191427,0.512079,0.512079,True
+"thao trường đổ mồ hôi để chiến trường đỡ đổ máu , ý thức từ bé đi 🙂",Other,Trung lập,1,1,Trung lập,0.142391,0.593424,0.264185,0.593424,True
+a per doi dap rat tuyet voi . chuc anh thanh cong trong vu nay .,Enjoyment,Tích cực,2,2,Tích cực,0.026195,0.106002,0.867803,0.867803,True
+moá hồi hợp chờ main thắng ai dè thua bởi cái mông huhu,Sadness,Tiêu cực,0,1,Trung lập,0.295224,0.594849,0.109927,0.594849,False
+hicc thương em,Sadness,Tiêu cực,0,2,Tích cực,0.432684,0.040759,0.526558,0.526558,False
+mai thi xong tao sẽ mang đống đề cương đi bán cho đỡ ghét,Disgust,Tiêu cực,0,0,Tiêu cực,0.577733,0.176054,0.246213,0.577733,True
+không mưa thì kêu trời mưa thì cũng kêu trời,Disgust,Tiêu cực,0,1,Trung lập,0.176853,0.738222,0.084924,0.738222,False
+"ko phải con mình , mà xem còn thấy đau như vậy huống gì người trong cuộc . thật là phẫn nộ mà . cơ quan chức năng làm việc quá chậm trễ , đến giờ mà vẫn chưa tìm ra người chịu trách nhiệm . 😠😠😠😠😠😠",Anger,Tiêu cực,0,0,Tiêu cực,0.900874,0.057503,0.041622,0.900874,True
+"dume , phải con tao thì đéo bao giờ chúng mày có cơ hội xin lỗi luôn .",Anger,Tiêu cực,0,0,Tiêu cực,0.783759,0.159894,0.056347,0.783759,True
+tình yêu lớn lên sẽ mang người con gái ta yêu thành gia đình . family is all,Enjoyment,Tích cực,2,2,Tích cực,0.11771,0.141747,0.740543,0.740543,True
+tận cùng của nỗi đau :(,Sadness,Tiêu cực,0,0,Tiêu cực,0.980837,0.013594,0.005569,0.980837,True
+đúng là mỹ nhanh gọn dứt khoát,Enjoyment,Tích cực,2,1,Trung lập,0.07312,0.532764,0.394116,0.532764,False
+2 đg thẳng mãi mãi song song không bao giờ cắt nhau hix hix,Sadness,Tiêu cực,0,0,Tiêu cực,0.745497,0.129183,0.12532,0.745497,True
+per bit cái nay không . hihi,Enjoyment,Tích cực,2,2,Tích cực,0.160432,0.28345,0.556118,0.556118,True
+bất cái con cặc . 21 cái trung thu tao vẫn 1 mình . tao có thấy bất hạnh đâu . khẩu nghiệp,Anger,Tiêu cực,0,0,Tiêu cực,0.810384,0.07227,0.117347,0.810384,True
+một cái ngu thật sứng đáng,Disgust,Tiêu cực,0,0,Tiêu cực,0.770929,0.037474,0.191597,0.770929,True
+vớ vẩn thặc ! marketing cũng có dăm bảy loại và tùy lĩnh vực . dăm ba cái này đăng mà không đọc à,Disgust,Tiêu cực,0,0,Tiêu cực,0.672595,0.213592,0.113813,0.672595,True
+per :)) chắc giống cảm nhận của ông lái oto hôm qua,Enjoyment,Tích cực,2,2,Tích cực,0.126006,0.249866,0.624128,0.624128,True
+per may cho bạn 😄😄😄,Enjoyment,Tích cực,2,2,Tích cực,0.005941,0.01319,0.980869,0.980869,True
+có ai như tao vô đọc bình luận 🤣 tao cười tao xĩu,Enjoyment,Tích cực,2,2,Tích cực,0.069596,0.063143,0.867261,0.867261,True
+"cũng nhờ thầy khắt khe uốn nén bỏ thói hư tật xấu , bây giờ mỗi lần họp lớp đều nhắc tới thầy và vô cùng kính trọng",Enjoyment,Tích cực,2,0,Tiêu cực,0.743923,0.071246,0.184831,0.743923,False
+"khóc không chịu được luôn , và mình cũng sẽ làm được nếu phải đánh đổi tính mạng cho 2 cô con gái bé nhỏ của gia đình mình",Sadness,Tiêu cực,0,0,Tiêu cực,0.557729,0.312441,0.12983,0.557729,True
+đồng nai mùa chim nướng yên xe kaka,Enjoyment,Tích cực,2,2,Tích cực,0.106435,0.171913,0.721652,0.721652,True
+"từ nay ho , thì phải kiếm chỗ nào nằm tạm",Other,Trung lập,1,1,Trung lập,0.194903,0.606887,0.19821,0.606887,True
+"tao cũng là người cuối cùng ra khỏi căn phòng ấy , ngắm nghía lần cuối rồi rời đi , khép lại 3 năm đẹp nhất của đời người . tao không khóc nhưng trong lòng rối bời , muốn ôm hết all vào mình .",Sadness,Tiêu cực,0,0,Tiêu cực,0.536228,0.093516,0.370256,0.536228,True
+dễ thương 😂,Enjoyment,Tích cực,2,2,Tích cực,0.005539,0.002266,0.992195,0.992195,True
+thức ăn cho chó lúc nào cũng ngon :))))))))))),Enjoyment,Tích cực,2,2,Tích cực,0.409319,0.085271,0.505411,0.505411,True
+tao sợ ăn xong nóng đêm gãi toét chân,Fear,Tiêu cực,0,0,Tiêu cực,0.637603,0.289425,0.072973,0.637603,True
+nhìn quả mặt của nó thì tao công nhận thất tình thật đáng thương ?,Sadness,Tiêu cực,0,0,Tiêu cực,0.712985,0.125554,0.161461,0.712985,True
+"chơi game :v cấp 2 trộm tiền bố mẹ đốt gần 10tr vào game , cuối áy náy không chơi nữa nên ngồi bán nick được khoảng 2tr cũng gọi là thu nhập đầu tiên :v",Enjoyment,Tích cực,2,1,Trung lập,0.333813,0.344107,0.32208,0.344107,False
+per ông xã xem khúc nó kéo xe chở con chó nè :)) đọc bình luận hài hước ghê,Enjoyment,Tích cực,2,2,Tích cực,0.140463,0.349465,0.510072,0.510072,True
+bọn lừa đảo,Anger,Tiêu cực,0,0,Tiêu cực,0.653025,0.226909,0.120066,0.653025,True
+là gặp đúng người nhưng lại chẳng đúng thời điểm . cuối cùng vẫn là chúng ta bỏ lỡ nhau 😥😥😥,Sadness,Tiêu cực,0,0,Tiêu cực,0.934809,0.01903,0.046161,0.934809,True
+cưng hết sức nà,Enjoyment,Tích cực,2,2,Tích cực,0.03739,0.016619,0.945991,0.945991,True
+ghê quá đi,Fear,Tiêu cực,0,2,Tích cực,0.281581,0.204322,0.514098,0.514098,False
+tao không sợ đi làm mệt mỏi tao chỉ sợ không có niềm vui với nó,Fear,Tiêu cực,0,0,Tiêu cực,0.610744,0.207254,0.182003,0.610744,True
+khang khang 1 thời cùng nhau vui say ! bjo thì khác rồi thân ai nấy lo hở chị hố hố ;)),Enjoyment,Tích cực,2,0,Tiêu cực,0.420006,0.350833,0.229161,0.420006,False
+vậy thì nói ngoài đời đi,Other,Trung lập,1,1,Trung lập,0.421948,0.536847,0.041204,0.536847,True
+được . đỡ tốn 5 nghìn,Enjoyment,Tích cực,2,2,Tích cực,0.217638,0.339059,0.443304,0.443304,True
+"mà hiệu quả bất ngờ quá , quá đỉnh .",Enjoyment,Tích cực,2,1,Trung lập,0.124272,0.782063,0.093665,0.782063,False
+"mê chơi lọt cóng nè , nhìn vẻ mặt hp của nó mình cũng thấy vui theo",Enjoyment,Tích cực,2,2,Tích cực,0.222513,0.167604,0.609883,0.609883,True
+cách anh ấy chạy thật là đàng ông quá đi mà 😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.038972,0.062649,0.898378,0.898378,True
+em nuôi con lợn mấy năm rồi mà vẫn trống rỗng huhu 😭😭😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.994159,0.002326,0.003515,0.994159,True
+"giờ mà quay lại cái thời đi học , tao thề không ngoan nữa mà sẽ bỏ học đi chơi vài bữa",Other,Trung lập,1,0,Tiêu cực,0.375895,0.304039,0.320066,0.375895,False
+tránh xa tao ra,Disgust,Tiêu cực,0,1,Trung lập,0.343811,0.468392,0.187797,0.468392,False
+đây là lần cuối cùng các bạn nhìn thấy anh ấy :d,Sadness,Tiêu cực,0,2,Tích cực,0.178282,0.1311,0.690618,0.690618,False
+"ai nói kết có hậu , đầu khấc mất vợ tương lai kia kìa",Sadness,Tiêu cực,0,1,Trung lập,0.266325,0.609787,0.123887,0.609787,False
+em buông tay anh nhé .... quá khứ ấy anh hãy xoá hết đi .......,Sadness,Tiêu cực,0,2,Tích cực,0.248142,0.146446,0.605413,0.605413,False
+ông luôn biết trước thời đại . 66 năm trước . ông biết mình sẽ được lập kỷ lục thế giới về bộ móng tay này . ông giỏi thật,Surprise,Trung lập,1,1,Trung lập,0.097555,0.478003,0.424442,0.478003,True
+:))) ra thấy nó xấu chó thì lại về chặn số à,Other,Trung lập,1,0,Tiêu cực,0.809712,0.099144,0.091145,0.809712,False
+đứt quả chuối trong mồm . đéo dám nghĩ kết quả lun,Fear,Tiêu cực,0,1,Trung lập,0.298844,0.614403,0.086754,0.614403,False
+đừng có thấy 6 múi mà ham nha nha 😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.256468,0.210229,0.533303,0.533303,True
+cặp nay dth ghê luôn 😍,Enjoyment,Tích cực,2,2,Tích cực,0.043318,0.129047,0.827635,0.827635,True
+"per mợ mệt , trưa nào cũng nhìn mày nhai chóp chép ..",Disgust,Tiêu cực,0,0,Tiêu cực,0.477876,0.343944,0.17818,0.477876,True
+tiên sư bố mày vỡ màn hình tao rồu,Anger,Tiêu cực,0,0,Tiêu cực,0.467692,0.445703,0.086605,0.467692,True
+cảm ơn các anh chị báo chí phóng viên đã đưa tin . mong cơ quan chức năng hãy làm thật nghiêm . thật mạnh tay vụ này . đến khổ mấy đứa nhỏ . mưa rét thế này . càng nghĩ càng tức .,Anger,Tiêu cực,0,1,Trung lập,0.214307,0.473847,0.311846,0.473847,False
+khổ tâm ghê =)),Sadness,Tiêu cực,0,2,Tích cực,0.279041,0.224581,0.496378,0.496378,False
+"tao sợ chó lắm .""",Fear,Tiêu cực,0,0,Tiêu cực,0.876746,0.06103,0.062224,0.876746,True
+hay à ngheng,Enjoyment,Tích cực,2,1,Trung lập,0.123501,0.661421,0.215079,0.661421,False
+"66 năm trời chỉ để ghi danh kỷ lục dzớ dzẩn , nhìn gớm chết với bất tiện vãi chớ sướng ít chi chịu đựng mấy chục năm trời",Disgust,Tiêu cực,0,0,Tiêu cực,0.61452,0.180296,0.205184,0.61452,True
+đáng yêuc vãi anh ơi,Enjoyment,Tích cực,2,2,Tích cực,0.034548,0.15812,0.807332,0.807332,True
+ít nhất con nhện nó còn yêu mày 🙂🙂🙂,Enjoyment,Tích cực,2,2,Tích cực,0.063499,0.110858,0.825643,0.825643,True
+thằng quay đáng bị đạp cho lăn con cụ ra mới biết sợ =)) cứ tưởng thế là vui 🙂 súc vật,Anger,Tiêu cực,0,0,Tiêu cực,0.591922,0.050343,0.357734,0.591922,True
+t thấy tội nghiệp thằng cải,Enjoyment,Tích cực,2,0,Tiêu cực,0.830632,0.046881,0.122487,0.830632,False
+"đừng so nó với chó ., vì chó nhà tao cũng từng bị nó cắn rồi 🤧. nó đéo ' sợ bố con thằng nào cả .",Anger,Tiêu cực,0,0,Tiêu cực,0.860908,0.105101,0.033991,0.860908,True
+hình như bồ tao cũng tập gym 😶😶,Other,Trung lập,1,0,Tiêu cực,0.566727,0.210305,0.222968,0.566727,False
+"chẳng bao giờ nhà bếp nó nấu đồ ngon cả , toàn thiu thối hoặc kém chất lượng nó mua về làm mới có lãi . trước làm với nhật nó còn bắt làm cho nó như cho công nhân ăn thì thời gian đầu được , đến khi đổi giám đốc là đéo nuốt nổi nữa",Disgust,Tiêu cực,0,0,Tiêu cực,0.608018,0.237378,0.154604,0.608018,True
+bây giờ gái nó chỉ cần bông hoa đồng tiền ném vào mặt nó để nó ăn tiêu chứ nó cần gì cái cây lu miên này .,Disgust,Tiêu cực,0,1,Trung lập,0.381169,0.59421,0.024621,0.59421,False
+"hồi trước nghe câu : "" gái ham tài , trai ham sắc "" nên cố học hành cho nó ham , ai ngờ giờ mới biết nó ham tài sản chứ không phải tài năng .",Disgust,Tiêu cực,0,1,Trung lập,0.171942,0.656186,0.171871,0.656186,False
+"per mai cấm chọc tao cười nhé dume , tao mà không pass probation là do mày đấy =))",Other,Trung lập,1,2,Tích cực,0.288975,0.097524,0.613501,0.613501,False
+xấu vãi đái còn bày đặt,Disgust,Tiêu cực,0,0,Tiêu cực,0.862484,0.064287,0.073229,0.862484,True
+ad cho hỏi nghệ an lúc nào mưa vậy ah 🌧🌧.. ốm cũng cam lòng chứ vã lắm rồi 🥵🥵,Sadness,Tiêu cực,0,1,Trung lập,0.342292,0.601693,0.056015,0.601693,False
+chua cay bùi ngọt mặn cái chả có .,Other,Trung lập,1,0,Tiêu cực,0.505729,0.378247,0.116023,0.505729,False
+hẳn là con số đẹp 😍😍😍,Enjoyment,Tích cực,2,2,Tích cực,0.008048,0.063563,0.928389,0.928389,True
+lũ kiến ở nhà mày thích vậy .,Enjoyment,Tích cực,2,0,Tiêu cực,0.53153,0.356093,0.112377,0.53153,False
+bộ phim đáng xem đó mấy man,Enjoyment,Tích cực,2,2,Tích cực,0.138138,0.061592,0.80027,0.80027,True
+ôi tao đã tìm được người cùng hành tinh ?,Surprise,Trung lập,1,2,Tích cực,0.202744,0.115927,0.681328,0.681328,False
+tuỳ người tuỳ loại,Other,Trung lập,1,0,Tiêu cực,0.605701,0.279738,0.114561,0.605701,False
+nhìn mặt con chó tội vãi,Sadness,Tiêu cực,0,0,Tiêu cực,0.930735,0.032853,0.036412,0.930735,True
+chời ơi mới chụp răng 2 bữa trước về không ngủ được tới nay luôn,Sadness,Tiêu cực,0,1,Trung lập,0.106098,0.562591,0.331311,0.562591,False
+muốn ói,Disgust,Tiêu cực,0,0,Tiêu cực,0.397906,0.39524,0.206854,0.397906,True
+chúc mày mau khoẻ nhá chủ thớt ạ =)),Enjoyment,Tích cực,2,1,Trung lập,0.210813,0.45318,0.336007,0.45318,False
+hiếu nghĩa . nhìn cái này nhớ mắc cười má đào chúc quá 😀😀😀,Enjoyment,Tích cực,2,2,Tích cực,0.006677,0.011627,0.981696,0.981696,True
+"tội mày quá , lần sau mày bình tĩnh hơn nhé",Sadness,Tiêu cực,0,0,Tiêu cực,0.529439,0.335271,0.135289,0.529439,True
+nó đang lợi dụng mày,Disgust,Tiêu cực,0,1,Trung lập,0.420407,0.530126,0.049467,0.530126,False
+lo cho thang bé lỡ rớt điện thoại xuống nước thì ....,Fear,Tiêu cực,0,1,Trung lập,0.33543,0.54537,0.119199,0.54537,False
+đổ vỏ chắc luôn 😌,Disgust,Tiêu cực,0,1,Trung lập,0.213456,0.5668,0.219745,0.5668,False
+lâu lắm rồi chưa ăn được miếng cơm cháy .,Sadness,Tiêu cực,0,1,Trung lập,0.276179,0.544796,0.179025,0.544796,False
+môn này đéo dành cho những người chân ngắn như tao :) bay qua chắc lọt mẹ xuống sông ^^,Fear,Tiêu cực,0,0,Tiêu cực,0.399906,0.256506,0.343589,0.399906,True
+lỡ câu chuyện là thật thì sao . chưa gì lên chửi người ta là rẻ rách,Disgust,Tiêu cực,0,0,Tiêu cực,0.495098,0.449438,0.055464,0.495098,True
+thế theo mấy bác lớp 5 thì viết chữ như thế nào ạ,Other,Trung lập,1,1,Trung lập,0.268599,0.666747,0.064654,0.666747,True
+giữ mãi lòng nhân ái các em nhé ! tấm lòng các em đẹp biết bao .,Enjoyment,Tích cực,2,2,Tích cực,0.177007,0.187004,0.635989,0.635989,True
+mày xinh ghê vậy :d,Enjoyment,Tích cực,2,2,Tích cực,0.059649,0.370065,0.570286,0.570286,True
+"nói mưa là mưa v chời , tôi còn đi chơi đi học nữa mừ .",Sadness,Tiêu cực,0,1,Trung lập,0.295816,0.558831,0.145352,0.558831,False
+người ngoài hành tinh nói tiếng anh ????? nà ní ?????,Surprise,Trung lập,1,1,Trung lập,0.248533,0.463859,0.287609,0.463859,True
+3 thằng ngốc . xem ý nghĩa lắm,Enjoyment,Tích cực,2,2,Tích cực,0.19138,0.092248,0.716372,0.716372,True
+crush hôm nay đeo khẩu trag không thấy nó cười mà nhìn mắt dể thương vãi ra 😂,Enjoyment,Tích cực,2,2,Tích cực,0.309294,0.033051,0.657655,0.657655,True
+phạt thế quá nhẹ ...,Anger,Tiêu cực,0,1,Trung lập,0.420855,0.51089,0.068255,0.51089,False
+cách tốt nhất là đứng lên và chọn 1 nơi khác để tìm 1 thứ tốt đẹp hơn và dễ viết hơn :)),Enjoyment,Tích cực,2,2,Tích cực,0.02358,0.052684,0.923736,0.923736,True
+tội thằng per vãi,Sadness,Tiêu cực,0,0,Tiêu cực,0.950787,0.015786,0.033427,0.950787,True
+làm phục vụ xong 4 tháng đi hà nội 1 lần chỉ để gặp người yêu xong giờ thì mới biết là nó cắm nguyên cây sừng lên đầu mình,Sadness,Tiêu cực,0,2,Tích cực,0.348955,0.215663,0.435382,0.435382,False
+lâu lắm rồi mới nge lại bài này ... vẫn thấy hay như ngày nào ...,Enjoyment,Tích cực,2,2,Tích cực,0.308,0.186614,0.505387,0.505387,True
+no ́ xâ ́ u tao thi ̀...,Disgust,Tiêu cực,0,2,Tích cực,0.356437,0.169628,0.473935,0.473935,False
+bọn bây giống tao không ? chứ ghét mấy đứa troll rớt điện thoại vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.694499,0.13951,0.165991,0.694499,True
+đụ mẹ ngu à :)) có thiếu chỗ đéo nào cho mày viết khôg,Disgust,Tiêu cực,0,0,Tiêu cực,0.799396,0.098861,0.101743,0.799396,True
+chuyên mục chọc chó cực mạnh à nhầm mèo kk,Enjoyment,Tích cực,2,0,Tiêu cực,0.395234,0.233661,0.371106,0.395234,False
+một giây rung động con tim :))))),Enjoyment,Tích cực,2,2,Tích cực,0.152883,0.314068,0.533049,0.533049,True
+đi xem 1 mình có sợ ma không 🤔,Other,Trung lập,1,1,Trung lập,0.378392,0.390979,0.23063,0.390979,True
+sai còn không biết sửa còn thích giận lại . cút hộ,Anger,Tiêu cực,0,0,Tiêu cực,0.687229,0.20815,0.104621,0.687229,True
+thấy tội nó ghê ????,Sadness,Tiêu cực,0,0,Tiêu cực,0.644217,0.259872,0.095911,0.644217,True
+em tao thì cứ xác định bố thịt từng đứa 🙂🙂🙂🙂🙂 bố mẹ bênh thì thịt cả bố mẹ luôn sợ máu lồn 🙂🙂🙂🙂🙂🙂,Anger,Tiêu cực,0,2,Tích cực,0.366471,0.103065,0.530464,0.530464,False
+vừa xử lí vừa thải nước bẩn ra liên tục thì coi như bó tay,Disgust,Tiêu cực,0,0,Tiêu cực,0.794413,0.100257,0.10533,0.794413,True
+tưởng bú được vài cái thích của tụi dân trí thấp thì mình khôn ?,Disgust,Tiêu cực,0,0,Tiêu cực,0.520003,0.157326,0.322671,0.520003,True
+ý tưởng hay đáy chứ,Enjoyment,Tích cực,2,2,Tích cực,0.201949,0.39502,0.403031,0.403031,True
+tao lại lấy mỡ đè chết mày bây giờ,Anger,Tiêu cực,0,0,Tiêu cực,0.757261,0.165347,0.077391,0.757261,True
+cảm giác lúc đấy mình quá đáng vãi ra,Disgust,Tiêu cực,0,0,Tiêu cực,0.493083,0.062446,0.444471,0.493083,True
+nhưng tao đéo có crush,Sadness,Tiêu cực,0,0,Tiêu cực,0.565055,0.098975,0.33597,0.565055,True
+nằm ngó miệng kiểu đó ai dám ăn ??????,Disgust,Tiêu cực,0,1,Trung lập,0.199428,0.755904,0.044667,0.755904,False
+"chán đời các thanh niên , dơ nhục chứ hay ho đéo gì",Disgust,Tiêu cực,0,0,Tiêu cực,0.661504,0.294558,0.043938,0.661504,True
+sao mày không ngủ chung với cả mẹ mày và em mày ?,Other,Trung lập,1,1,Trung lập,0.422577,0.509488,0.067935,0.509488,True
+nuốt được cục tiền đó cũng hay đó ( y ),Enjoyment,Tích cực,2,2,Tích cực,0.09702,0.431254,0.471726,0.471726,True
+cái đoạn nướng cháy pizza để phốt công nhận là chuyên nghiệp thật :),Enjoyment,Tích cực,2,2,Tích cực,0.145522,0.112984,0.741493,0.741493,True
+các chàng trai của tôi về đến nhà chưa ??,Other,Trung lập,1,2,Tích cực,0.320124,0.321684,0.358193,0.358193,False
+nách kẹp cái gì ấy nhỉ các bác,Other,Trung lập,1,1,Trung lập,0.060328,0.911437,0.028235,0.911437,True
+thường thôi . hồi nhỏ tao nấu kiểu này hoài . nấu lun cái bếp nhà chú,Enjoyment,Tích cực,2,1,Trung lập,0.073189,0.545058,0.381753,0.545058,False
+per kỷ niệm nè !!!,Enjoyment,Tích cực,2,1,Trung lập,0.271075,0.406809,0.322116,0.406809,False
+vợ chồng đã hiểu và sống tốt . thì với tôi ngày nào cũng là ngày tao / y .,Enjoyment,Tích cực,2,2,Tích cực,0.298917,0.189069,0.512013,0.512013,True
+chỉ là muốn cạnh mà chỉ có 2 người . nói đủ chuyện trên đời dưới biển rồi đi vào giấc ngủ ngon . vậy thoii,Enjoyment,Tích cực,2,0,Tiêu cực,0.410341,0.280316,0.309343,0.410341,False
+coi mệt vãi - _ -,Disgust,Tiêu cực,0,0,Tiêu cực,0.631849,0.087234,0.280917,0.631849,True
+đôi khi đi tù chỉ để thoả mãi thú vui,Enjoyment,Tích cực,2,2,Tích cực,0.112751,0.281302,0.605947,0.605947,True
+đau còn hơn tỏ tình bị từ chối per,Sadness,Tiêu cực,0,0,Tiêu cực,0.822391,0.084243,0.093367,0.822391,True
+"mặc kệ người ta bạn ơi , có tiền mua xe đi thì kệ mẹ thiên hạ",Other,Trung lập,1,1,Trung lập,0.327199,0.475538,0.197263,0.475538,True
+per =)))))))))))) tao cười không biết chỗ nín lun,Enjoyment,Tích cực,2,2,Tích cực,0.03132,0.055533,0.913147,0.913147,True
+có ai ngu như tao không đơn phương con nhỏ cạnh nhà 4 năm mặc dù nó ngồi chung bàn với tao suốt mấy năm cấp 3 :(((,Sadness,Tiêu cực,0,0,Tiêu cực,0.938366,0.005776,0.055858,0.938366,True
+mấy thằng vô học,Disgust,Tiêu cực,0,0,Tiêu cực,0.870807,0.058258,0.070936,0.870807,True
+"và mấy mẹ thấy mỗi cái chi tiết : ông vũ khuyên bà thảo lui về sau . chăm lo cho gia đình .,,, là gào mồm lên , kêu đàn ông gia trưởng này nọ , vũ phu , bảo thủ nọ kia .... đúng là toàn mấy con bò ... chả ai hiểu bà thảo bằng ông vũ cả đâu , người ta khuyên vợ lui về vì thừa biết tính vợ , tầm nhìn của vợ đến đâu . còn thực vợ giỏi , có tầm thì chả thằng nào không muốn sát cánh , đồng lòng với người chăn gối , tay ấp cùng mình cả . vấn đề là cái tầm của bà thảo để mà đưa tn đi lên chỉ có vậy , vì đó là tâm trí của một con buôn .",Disgust,Tiêu cực,0,0,Tiêu cực,0.761272,0.049868,0.18886,0.761272,True
+"cv không áp lực , môi trường xung quanh mới dễ tạo áp lực",Fear,Tiêu cực,0,1,Trung lập,0.106849,0.52706,0.366091,0.52706,False
+đúng vậy dù có mệt mà đồng nghiệp nhiệt tình vui vẻ là cùng muốn đi hoài,Enjoyment,Tích cực,2,2,Tích cực,0.257314,0.121794,0.620892,0.620892,True
+nhìn vậy thôi mày bóc tách múi ra là bình thường ngay mà,Other,Trung lập,1,1,Trung lập,0.266068,0.635087,0.098844,0.635087,True
+tao rất thích nhạc trung từ giai điệu đến ý nghĩa rất hay 😁😁😁,Enjoyment,Tích cực,2,2,Tích cực,0.014664,0.01215,0.973186,0.973186,True
+"đau lòng vãi . cứ tưởng là đùa . ai ngờ , bồ nhau thiệt . ơ . tớ có sừng không",Sadness,Tiêu cực,0,0,Tiêu cực,0.664304,0.24552,0.090176,0.664304,True
+"trải qua một cuộc bể dâu , rồi bể ong ???? lót dép hóng :v",Enjoyment,Tích cực,2,1,Trung lập,0.268912,0.383951,0.347137,0.383951,False
+ai hát tao cho tao nge bài này chắc tao say quá,Enjoyment,Tích cực,2,0,Tiêu cực,0.470522,0.32713,0.202348,0.470522,False
+cưng tởm,Disgust,Tiêu cực,0,2,Tích cực,0.109759,0.032594,0.857647,0.857647,False
+hồi nhỏ cứ đi qua chỗ nào mà nhìn từ xa thấy bóng dáng mấy con đuỹ này là chuẩn bị tinh thần chạy chứ nó dí sấp mặt luôn dù mình đéo làm gì nó hết 😂 vừa dí vừa ngoác mỏ hét sợ vãi ra,Fear,Tiêu cực,0,0,Tiêu cực,0.807692,0.048408,0.143901,0.807692,True
+đừng có xàm lồn trên này,Disgust,Tiêu cực,0,0,Tiêu cực,0.81447,0.14899,0.03654,0.81447,True
+chỉ mong ở cái độ tuổi ấy chúng ta còn được như vậy,Enjoyment,Tích cực,2,1,Trung lập,0.340593,0.377842,0.281566,0.377842,False
+tuyệt vời . aeon mall có khác,Enjoyment,Tích cực,2,2,Tích cực,0.065241,0.077542,0.857217,0.857217,True
+trẻ trâu quá đông và nguy hiểm,Disgust,Tiêu cực,0,0,Tiêu cực,0.89919,0.054517,0.046293,0.89919,True
+"1 vị đắng của mưu sinh , 1 vị ngọt của hạnh phúc gia đình",Other,Trung lập,1,2,Tích cực,0.144684,0.307143,0.548173,0.548173,False
+"bảo không ly hôn cơ mà 😑, dma chơi nhau à",Anger,Tiêu cực,0,0,Tiêu cực,0.708668,0.201517,0.089815,0.708668,True
+"thời chúng ta , đồ hỏng thì mua mới còn thời ông bà , đồ hỏng thì đem đi sửa . đó là lý do vì sao tình yêu của họ luôn bền lâu ....",Other,Trung lập,1,1,Trung lập,0.369476,0.461318,0.169206,0.461318,True
+"các chuỵ của iemm hoang sury lưu cẩm ly vui quá cơ , ghét nhau lắm có yêu thương gì đâu 😆😁😁😁",Enjoyment,Tích cực,2,2,Tích cực,0.069628,0.016886,0.913486,0.913486,True
+"e ấy đang khóc , nhưng vì hàm răng không thể thụt vào nên mọi người nghĩ là em đang cười :))))",Enjoyment,Tích cực,2,1,Trung lập,0.33165,0.363887,0.304464,0.363887,False
+đánh cả bố lẫn mẹ nó cho nó chừa,Other,Trung lập,1,0,Tiêu cực,0.689574,0.259588,0.050838,0.689574,False
+tao cũng thế mà ba tao vứt hết mẹ rồi,Other,Trung lập,1,0,Tiêu cực,0.789347,0.07447,0.136183,0.789347,False
+cười lộn ruột,Enjoyment,Tích cực,2,2,Tích cực,0.058536,0.096764,0.8447,0.8447,True
+"bọn tàu copy kịch bản phương tây , chắc bữa sau lại có mấy video make in việt nam như vậy và kịch bản tàu haha",Enjoyment,Tích cực,2,2,Tích cực,0.317958,0.230441,0.451601,0.451601,True
+mai tao cũng đi ship mới được . có bài này áp dụng luôn .,Enjoyment,Tích cực,2,2,Tích cực,0.122087,0.128206,0.749707,0.749707,True
+per kỷ niệm khó quên nhỉ kkk,Enjoyment,Tích cực,2,1,Trung lập,0.301139,0.650176,0.048685,0.650176,False
+lại được làm thêm quả nhà nữa . ngon,Enjoyment,Tích cực,2,2,Tích cực,0.250854,0.363525,0.38562,0.38562,True
+dăm ba cái trò nấu cơm này sao làm khó tao .,Enjoyment,Tích cực,2,0,Tiêu cực,0.443383,0.392139,0.164477,0.443383,False
+anh lỡ mất em rồi huhu,Sadness,Tiêu cực,0,0,Tiêu cực,0.94234,0.024834,0.032826,0.94234,True
+bọn này lại muốn nổi rồi !,Other,Trung lập,1,0,Tiêu cực,0.714959,0.209535,0.075505,0.714959,False
+cảm thấy mình thất bại :((,Sadness,Tiêu cực,0,0,Tiêu cực,0.917311,0.025245,0.057443,0.917311,True
+hình vui mà sao đọc lại muốn khóc nhĩ ...,Sadness,Tiêu cực,0,1,Trung lập,0.317925,0.571877,0.110198,0.571877,False
+đai giảm tốc độ kiểu ấy mà gặp mấy bà đang đau đẻ là xác định đẻ trên xe hay ở nhà đi rồi hẳn đem lên bệnh viện 😂😂😂,Disgust,Tiêu cực,0,2,Tích cực,0.181285,0.202242,0.616473,0.616473,False
+mỗi phút bên em thật tuyệt vời . chỉ em mới cho anh cái cảm giác đó,Enjoyment,Tích cực,2,2,Tích cực,0.071108,0.0247,0.904192,0.904192,True
+đẹp quá v 😍😍,Enjoyment,Tích cực,2,2,Tích cực,0.002894,0.024127,0.972979,0.972979,True
+xây làm tưởng xây cái chỗ ỉa chứ,Disgust,Tiêu cực,0,0,Tiêu cực,0.551241,0.244406,0.204354,0.551241,True
+tình yêu là một thứ cao đẹp hãy trân trọng nó .,Enjoyment,Tích cực,2,2,Tích cực,0.090612,0.231742,0.677647,0.677647,True
+giờ tao mới hiểu được hết những gì mà trước đây đọc bình luận tao đéo ’ hiểu 😂😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.162327,0.103159,0.734514,0.734514,True
+hãm lồn là khi mình đéo ra gì còn đi nói người khác 🤭,Disgust,Tiêu cực,0,0,Tiêu cực,0.946201,0.041453,0.012346,0.946201,True
+"nhỏ thấy qua 1 lần , nó bị cột ngay trước cửa nhà người ta ở trong hẻm , mỗi lần đi ngang qua là nó lại định lao tới cà khịa",Fear,Tiêu cực,0,1,Trung lập,0.323002,0.461407,0.215591,0.461407,False
+tìm đối tác 😔,Enjoyment,Tích cực,2,0,Tiêu cực,0.855078,0.057202,0.08772,0.855078,False
+tôi ở phú yên và anh này nói rất chuẩn < 3,Enjoyment,Tích cực,2,2,Tích cực,0.062636,0.042598,0.894766,0.894766,True
+chỉ sợ lúc nó dí,Fear,Tiêu cực,0,0,Tiêu cực,0.743846,0.21544,0.040715,0.743846,True
+dume sao sao nó nói tiếng việt được vậy,Surprise,Trung lập,1,1,Trung lập,0.252667,0.699438,0.047895,0.699438,True
+đéo có não à,Disgust,Tiêu cực,0,0,Tiêu cực,0.608498,0.375982,0.01552,0.608498,True
+con mong cụ cuộc sống sẽ tốt hơn 😔,Enjoyment,Tích cực,2,0,Tiêu cực,0.444389,0.202563,0.353048,0.444389,False
+"thu trăm tỷ phạt 5tr , lại qua tỉnh khác hành nghề ha ha",Other,Trung lập,1,0,Tiêu cực,0.393296,0.224733,0.381971,0.393296,False
+có khi nào mình thích anh hàng xóm vì mình thích con mèo nhà anh không nhỉ :<,Enjoyment,Tích cực,2,2,Tích cực,0.078073,0.303107,0.61882,0.61882,True
+"kéo bấc mòn cả tay , ma nghĩ lai thấy nhớ thời đó nhỉ 😂😂😂",Enjoyment,Tích cực,2,2,Tích cực,0.152432,0.296193,0.551375,0.551375,True
+mặt mày nhìn chán thậc,Disgust,Tiêu cực,0,0,Tiêu cực,0.793797,0.169213,0.03699,0.793797,True
+má như người yêu ??,Enjoyment,Tích cực,2,2,Tích cực,0.14479,0.237889,0.617321,0.617321,True
+cảm ơn bạn vì đã chia sẻ cũng như đã luôn sáng suốt để không làm gì sai,Enjoyment,Tích cực,2,0,Tiêu cực,0.510997,0.246905,0.242098,0.510997,False
+per hihi nhớ không,Enjoyment,Tích cực,2,2,Tích cực,0.027131,0.058184,0.914685,0.914685,True
+uề ... lại li hôn không thành công ... 😂😂. t buồn cười câu này quá per,Enjoyment,Tích cực,2,2,Tích cực,0.032035,0.014358,0.953607,0.953607,True
+hư cấu 😌,Disgust,Tiêu cực,0,0,Tiêu cực,0.435494,0.341829,0.222677,0.435494,True
+cảm ơn các anh tình nguyện viên .,Enjoyment,Tích cực,2,2,Tích cực,0.116256,0.095296,0.788449,0.788449,True
+"xời tưởng gì , cái này tao làm được =)))",Enjoyment,Tích cực,2,2,Tích cực,0.254626,0.324791,0.420583,0.420583,True
+cô ấy không yêu tôi,Sadness,Tiêu cực,0,0,Tiêu cực,0.479408,0.322219,0.198373,0.479408,True
+thôi có gì đâu mà cãi,Other,Trung lập,1,1,Trung lập,0.273546,0.666395,0.060058,0.666395,True
+per tao không gửi cho mọi người . tao chỉ đăng lên facebook cho thiên hạ biết thôi :))),Enjoyment,Tích cực,2,0,Tiêu cực,0.513532,0.257476,0.228992,0.513532,False
+để cưa cái bàn chớ làm gì,Other,Trung lập,1,0,Tiêu cực,0.483062,0.316463,0.200475,0.483062,False
+per nhịn ăn để đi,Other,Trung lập,1,1,Trung lập,0.243193,0.591865,0.164942,0.591865,True
+mấy đứa bị bón thích cái này,Other,Trung lập,1,1,Trung lập,0.307814,0.350507,0.341679,0.350507,True
+thằng lol này tao đéo biết nó sống tốt với mọi người xung quanh như thế nào nào nhưng nó đã ngu còn tỏ ra ngu hẳn nữa,Disgust,Tiêu cực,0,0,Tiêu cực,0.888279,0.062768,0.048953,0.888279,True
+hời ơi ... cưng xĩu,Enjoyment,Tích cực,2,2,Tích cực,0.021259,0.060814,0.917927,0.917927,True
+"nhìn mặt đã thấy tởm , lũ thầy cô trong trường biết còn trêu chọc các em . rặt một lũ cặn bã , súc sinh .",Anger,Tiêu cực,0,0,Tiêu cực,0.887568,0.072218,0.040214,0.887568,True
+tao bị quỳ cột cờ mới ác . cả trường biết mặt luôn . nhục vãi,Sadness,Tiêu cực,0,0,Tiêu cực,0.637224,0.182957,0.179819,0.637224,True
+"ôi vãi , mày thật bất hạnh vì có lũ bạn như thế",Sadness,Tiêu cực,0,0,Tiêu cực,0.786746,0.074854,0.1384,0.786746,True
+per cho chị vui vẻ từ 7h sáng đến 4h45 chiều chứ hả 😌😌😌,Other,Trung lập,1,2,Tích cực,0.084462,0.361841,0.553697,0.553697,False
+tại trà sữa làm tao mập chứ tao có muốn đâu :(,Sadness,Tiêu cực,0,0,Tiêu cực,0.74748,0.159541,0.092979,0.74748,True
+thôi nhà đang yên ổn,Other,Trung lập,1,1,Trung lập,0.177968,0.711908,0.110123,0.711908,True
+dù s đi nữa thì mày vẫn xinh . cố lên,Enjoyment,Tích cực,2,2,Tích cực,0.201317,0.398292,0.400391,0.400391,True
+đừng trao duyên cho tao khi chưa biết rõ tao :(,Disgust,Tiêu cực,0,0,Tiêu cực,0.779879,0.177803,0.042318,0.779879,True
+"haha ,,, sao không kêu tao ..",Enjoyment,Tích cực,2,2,Tích cực,0.12286,0.313052,0.564088,0.564088,True
+em ấy còn viết đẹp hơn mình luôn á,Surprise,Trung lập,1,2,Tích cực,0.083483,0.171778,0.744739,0.744739,False
+hẳn là thần tài . mê tín vãi,Disgust,Tiêu cực,0,2,Tích cực,0.154953,0.309888,0.535158,0.535158,False
+cũng đừng nghĩ là những người ân cần nhẹ nhàng với mày là tốt . xã hội bây giờ không tin bố con thằng nào được,Other,Trung lập,1,0,Tiêu cực,0.600526,0.32496,0.074514,0.600526,False
+thính hơn chó động 1 tí là kêu inh ỏi điếc cả tai . đuổi thì đuổi dai 😒,Anger,Tiêu cực,0,0,Tiêu cực,0.501807,0.299241,0.198952,0.501807,True
+t chỉ sợ cảnh đấu kiếm :((,Fear,Tiêu cực,0,0,Tiêu cực,0.944623,0.036737,0.01864,0.944623,True
+nhìn mà nổi hết da gà,Fear,Tiêu cực,0,0,Tiêu cực,0.73084,0.158631,0.110529,0.73084,True
+đkmm xuống đáy biển mà viết luôn đi thằng lồn =)),Anger,Tiêu cực,0,0,Tiêu cực,0.684886,0.068941,0.246173,0.684886,True
+thoa kem chống nắng như người ...,Other,Trung lập,1,1,Trung lập,0.188103,0.663575,0.148321,0.663575,True
+ý thức 😂,Other,Trung lập,1,2,Tích cực,0.231438,0.069851,0.698711,0.698711,False
+ko nên nhé các cụ .... hãy cho họ 1 cơ hội ... hãy nhìn sự việc từ nhiều khía cạnh khác nhau,Other,Trung lập,1,1,Trung lập,0.207649,0.698237,0.094114,0.698237,True
+t không phàn nàn . t sẽ cố gắng giúp bố mẹ có được nhiều hơn 💪💪💪,Enjoyment,Tích cực,2,1,Trung lập,0.176312,0.57688,0.246808,0.57688,False
+sắp có thực đơn món mới 😍,Enjoyment,Tích cực,2,2,Tích cực,0.072509,0.126715,0.800776,0.800776,True
+"chuẩn đó , mà quên chưa có người yêu",Enjoyment,Tích cực,2,1,Trung lập,0.241133,0.51709,0.241777,0.51709,False
+nhưng nó cười với đứa khác không phải mày .... 💔,Sadness,Tiêu cực,0,0,Tiêu cực,0.827307,0.083508,0.089185,0.827307,True
+per cái gì mình không làm được chứ đánh cái lũ đéo phải người thì mình làm tốt kkk,Enjoyment,Tích cực,2,0,Tiêu cực,0.619681,0.313175,0.067144,0.619681,False
+đúng . t vẫn lun chờ đợi đứa đó dọn dô cuộc đời t sống .,Enjoyment,Tích cực,2,1,Trung lập,0.179022,0.486197,0.334781,0.486197,False
+còn tao là thoát khỏi 3 năm nói riền và 12 năm nói chung thảm họa của cđ hahaha 😆😆😆😆,Enjoyment,Tích cực,2,2,Tích cực,0.084693,0.029285,0.886022,0.886022,True
+có 5tr thôi à,Other,Trung lập,1,1,Trung lập,0.082876,0.896604,0.02052,0.896604,True
+"thời đi học tao còn bị bạt tai với bắt quỳ trên bục giảng luôn , tội phá , như này thấm gì đâu :3 phụ huynh ngày nay cứ làm quá lên",Disgust,Tiêu cực,0,0,Tiêu cực,0.675874,0.179553,0.144573,0.675874,True
+cái cây gia công sản xuất kém chất lượng quá :)),Disgust,Tiêu cực,0,1,Trung lập,0.180656,0.445733,0.373612,0.445733,False
+thôi tốt nhất đừng có diễn . nể nhất mấy bố giả vờ khóc xong ôm ôm lợi dụng rờ mông con gái nhà người ta,Disgust,Tiêu cực,0,0,Tiêu cực,0.555727,0.276927,0.167346,0.555727,True
+thời buổi bây giờ càng nhiều tiền thì cơ hội có việc làm sẽ cao hơn,Disgust,Tiêu cực,0,1,Trung lập,0.182001,0.665579,0.15242,0.665579,False
+nhưng kp cười với mày đâu :) ảo tưởng vãi,Sadness,Tiêu cực,0,2,Tích cực,0.20772,0.079376,0.712904,0.712904,False
+mỗi lần quyết tâm bỏ mà lại thấy cười . đm đời,Sadness,Tiêu cực,0,0,Tiêu cực,0.493057,0.071837,0.435106,0.493057,True
+con người giỏi nhỉ .,Surprise,Trung lập,1,1,Trung lập,0.153795,0.715138,0.131067,0.715138,True
+"tuổi thơ tao gặp toàn trai bánh bều , mít ướt . toàn là tao galang , dỗ dành . ôi cái cuộc đời này per",Sadness,Tiêu cực,0,2,Tích cực,0.321031,0.246883,0.432086,0.432086,False
+chân ngắn sao đi đây ta ?,Other,Trung lập,1,1,Trung lập,0.198945,0.708654,0.092402,0.708654,True
+chất quá .. haha,Enjoyment,Tích cực,2,2,Tích cực,0.065597,0.149744,0.784658,0.784658,True
+ấm lòng vãi huhu,Enjoyment,Tích cực,2,0,Tiêu cực,0.775701,0.035038,0.189261,0.775701,False
+này ai chả muốn haiz,Other,Trung lập,1,0,Tiêu cực,0.734177,0.203666,0.062158,0.734177,False
+phải giăt ba tay luôn hả,Surprise,Trung lập,1,1,Trung lập,0.258429,0.648252,0.093319,0.648252,True
+nhớ bộ phim thằng gù nhà thờ đức bà không ?,Other,Trung lập,1,1,Trung lập,0.305416,0.364841,0.329743,0.364841,True
+chưa gì đã mất dạy,Disgust,Tiêu cực,0,0,Tiêu cực,0.890759,0.08593,0.023311,0.890759,True
+vãi linh hồn .,Fear,Tiêu cực,0,0,Tiêu cực,0.664868,0.167055,0.168076,0.664868,True
+xin phép phẫn nộ,Anger,Tiêu cực,0,0,Tiêu cực,0.440766,0.389588,0.169646,0.440766,True
+may không đi,Other,Trung lập,1,0,Tiêu cực,0.411541,0.25854,0.329919,0.411541,False
+a cứ đưa hết lương đây cho em :))) em sẽ cho anh tiền rửa bát,Enjoyment,Tích cực,2,2,Tích cực,0.077652,0.059974,0.862374,0.862374,True
+huhu xem mà muốn khóc vãi,Sadness,Tiêu cực,0,0,Tiêu cực,0.955713,0.020053,0.024234,0.955713,True
+"đó là do bạn ngu , đéo biết chọn chỗ viết",Disgust,Tiêu cực,0,0,Tiêu cực,0.63988,0.233039,0.12708,0.63988,True
+sợ thế,Fear,Tiêu cực,0,0,Tiêu cực,0.768177,0.222988,0.008835,0.768177,True
+per tao mãi mãi bị con này ám ảnh từ bé đến giờ . thứ gì mà đéo thể yêu thương nỗi . nghe tiếng nó kêu là tao bỏ chạy trăm mét 😒,Fear,Tiêu cực,0,0,Tiêu cực,0.895271,0.036201,0.068527,0.895271,True
+thằng cha bảo vệ có tâm quá . nge con nhỏ kêu nguyên đêm zi mà đéo cứu,Disgust,Tiêu cực,0,0,Tiêu cực,0.636676,0.099003,0.264321,0.636676,True
+cuteeeeeee 😊😊😊😊😊,Enjoyment,Tích cực,2,2,Tích cực,0.001558,0.002234,0.996208,0.996208,True
+thay đổi chóng mặt,Other,Trung lập,1,1,Trung lập,0.090768,0.880419,0.028813,0.880419,True
+dạ cho em hỏi cái đường này ở đâu z ạ . để em đéo tới đây ạ . đm bước cái chắc tét háng,Fear,Tiêu cực,0,0,Tiêu cực,0.666256,0.258358,0.075386,0.666256,True
+ôi cháu taooo =)))),Enjoyment,Tích cực,2,2,Tích cực,0.04207,0.013922,0.944007,0.944007,True
+nhìn đẹp quá đi mất,Enjoyment,Tích cực,2,2,Tích cực,0.198332,0.078704,0.722965,0.722965,True
+con cái nhà ai mà bố mẹ chăm cho đẫy đà ngon ngọt thế,Other,Trung lập,1,2,Tích cực,0.288025,0.302704,0.409272,0.409272,False
+đây là một câu chuyện buồn 🙁,Sadness,Tiêu cực,0,0,Tiêu cực,0.964957,0.006344,0.028699,0.964957,True
+ngày cuối cùng thực sự buồn,Sadness,Tiêu cực,0,0,Tiêu cực,0.764456,0.080314,0.15523,0.764456,True
+bị tát lần đầu có thể sẽ hơi sốc một chút nhưng bị nhiều lần rồi sẽ quen ngay ấy mà 😂,Enjoyment,Tích cực,2,1,Trung lập,0.108295,0.671606,0.220099,0.671606,False
+buồn vương mi !!!,Sadness,Tiêu cực,0,0,Tiêu cực,0.480171,0.144037,0.375793,0.480171,True
+disss giật hết cả mình .:)),Fear,Tiêu cực,0,2,Tích cực,0.116814,0.107275,0.775912,0.775912,False
+"thôi , không tranh cãi , không lại các bác . nói chung không cấm thì đỗ , còn đỗ để làm gì thì do ý thức mỗi người",Other,Trung lập,1,0,Tiêu cực,0.630047,0.318059,0.051893,0.630047,False
+dù đúng hay sai cũng đừng bao giờ cãi nhau với con gáo đến cuối cùng mày vẫn sai .,Other,Trung lập,1,0,Tiêu cực,0.534456,0.243507,0.222037,0.534456,False
+có chị em nào khu vực loc đi coi cùng mình không ...,Enjoyment,Tích cực,2,2,Tích cực,0.227396,0.377824,0.39478,0.39478,True
+hãy cười thật tươi để cho cuộc sống của bạn trở nên thật tuyệt vời 😁,Enjoyment,Tích cực,2,2,Tích cực,0.006916,0.028449,0.964636,0.964636,True
+nghe mát lòng mát gan thế ????,Enjoyment,Tích cực,2,1,Trung lập,0.129556,0.771313,0.099131,0.771313,False
+có đứa nào vừa coi vừa nuốt nước miếng như tao không ?,Enjoyment,Tích cực,2,2,Tích cực,0.277438,0.260427,0.462136,0.462136,True
+bài lồn đó nghe hãm vãi đéo hiểu sao lại thích,Disgust,Tiêu cực,0,0,Tiêu cực,0.707915,0.185882,0.106203,0.707915,True
+vui chơi không an toàn gì cả,Disgust,Tiêu cực,0,0,Tiêu cực,0.582441,0.185403,0.232156,0.582441,True
+"per đấy , có người đưa ra quyết định đúng lúc thì các em đỡ khổ còn gì",Other,Trung lập,1,1,Trung lập,0.382382,0.503649,0.113969,0.503649,True
+yêu chết dược 😍😍😍,Enjoyment,Tích cực,2,2,Tích cực,0.009769,0.040189,0.950042,0.950042,True
+ông anh đỗ xe cũng vô duyên mà chị chủ thớt bán hàng online cũng chẳng kém duyên,Disgust,Tiêu cực,0,0,Tiêu cực,0.552423,0.168122,0.279455,0.552423,True
+cũng thơm mà . kì thị quá à .,Enjoyment,Tích cực,2,1,Trung lập,0.231104,0.555867,0.213029,0.555867,False
+cảm ơn mày đã khai phá cho tao thêm một nét văn hoá đẹp :)),Enjoyment,Tích cực,2,2,Tích cực,0.133344,0.040928,0.825728,0.825728,True
+lở có sự cố vì đó so với kỷ luật vây có bằng không,Other,Trung lập,1,1,Trung lập,0.273069,0.532101,0.19483,0.532101,True
+lúc đi họp lớp thì đếu thấy ai,Other,Trung lập,1,0,Tiêu cực,0.498745,0.4584,0.042855,0.498745,False
+bóng đá thể thao mà làm mấy cái thể loại băng ron khích tướng vãi .,Disgust,Tiêu cực,0,0,Tiêu cực,0.691441,0.225737,0.082822,0.691441,True
+"đúng rồi , tưởng vậy nhưng hóa ra không phải ...",Other,Trung lập,1,0,Tiêu cực,0.513098,0.392168,0.094734,0.513098,False
+"sợ vãi , mém xỉu",Fear,Tiêu cực,0,0,Tiêu cực,0.886104,0.050732,0.063164,0.886104,True
+gáy sớm để làm gì cơ chứ haizz,Sadness,Tiêu cực,0,0,Tiêu cực,0.64649,0.333906,0.019604,0.64649,True
+thích mấy đứa này,Enjoyment,Tích cực,2,2,Tích cực,0.26341,0.316879,0.419711,0.419711,True
+per mai mốt không xem hết video đừng vô phán,Disgust,Tiêu cực,0,0,Tiêu cực,0.451114,0.367476,0.181411,0.451114,True
+khôn vặt như này ai chơi lại,Disgust,Tiêu cực,0,1,Trung lập,0.415586,0.478072,0.106343,0.478072,False
+mấy bạn nữ kêu cái mẹ gì vậy,Disgust,Tiêu cực,0,1,Trung lập,0.416142,0.484223,0.099635,0.484223,False
+địt mẹ xấu mặt đàn ông quá . đéo hiểu mấy thằng lol này nghĩ nó ngầu chỗ đéo nào nhỉ . bệnh hoạn vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.869002,0.06492,0.066078,0.869002,True
+thanh niên thích chơi nổi nhưng nói ngọng :vậy,Disgust,Tiêu cực,0,0,Tiêu cực,0.414337,0.216849,0.368814,0.414337,True
+êu tự ý đụng chạm vào người khác đã là vô duyên hãm lồn rồi . nhất là con gái . bọn này ý thức như đách lol,Disgust,Tiêu cực,0,0,Tiêu cực,0.950172,0.021759,0.028069,0.950172,True
+phát hiện mới !!!,Surprise,Trung lập,1,0,Tiêu cực,0.404426,0.233267,0.362307,0.404426,False
+huhu lần trước đi chụp răng . thằng kĩ thuật viện cho bạn vào cái máy to đùng xong nó bảo ngồi im . nó bật máy xong chạy ra ngoài đóng cửa với tốc độ ánh sáng .,Sadness,Tiêu cực,0,1,Trung lập,0.185851,0.741887,0.072262,0.741887,False
+"ai thì tao không biết , chứ tao thấy tiền là đã có động lực phấn đấu rồi",Enjoyment,Tích cực,2,1,Trung lập,0.273589,0.61101,0.115401,0.61101,False
+moá . vẫn nhớ hồi nhỏ bị ngỗng đuổi . đù má tao mới là đứa bé ngây thơ hồn nhiên thôi mà dume tao sợ tao ám ảnh đến bao giờ huhu 😭😭😭,Fear,Tiêu cực,0,0,Tiêu cực,0.978604,0.006129,0.015268,0.978604,True
+chuẩn luôn khi ở công tình yêu toàn là các anh chị em đồng nghiệp tốt he he,Enjoyment,Tích cực,2,2,Tích cực,0.040718,0.081019,0.878263,0.878263,True
+trông rợn vãi :)),Fear,Tiêu cực,0,0,Tiêu cực,0.50848,0.105663,0.385858,0.50848,True
+"xem đi xem lại không chán , best của best 😭",Enjoyment,Tích cực,2,0,Tiêu cực,0.914514,0.041207,0.044279,0.914514,False
+nhanh bất ngờ đấy,Surprise,Trung lập,1,1,Trung lập,0.021699,0.968336,0.009965,0.968336,True
+nói chuyện yêuu thế đmaaaa ??,Enjoyment,Tích cực,2,1,Trung lập,0.097666,0.504849,0.397485,0.504849,False
+ở việt nam mà vác dao rạch tại chỗ thể này người nhà nó chả đấm cho sưng mõm rồi 🌝,Disgust,Tiêu cực,0,0,Tiêu cực,0.648795,0.304494,0.046711,0.648795,True
+tao sợ ma nên không dám coi lun,Fear,Tiêu cực,0,0,Tiêu cực,0.819207,0.101846,0.078947,0.819207,True
+"mỗi lần như thế tao chửi , mà bọn nó xem đó là trò đùa mày ạ , càng chửi càng cười",Anger,Tiêu cực,0,0,Tiêu cực,0.59712,0.274541,0.128339,0.59712,True
+em mong chỗ tiền anh kiếm được không bị vợ giữ nốt 🤣,Other,Trung lập,1,2,Tích cực,0.064179,0.054589,0.881232,0.881232,False
+nụ cười của crush kích thích vãi :)))))),Enjoyment,Tích cực,2,2,Tích cực,0.009973,0.003997,0.98603,0.98603,True
+tim vỡ nát,Sadness,Tiêu cực,0,1,Trung lập,0.346672,0.518829,0.134499,0.518829,False
+đề này cũng bình thường mà đâu có khó,Other,Trung lập,1,1,Trung lập,0.275199,0.645462,0.079339,0.645462,True
+cũng sợ mấy con ngoe nguẩy như giòi 😰,Fear,Tiêu cực,0,0,Tiêu cực,0.913612,0.049029,0.037359,0.913612,True
+thật ra là nó muốn kiếm em gái anh trai mưa đấy,Other,Trung lập,1,1,Trung lập,0.144638,0.546353,0.309009,0.546353,True
+ngày xưa có 1 cái,Enjoyment,Tích cực,2,1,Trung lập,0.265012,0.516952,0.218036,0.516952,False
+ngỗng chuyên gia mổ háng người ta . đứng không làm gì nó cũng sáp tới tấp . chạy muốn tuột quần .,Disgust,Tiêu cực,0,0,Tiêu cực,0.828758,0.082956,0.088286,0.828758,True
+"con này còn hại hơn cả ốc bươu vàng . cấm nhanh còn kịp , để nó ra ngoài thì chỉ có người nông dân thiệt thôi",Fear,Tiêu cực,0,0,Tiêu cực,0.557062,0.373676,0.069262,0.557062,True
+chấm cho tôi lên top đi mà :v,Other,Trung lập,1,2,Tích cực,0.130343,0.092681,0.776975,0.776975,False
+chấp nhận đi mày .. chửi gì dữ vậy ..! mỗi người mổ việc mà ... nếu không thích thì kiếm việc khác mà làm ..,Disgust,Tiêu cực,0,0,Tiêu cực,0.634166,0.329119,0.036716,0.634166,True
+cho nó cắn phát xem có thành spider man không 😂,Enjoyment,Tích cực,2,2,Tích cực,0.137091,0.216345,0.646564,0.646564,True
+"đang tính đi nhổ răng khôn ( à quên , nó ngu chứ khôn đéo gì ..) nghe được cảnh báo này chắc không dám đi nhổ luôn .",Fear,Tiêu cực,0,0,Tiêu cực,0.824245,0.15652,0.019235,0.824245,True
+"lên kiểm tra phòng thấy dơ quá thì x10 x20 lên cho nó trả lòi lồn , lần sau nó không làm nữa việc chi không kiểm tra phòng giờ gào thét , nhiều phòng nó phạt nặng vụ bánh kem , rồi bình xịt xà phồng các kiểu , ghi tổn thất đồ trong phòng đền gấp đôi .",Disgust,Tiêu cực,0,0,Tiêu cực,0.892954,0.074522,0.032524,0.892954,True
+loạn luân cũng được . đcm ạ,Disgust,Tiêu cực,0,0,Tiêu cực,0.381121,0.3633,0.255579,0.381121,True
+"nhà nuôi 1 cặp ngỗng kêu thì ôi thôi điếc tai luôn . chạy xe thì cứ canh ngay đầu xe mà nhào ra mổ , dí hơn cả chó nữa",Other,Trung lập,1,0,Tiêu cực,0.569103,0.240872,0.190024,0.569103,False
+per nhai mãi mệt không mày,Disgust,Tiêu cực,0,0,Tiêu cực,0.545957,0.339979,0.114064,0.545957,True
+anh ấy không thương tao,Sadness,Tiêu cực,0,0,Tiêu cực,0.532246,0.10258,0.365174,0.532246,True
+may cho mày con nhà gia đình khá . chứ nghèo như tao khổ rồi .??,Other,Trung lập,1,0,Tiêu cực,0.727941,0.112537,0.159522,0.727941,False
+thay đổi văn hóa tí đi . đường là tài sản chung của mọi người dân . và mọi người dân được phép làm những gì pháp luật không cấm .,Other,Trung lập,1,0,Tiêu cực,0.625871,0.302546,0.071583,0.625871,False
+động lực của phan con gái,Enjoyment,Tích cực,2,1,Trung lập,0.151524,0.652592,0.195884,0.652592,False
+nhà nước pháp luật việt nam lên tiếng hộ em nó cái,Other,Trung lập,1,0,Tiêu cực,0.756393,0.148486,0.095121,0.756393,False
+ừ ... ừ =))) dume cười gần chết :v,Enjoyment,Tích cực,2,2,Tích cực,0.068043,0.031166,0.900791,0.900791,True
+xin chúa thương xót chúng con,Other,Trung lập,1,0,Tiêu cực,0.547791,0.203921,0.248288,0.547791,False
+"phim hay dã man diễn viên chính đẹp trai , xem đi xem lại không chán",Enjoyment,Tích cực,2,2,Tích cực,0.106365,0.067827,0.825808,0.825808,True
+"chưa học cách kiếm tiền đã học thói đi lừa tiền =,= thua",Disgust,Tiêu cực,0,0,Tiêu cực,0.449086,0.371469,0.179445,0.449086,True
+kiểu cá tính nét đẹp mang nàn gió mới . chứ không phải nét đẹp công nghiệp đại trà .!,Other,Trung lập,1,2,Tích cực,0.118828,0.236944,0.644228,0.644228,False
+còn nhiều người có cuộc sống khốn khổ hơn ta :),Sadness,Tiêu cực,0,1,Trung lập,0.358539,0.358775,0.282686,0.358775,False
+kiếp trước sống lỗi quá nên kiếp này nghiệp quật :((,Sadness,Tiêu cực,0,0,Tiêu cực,0.760548,0.170715,0.068737,0.760548,True
+tao mới mọc răng khôn huhu,Sadness,Tiêu cực,0,0,Tiêu cực,0.712493,0.067481,0.220026,0.712493,True
+xưa dữ luôn,Surprise,Trung lập,1,1,Trung lập,0.057247,0.815951,0.126802,0.815951,True
+đã trải qua và thấy chuẩn cơm má nấu,Enjoyment,Tích cực,2,2,Tích cực,0.177741,0.102747,0.719512,0.719512,True
+trong luâ ̣ tao co ́ khung hi ̀ nh pha ̣ tao bă ́ n không . ghê tơ ̉ mày con qua ́ i na ̀ y qua ́,Disgust,Tiêu cực,0,0,Tiêu cực,0.681398,0.139746,0.178856,0.681398,True
+per giảm tốc kìa haha,Surprise,Trung lập,1,2,Tích cực,0.068395,0.342644,0.58896,0.58896,False
+t nói thật tao hiền lắm . chứ bà lồn to kia mà gặp tao là ăn mấy cái mũ bảo hiểm vào mặt rồi :),Anger,Tiêu cực,0,0,Tiêu cực,0.881406,0.037544,0.081051,0.881406,True
+những người thương tôi không phải buồn vì tôi mà là tự hào vì tôi,Enjoyment,Tích cực,2,0,Tiêu cực,0.727975,0.043974,0.228051,0.727975,False
+xem đi xem lại mà khóc sướt mướt 😭😭😭,Sadness,Tiêu cực,0,0,Tiêu cực,0.953949,0.01563,0.03042,0.953949,True
+tôi là ai đây là đâu :v tôi đã làm gì sai :3,Surprise,Trung lập,1,1,Trung lập,0.272389,0.526879,0.200732,0.526879,True
+"per 😥 cảm thấy tội lỗi quá , từ nay không chụp nữa thiệt luôn",Sadness,Tiêu cực,0,0,Tiêu cực,0.933194,0.021105,0.045701,0.933194,True
+do kiếp trước mày nghiệp nhiều quá lên giờ phải trả thôi,Disgust,Tiêu cực,0,1,Trung lập,0.276484,0.61017,0.113346,0.61017,False
+"công khai và phạt thật nặng : đuổi học , cấm thi 10 năm",Anger,Tiêu cực,0,0,Tiêu cực,0.593283,0.306621,0.100095,0.593283,True
+per 2 ly trà sữa bạn làm rơi mà chưa thấy bồi thường lại mình 😞,Sadness,Tiêu cực,0,0,Tiêu cực,0.852211,0.089673,0.058116,0.852211,True
+per gặp thần tượng mỗi ngày kkk,Enjoyment,Tích cực,2,2,Tích cực,0.302571,0.211633,0.485796,0.485796,True
+giống tao nhưng tay trái tao có thẹo do mẹ tao xưa cắt trúng nên nhìn thẹo để phân biệt thôi chứ kêu phải ứng liền là không được,Other,Trung lập,1,1,Trung lập,0.223921,0.718389,0.05769,0.718389,True
+per cho vợ đi cầu này để giảm cân nhá 🤣🤣,Enjoyment,Tích cực,2,2,Tích cực,0.090689,0.187261,0.72205,0.72205,True
+"lỗi tại cái cây hay lỗi tại anh , tại anh nặng quá nên cây ....",Disgust,Tiêu cực,0,1,Trung lập,0.21132,0.676194,0.112487,0.676194,False
+còn tao thì 14 / 2 này trở đi tao không còn fa nữa mà chuyển sang những người già neo đơn .. kkk,Enjoyment,Tích cực,2,0,Tiêu cực,0.832027,0.043374,0.124599,0.832027,False
+ôi vãi nhìn ảnh giật mình đám nghiệt súc cười nhé răng !!!!!! đhs ... 😞 đẻ ra đau bết cả lồn,Disgust,Tiêu cực,0,0,Tiêu cực,0.779781,0.006842,0.213377,0.779781,True
+có vẻ người dân hơi mê tín quá 😂,Disgust,Tiêu cực,0,2,Tích cực,0.182811,0.167948,0.649241,0.649241,False
+"và mày chỉ cần lùi về sau , như ít quan tâm và nhắn tin lại mày sẻ cua được crush 😎😎",Enjoyment,Tích cực,2,2,Tích cực,0.338244,0.214467,0.447289,0.447289,True
+"đỉnh rồi , hiệu ứng tốt :))) ấn tượng vãi_chưởng luôn",Enjoyment,Tích cực,2,2,Tích cực,0.029178,0.156718,0.814103,0.814103,True
+per đây mí chính là cụ tổ của những chiếc sừng này,Surprise,Trung lập,1,1,Trung lập,0.234574,0.683888,0.081538,0.683888,True
+cho tao hỏi lúa nó dính mưa vầy ròi thì làm được gì không .,Other,Trung lập,1,1,Trung lập,0.259747,0.706399,0.033853,0.706399,True
+"nhiều người việt nam ngộ lắm bỏ ra có 5k mà đã muốn làm mẹ thiên hạ rồi , chứ nói gì 100k",Disgust,Tiêu cực,0,0,Tiêu cực,0.81962,0.110381,0.069999,0.81962,True
+não bọn này nhiều nếp nhăn đấy,Surprise,Trung lập,1,1,Trung lập,0.40411,0.537314,0.058576,0.537314,True
+đi cho vui chứ chả mua sắm gì :)))) người every where,Enjoyment,Tích cực,2,2,Tích cực,0.088081,0.225708,0.686211,0.686211,True
+"ám ảnh hồi bé của c , con này trông nhà oke hơn cả chó luôn",Fear,Tiêu cực,0,0,Tiêu cực,0.749489,0.149001,0.101509,0.749489,True
+còn em trai cưng của tao sang nhà người thân quen của gia đình chowi thế là bị nhà họ nhốt lại hẳn 10 ngày liền ... dlm nhốt lại để em trai tao bắt chuột cho nhà họ mới hãm lồn,Disgust,Tiêu cực,0,0,Tiêu cực,0.498827,0.11466,0.386512,0.498827,True
+anh ơi đây này per,Other,Trung lập,1,1,Trung lập,0.072421,0.582244,0.345335,0.582244,True
+"thiệt ra bạn mày đẹp hơn , vì màt chỉ được cái lưng dài lười biếng thui 🙃🙃",Disgust,Tiêu cực,0,1,Trung lập,0.166164,0.443461,0.390375,0.443461,False
+ăn mà không biết dọn .,Disgust,Tiêu cực,0,0,Tiêu cực,0.724715,0.24198,0.033305,0.724715,True
+bá đạo vậy chơi sao lại 🤣,Fear,Tiêu cực,0,1,Trung lập,0.133733,0.625201,0.241066,0.625201,False
+tao vẫn nấu hôm trời mất điện,Other,Trung lập,1,1,Trung lập,0.224878,0.486417,0.288705,0.486417,True
+nhiều khi cũng muốn người yêu chọc để dỗi phát cho bằng người ta . mà nhận ra mình làm gì có người yêu 😌,Sadness,Tiêu cực,0,0,Tiêu cực,0.502233,0.145063,0.352705,0.502233,True
+rồi mấy đứa chân ngắn đi chắc dập người hết . bay qua sao nổi =)))),Fear,Tiêu cực,0,0,Tiêu cực,0.488164,0.272194,0.239642,0.488164,True
+nghe cũng đúng đúng :)),Enjoyment,Tích cực,2,2,Tích cực,0.051516,0.081716,0.866768,0.866768,True
+nhớ thời sinh viên 😃,Enjoyment,Tích cực,2,2,Tích cực,0.046352,0.116372,0.837276,0.837276,True
+per bá đạo quá 😁,Surprise,Trung lập,1,2,Tích cực,0.178665,0.177813,0.643522,0.643522,False
+nói gì thì tụi bây cũng không tin đâu ..😌😌,Sadness,Tiêu cực,0,0,Tiêu cực,0.766375,0.201473,0.032152,0.766375,True
+họ đã cho ta có mặt ở trên cột đời này rồi còn gì bằng nữa chứ,Enjoyment,Tích cực,2,0,Tiêu cực,0.628237,0.230159,0.141604,0.628237,False
+đây là bếp cồn có từ trước khi giải phóng nha mấy chế,Other,Trung lập,1,1,Trung lập,0.091413,0.556069,0.352518,0.556069,True
+hậu duệ mặt trời đấy chứ đùa đâu nhá 😗😗,Other,Trung lập,1,1,Trung lập,0.183613,0.728974,0.087413,0.728974,True
+cái ảnh giống hệt mình :)),Other,Trung lập,1,2,Tích cực,0.082895,0.210505,0.7066,0.7066,False
+1 thời gắn bó với nó . nhớ lại ngày xưa cực khổ,Sadness,Tiêu cực,0,1,Trung lập,0.30352,0.444782,0.251698,0.444782,False
+per dume vỉa hè quá rộng . con này không đi oto bao giờ là chắc ?,Disgust,Tiêu cực,0,1,Trung lập,0.399077,0.481244,0.119679,0.481244,False
+"per anh nào nhắn vậy là tao yêuc luôn đéo suy nghĩ , ngọt vãi",Enjoyment,Tích cực,2,2,Tích cực,0.094061,0.295703,0.610236,0.610236,True
+"nhớ trung thu năm ngoái , đứng nhìn các cặp tình nhân ôm hôn , nắm tay nhau ... chạnh lòng lắm !😞",Sadness,Tiêu cực,0,0,Tiêu cực,0.772039,0.024677,0.203284,0.772039,True
+mày tin tao nhai đầu mày không,Anger,Tiêu cực,0,0,Tiêu cực,0.508385,0.372677,0.118938,0.508385,True
+5 năm nữa tao phải đẻ được 3 đứa 😂😂😂,Enjoyment,Tích cực,2,2,Tích cực,0.044151,0.088394,0.867454,0.867454,True
+chúng tôi xin lỗi và rút kinh nghiệm,Other,Trung lập,1,0,Tiêu cực,0.707278,0.167242,0.12548,0.707278,False
+cái lò xô ngày xưa ma,Other,Trung lập,1,1,Trung lập,0.219092,0.624614,0.156294,0.624614,True
+giờ tao mới nhớ tao đã từng :)),Enjoyment,Tích cực,2,2,Tích cực,0.144199,0.050122,0.805679,0.805679,True
+từ ngày ra trường là chưa về,Other,Trung lập,1,0,Tiêu cực,0.4115,0.385122,0.203378,0.4115,False
+cảm giác lúc ấy sẽ ra sao,Other,Trung lập,1,1,Trung lập,0.252726,0.588116,0.159157,0.588116,True
+sao giá ảo quá vậy :)))),Surprise,Trung lập,1,2,Tích cực,0.09689,0.418784,0.484327,0.484327,False
+đã tới tuổi thay đường ray rồi mà không thay,Other,Trung lập,1,1,Trung lập,0.344539,0.608396,0.047065,0.608396,True
+rồi lỡ ai có bầu mà đi qua không biết nhảy kiểu gì nữa 😂😂,Enjoyment,Tích cực,2,1,Trung lập,0.276702,0.441695,0.281603,0.441695,False
+nếu 1 ngày per theo thằng khác và per cũng có bỏ bạn mà đi thôi huhu,Sadness,Tiêu cực,0,0,Tiêu cực,0.938319,0.04336,0.018321,0.938319,True
+sao nó tìm được nhỉ 🤔,Surprise,Trung lập,1,1,Trung lập,0.049374,0.895585,0.055041,0.895585,True
+à còn có thể loại con trai cắt tóc xong rồi tự soi gương xong khen mình đẹp trai mới vãi,Disgust,Tiêu cực,0,2,Tích cực,0.2432,0.223172,0.533628,0.533628,False
+lấy tiền tỷ mat phạt có 5tr thôi á ?,Surprise,Trung lập,1,1,Trung lập,0.264991,0.675987,0.059022,0.675987,True
+năm nay con bao nhiêu tuổi rồi ? =)),Other,Trung lập,1,2,Tích cực,0.185572,0.239234,0.575194,0.575194,False
+cũng xinh mà ?? lai cỏ có lẽ sẽ khỏe mạnh và đỡ ngáo hơn ??,Enjoyment,Tích cực,2,2,Tích cực,0.046815,0.417723,0.535462,0.535462,True
+"crush một ai đó là điều không bao giờ có rồi , vì mình vừa béo , vừa xấu gái , vừa vv and vv . auto nhục 😞😞😞",Sadness,Tiêu cực,0,0,Tiêu cực,0.873679,0.038777,0.087544,0.873679,True
+bên trung về mảng tuyên truyền đỉnh ghê luôn á,Surprise,Trung lập,1,2,Tích cực,0.175512,0.192801,0.631687,0.631687,False
+lừa cả tỉ đồng mà đóng phạt 5tr :)) thế này thì răn đe cũng,Disgust,Tiêu cực,0,0,Tiêu cực,0.503397,0.322926,0.173678,0.503397,True
+thằng lol nào trong miệng thế,Anger,Tiêu cực,0,0,Tiêu cực,0.604642,0.357002,0.038356,0.604642,True
+"bố bạn ý chửi nhẹ đấy , bố mình chửi là chỉ mong đầu thai vào nhà khác 😬",Sadness,Tiêu cực,0,1,Trung lập,0.255232,0.566475,0.178293,0.566475,False
+ngày hôm ấy tuyệt đẹp nhưng lại đượm một nỗi buồn ngày mai thôi chg được gặp thầy cô bb lũ chúng tôi khép cánh cửa ấy lại nhìn lại toàn bộ khung cảnh ôi thân thương biết mấy cảnh vật quen thuộc sẽ không được trông thấy nữa,Sadness,Tiêu cực,0,0,Tiêu cực,0.72541,0.035543,0.239047,0.72541,True
+giá như anh được ào rơi về quá khứ ....,Other,Trung lập,1,0,Tiêu cực,0.557631,0.178937,0.263432,0.557631,False
+giống tao thế nhỉ ! 😑😑,Surprise,Trung lập,1,1,Trung lập,0.04481,0.856227,0.098962,0.856227,True
+gặp em tao mà bị đánh như thế thì mấy đứa đánh có mà chuyển trường trốn luôn hoặc quỳ lạy van xin tha :),Anger,Tiêu cực,0,1,Trung lập,0.419841,0.427162,0.152998,0.427162,False
+kinh dị vãi,Disgust,Tiêu cực,0,0,Tiêu cực,0.894369,0.073493,0.032137,0.894369,True
+khổ nhất người có bầu,Sadness,Tiêu cực,0,0,Tiêu cực,0.645449,0.245058,0.109493,0.645449,True
+"đúng vậy , có họ ở bên cạnh nuôi nấng ta từng ngày đã là quý lắm rồi",Enjoyment,Tích cực,2,0,Tiêu cực,0.527669,0.101413,0.370918,0.527669,False
+per bị chữi thì ráng nghe mà vui đi nghe . cứ như nghe hát miễn phí 🤣🤣 còn bị chữi là còn hạnh phúc . nguoi ngoài ngọt ngào nhưng chắc gì đã thật lòng đâu,Enjoyment,Tích cực,2,2,Tích cực,0.170566,0.058511,0.770924,0.770924,True
+hồi nhỏ đọc tao đã nghi nghi rồi =)))))))),Enjoyment,Tích cực,2,2,Tích cực,0.094995,0.184948,0.720057,0.720057,True
+tao chỉ lên ngắm cảnh tí xíu mà mày cũng dìm tao :)))),Sadness,Tiêu cực,0,2,Tích cực,0.243534,0.204606,0.55186,0.55186,False
+"ngu thế chờ cho mật ong ngấm xuống đất , rồi đào đất đấy lên chắt kiểu gì cũng được gần đầy :))",Other,Trung lập,1,0,Tiêu cực,0.569444,0.224687,0.205869,0.569444,False
+đứng xa ra thì dễ dàng rồi =)) cái ngu ở đây là không viết được nhưng vãn cố chấp thôi =)),Disgust,Tiêu cực,0,2,Tích cực,0.410972,0.051837,0.537192,0.537192,False
+t thề với mày là tối thấy cái này chắc đái con mẹ nó ra quần,Fear,Tiêu cực,0,0,Tiêu cực,0.905941,0.066224,0.027835,0.905941,True
+per b trà ơi . năm nay là pải mạnh dạn và bất chấp nhé 🤣🤣🤣,Enjoyment,Tích cực,2,2,Tích cực,0.049373,0.115623,0.835004,0.835004,True
+chú này tội lắm á :(,Sadness,Tiêu cực,0,0,Tiêu cực,0.919086,0.045473,0.03544,0.919086,True
+rồi rủi gặp phải thằng người yêu con kia cục súc nó lại xiên cả đám :),Other,Trung lập,1,0,Tiêu cực,0.741871,0.08392,0.174209,0.741871,False
+gặp tao thì tao khinh,Disgust,Tiêu cực,0,0,Tiêu cực,0.801917,0.096178,0.101905,0.801917,True
+"nước bẩn quá , toàn rác !",Disgust,Tiêu cực,0,0,Tiêu cực,0.783653,0.074501,0.141846,0.783653,True
+em đã bao giờ nghĩ đến mối quan hệ đồng tính ?,Other,Trung lập,1,0,Tiêu cực,0.395261,0.236287,0.368452,0.395261,False
+"cứ đem lửa than , nước chay , sau đó cắt ngay ra ăn chấm muối là ngon , vẽ chuyện kiến với chả ong .",Disgust,Tiêu cực,0,1,Trung lập,0.331123,0.395391,0.273486,0.395391,False
+năm sau nữa quyết định nằm cho đỡ đau lưng 😁😁,Other,Trung lập,1,2,Tích cực,0.101978,0.22522,0.672803,0.672803,False
+nói thật :)) tao chỉ buồn cười khi chúng nó chia tay thôi :)),Enjoyment,Tích cực,2,2,Tích cực,0.170811,0.171833,0.657356,0.657356,True
+ai muốn đi thái hè này với tôiii nào cũng chim ưng phết đấyy :))),Enjoyment,Tích cực,2,2,Tích cực,0.077904,0.241015,0.681082,0.681082,True
+"rốt cục sao chúng nó mò về tận nhà bạn nhỉ , kinh vãi",Disgust,Tiêu cực,0,0,Tiêu cực,0.754199,0.223415,0.022386,0.754199,True
+lừa đảo số tiền lớn như vậy thì khởi tối cả lũ chúng nó chứ,Anger,Tiêu cực,0,0,Tiêu cực,0.680294,0.228244,0.091462,0.680294,True
+và đéo tin được đứa nào,Disgust,Tiêu cực,0,1,Trung lập,0.19875,0.638245,0.163005,0.638245,False
+tưởng mai đi họp phụ huynh mới bị u ám . ai ngờ hôm nay mới biết điểm anh 9 . 5 thôi đã u ám rồi :),Sadness,Tiêu cực,0,1,Trung lập,0.309347,0.47838,0.212273,0.47838,False

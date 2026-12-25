@@ -1,0 +1,76 @@
+{
+  "vsmec": {
+    "raw_total": 6927,
+    "dedup_total": 6921,
+    "duplicates_removed": 6,
+    "splits": {
+      "train": {
+        "total": 4844,
+        "by_class": {
+          "Tiêu cực": 2350,
+          "Trung lập": 1119,
+          "Tích cực": 1375
+        }
+      },
+      "valid": {
+        "total": 1038,
+        "by_class": {
+          "Tiêu cực": 504,
+          "Trung lập": 239,
+          "Tích cực": 295
+        }
+      },
+      "test": {
+        "total": 1039,
+        "by_class": {
+          "Tiêu cực": 504,
+          "Trung lập": 240,
+          "Tích cực": 295
+        }
+      }
+    },
+    "emotion_counts": {
+      "Enjoyment": 1965,
+      "Disgust": 1336,
+      "Other": 1290,
+      "Sadness": 1149,
+      "Anger": 480,
+      "Fear": 393,
+      "Surprise": 308
+    },
+    "avg_word_count": 14.0,
+    "median_word_count": 12,
+    "max_word_count": 164
+  },
+  "victsd": {
+    "raw_total": 10000,
+    "clean_total": 9928,
+    "topics": {
+      "Kinh doanh": 1000,
+      "Thể thao": 999,
+      "Pháp luật": 999,
+      "Khoa học": 999,
+      "Giáo dục": 998,
+      "Giải trí": 997,
+      "Ô tô - Xe máy": 994,
+      "Thời sự": 988,
+      "Thế giới": 983,
+      "Sức khỏe": 971
+    },
+    "toxic_count": 1100,
+    "constructive_count": 3587
+  },
+  "timeseries": {
+    "raw_total": 13132,
+    "dedup_total": 7291,
+    "jan_2015_total": 4393,
+    "jan_2015_days": 31,
+    "nov_2015_total": 2898,
+    "channels": {
+      "Báo điện tử & Khác": 3594,
+      "Facebook": 3308,
+      "Diễn đàn (Forums)": 237,
+      "YouTube": 152
+    }
+  }
+}
